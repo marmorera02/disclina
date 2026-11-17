@@ -1,0 +1,26 @@
+[
+ {
+  "virus": "hsv1",
+  "state": "A- vs C-capsid",
+  "statement": "DNA alone does not change rigidity: A and C capsids are mechanically indistinguishable; B capsids (scaffold) have the same rigidity but break at lower force; removing pentons lowers breaking force to B-capsid level.",
+  "source": "roos2009"
+ },
+ {
+  "virus": "hk97",
+  "state": "maturation",
+  "statement": "Prohead II is strengthened during maturation: higher Young's modulus, higher ultimate strength, better fatigue resistance. Numbers not obtained.",
+  "source": "roos2012"
+ },
+ {
+  "virus": "t7",
+  "state": "prohead vs mature",
+  "statement": "Proheads show similar stiffness to mature capsids but break earlier with ~10x larger fractures. Numbers not obtained.",
+  "source": "t7_2018"
+ },
+ {
+  "virus": "all",
+  "state": "review ranges",
+  "statement": "Across viruses, spring constants span 0.018-1.3 N/m and Young's moduli 0.14-2.8 GPa.",
+  "source": "jvi2024"
+ }
+]

@@ -1,0 +1,5816 @@
+[
+ {
+  "virus": "hsv1",
+  "state": "WT C-capsid",
+  "quantity": "breaking_force",
+  "value": 5.7,
+  "error": 0.2,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 0,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT C-capsid",
+  "quantity": "spring_constant",
+  "value": 0.35,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 1,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT C-capsid",
+  "quantity": "indentation_at_break",
+  "value": 16,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; computed as F/k by the authors",
+  "id": 2,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT A-capsid",
+  "quantity": "breaking_force",
+  "value": 5.3,
+  "error": 0.2,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 3,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT A-capsid",
+  "quantity": "spring_constant",
+  "value": 0.34,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 4,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT A-capsid",
+  "quantity": "indentation_at_break",
+  "value": 16,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; computed as F/k by the authors",
+  "id": 5,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT B-capsid",
+  "quantity": "breaking_force",
+  "value": 3.9,
+  "error": 0.2,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 6,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT B-capsid",
+  "quantity": "spring_constant",
+  "value": 0.33,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 7,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "WT B-capsid",
+  "quantity": "indentation_at_break",
+  "value": 12,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; computed as F/k by the authors",
+  "id": 8,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL25-null A-capsid",
+  "quantity": "breaking_force",
+  "value": 3.4,
+  "error": 0.2,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 9,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL25-null A-capsid",
+  "quantity": "spring_constant",
+  "value": 0.27,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 10,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL25-null A-capsid",
+  "quantity": "indentation_at_break",
+  "value": 13,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; computed as F/k by the authors",
+  "id": 11,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL25-null B-capsid",
+  "quantity": "breaking_force",
+  "value": 3.0,
+  "error": 0.2,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 12,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL25-null B-capsid",
+  "quantity": "spring_constant",
+  "value": 0.26,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 13,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL25-null B-capsid",
+  "quantity": "indentation_at_break",
+  "value": 12,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; computed as F/k by the authors",
+  "id": 14,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL17-null B-capsid",
+  "quantity": "breaking_force",
+  "value": 3.8,
+  "error": 0.2,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 15,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL17-null B-capsid",
+  "quantity": "spring_constant",
+  "value": 0.34,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 16,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "UL17-null B-capsid",
+  "quantity": "indentation_at_break",
+  "value": 11,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; computed as F/k by the authors",
+  "id": 17,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "Pentonless C-capsid",
+  "quantity": "breaking_force",
+  "value": 3.6,
+  "error": 0.3,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 18,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "Pentonless C-capsid",
+  "quantity": "spring_constant",
+  "value": 0.21,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 19,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "Pentonless B-capsid",
+  "quantity": "breaking_force",
+  "value": 3.1,
+  "error": 0.2,
+  "unit": "nN",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; first sudden force drop",
+  "id": 20,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "Pentonless B-capsid",
+  "quantity": "spring_constant",
+  "value": 0.2,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 1; initial linear slope",
+  "id": 21,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "spring_constant",
+  "value": 0.35,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "intact capsid, SEM",
+  "id": 22,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "pentonless",
+  "quantity": "spring_constant_whiffleball",
+  "value": 0.174,
+  "error": 0.002,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "penton-depleted, SEM",
+  "id": 23,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "stretching_modulus_2d",
+  "value": 3.2,
+  "error": null,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "Y = 3200 pN/nm, intact; FEA fit, FvK 1500",
+  "id": 24,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "bending_rigidity",
+  "value": 5.3e-18,
+  "error": null,
+  "unit": "J",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "kappa = 5300 pN nm (~1290 kT), intact",
+  "id": 25,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "fvk_number",
+  "value": 1500,
+  "error": null,
+  "unit": "1",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "value chosen as representative of the HSV-1 shell",
+  "id": 26,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "shell_radius",
+  "value": 49.5,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "used in the fit",
+  "id": 27,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "effective_thickness",
+  "value": 4.0,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "effective mechanical thickness",
+  "id": 28,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "youngs_modulus",
+  "value": 0.8,
+  "error": 0.02,
+  "unit": "GPa",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "E = Y/h with h = 4 nm, intact",
+  "id": 29,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "pentonless",
+  "quantity": "youngs_modulus_whiffleball",
+  "value": 0.6,
+  "error": 0.01,
+  "unit": "GPa",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "penton-depleted shell",
+  "id": 30,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "pentonless",
+  "quantity": "stretching_modulus_2d_whiffleball",
+  "value": 2.4,
+  "error": null,
+  "unit": "N/m",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "Y = 2400 pN/nm",
+  "id": 31,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "pentonless",
+  "quantity": "bending_rigidity_whiffleball",
+  "value": 4e-18,
+  "error": null,
+  "unit": "J",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM + finite-element fit of Lidmar-Mirny-Nelson theory",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "kappa = 4000 pN nm",
+  "id": 32,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "whiffleball",
+  "quantity": "force_drop_at_failure",
+  "value": 55,
+  "error": 7,
+  "unit": "%",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "relative drop in force at the failure event",
+  "id": 33,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "force_drop_at_failure",
+  "value": 39,
+  "error": 8,
+  "unit": "%",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "klug2012",
+  "verification": "verbatim_text",
+  "note": "relative drop in force at the failure event",
+  "id": 34,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "procapsid",
+  "quantity": "breaking_force",
+  "value": 0.48,
+  "error": 0.05,
+  "unit": "nN",
+  "pdb": [
+   "7VI9"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2",
+  "id": 35,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "procapsid",
+  "quantity": "spring_constant",
+  "value": 0.11,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "7VI9"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2",
+  "id": 36,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "procapsid",
+  "quantity": "youngs_modulus",
+  "value": 0.16,
+  "error": 0.01,
+  "unit": "GPa",
+  "pdb": [
+   "7VI9"
+  ],
+  "method": "thin-shell continuum inversion of k (E ~ k R / h^2)",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2; derived from k",
+  "id": 37,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "procapsid",
+  "quantity": "indentation_at_break",
+  "value": 4.4,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "7VI9"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2; F/k",
+  "id": 38,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid without gpD",
+  "quantity": "breaking_force",
+  "value": 0.45,
+  "error": 0.05,
+  "unit": "nN",
+  "pdb": [],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2",
+  "id": 39,
+  "proteins": []
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid without gpD",
+  "quantity": "spring_constant",
+  "value": 0.06,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2",
+  "id": 40,
+  "proteins": []
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid without gpD",
+  "quantity": "youngs_modulus",
+  "value": 0.57,
+  "error": 0.06,
+  "unit": "GPa",
+  "pdb": [],
+  "method": "thin-shell continuum inversion of k (E ~ k R / h^2)",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2; derived from k",
+  "id": 41,
+  "proteins": []
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid without gpD",
+  "quantity": "indentation_at_break",
+  "value": 7.5,
+  "error": null,
+  "unit": "nm",
+  "pdb": [],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2; F/k",
+  "id": 42,
+  "proteins": []
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid with gpD",
+  "quantity": "breaking_force",
+  "value": 0.78,
+  "error": 0.05,
+  "unit": "nN",
+  "pdb": [
+   "7VIK"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2",
+  "id": 43,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid with gpD",
+  "quantity": "spring_constant",
+  "value": 0.1,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [
+   "7VIK"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2",
+  "id": 44,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid with gpD",
+  "quantity": "youngs_modulus",
+  "value": 0.88,
+  "error": 0.05,
+  "unit": "GPa",
+  "pdb": [
+   "7VIK"
+  ],
+  "method": "thin-shell continuum inversion of k (E ~ k R / h^2)",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2; derived from k",
+  "id": 45,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid with gpD",
+  "quantity": "indentation_at_break",
+  "value": 7.8,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "7VIK"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "sae_ueng2014",
+  "verification": "verbatim_table",
+  "note": "Table 2; F/k",
+  "id": 46,
+  "proteins": [
+   "P03713"
+  ]
+ },
+ {
+  "virus": "lambda",
+  "state": "procapsid",
+  "quantity": "spring_constant",
+  "value": 0.12,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "hernando2014",
+  "verification": "search_excerpt",
+  "note": "Independent lab. Absolute k differs from Sae-Ueng by ~1.8x for the undecorated capsid while the +gpD/-gpD ratio agrees (1.67 vs 1.82): absolute AFM stiffness scatters ~2x between labs, ratios do not.",
+  "id": 47,
+  "proteins": []
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid without gpD",
+  "quantity": "spring_constant",
+  "value": 0.11,
+  "error": 0.01,
+  "unit": "N/m",
+  "pdb": [],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "hernando2014",
+  "verification": "search_excerpt",
+  "note": "Independent lab. Absolute k differs from Sae-Ueng by ~1.8x for the undecorated capsid while the +gpD/-gpD ratio agrees (1.67 vs 1.82): absolute AFM stiffness scatters ~2x between labs, ratios do not.",
+  "id": 48,
+  "proteins": []
+ },
+ {
+  "virus": "lambda",
+  "state": "expanded capsid with gpD",
+  "quantity": "spring_constant",
+  "value": 0.2,
+  "error": 0.02,
+  "unit": "N/m",
+  "pdb": [],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "hernando2014",
+  "verification": "search_excerpt",
+  "note": "Independent lab. Absolute k differs from Sae-Ueng by ~1.8x for the undecorated capsid while the +gpD/-gpD ratio agrees (1.67 vs 1.82): absolute AFM stiffness scatters ~2x between labs, ratios do not.",
+  "id": 49,
+  "proteins": []
+ },
+ {
+  "virus": "mvm",
+  "state": "empty capsid",
+  "quantity": "spring_constant",
+  "value": 0.58,
+  "error": 0.13,
+  "unit": "N/m",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "AFM nanoindentation, axis 5-fold",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "virus and cantilever as springs in series",
+  "id": 50,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "empty capsid",
+  "quantity": "spring_constant",
+  "value": 0.56,
+  "error": 0.15,
+  "unit": "N/m",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "AFM nanoindentation, axis 3-fold",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "virus and cantilever as springs in series",
+  "id": 51,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "empty capsid",
+  "quantity": "spring_constant",
+  "value": 0.58,
+  "error": 0.1,
+  "unit": "N/m",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "AFM nanoindentation, axis 2-fold",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "virus and cantilever as springs in series",
+  "id": 52,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "DNA-containing virion",
+  "quantity": "spring_constant",
+  "value": 0.6,
+  "error": 0.2,
+  "unit": "N/m",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "AFM nanoindentation, axis 5-fold",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "anisotropic DNA reinforcement: +3 %, +42 %, +140 % at 5-, 3-, 2-fold",
+  "id": 53,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "DNA-containing virion",
+  "quantity": "spring_constant",
+  "value": 0.8,
+  "error": 0.4,
+  "unit": "N/m",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "AFM nanoindentation, axis 3-fold",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "anisotropic DNA reinforcement: +3 %, +42 %, +140 % at 5-, 3-, 2-fold",
+  "id": 54,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "DNA-containing virion",
+  "quantity": "spring_constant",
+  "value": 1.4,
+  "error": 0.5,
+  "unit": "N/m",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "AFM nanoindentation, axis 2-fold",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "anisotropic DNA reinforcement: +3 %, +42 %, +140 % at 5-, 3-, 2-fold",
+  "id": 55,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "empty capsid",
+  "quantity": "youngs_modulus",
+  "value": 1.25,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "finite-element model input",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "chosen so the model k matches experiment; NOT a measurement",
+  "id": 56,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "empty capsid",
+  "quantity": "effective_thickness",
+  "value": 2.0,
+  "error": null,
+  "unit": "nm",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "finite-element model",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "minimum wall thickness from crystallography",
+  "id": 57,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "aav2",
+  "state": "empty capsid",
+  "quantity": "spring_constant",
+  "value": 1.62,
+  "error": null,
+  "unit": "N/m",
+  "pdb": [],
+  "method": "AFM nanoindentation, tip radius 20 nm",
+  "conditions": "",
+  "source": "aav2_2017",
+  "verification": "quoted_by_fetch_tool",
+  "note": "",
+  "id": 58,
+  "proteins": []
+ },
+ {
+  "virus": "aav2",
+  "state": "empty capsid",
+  "quantity": "youngs_modulus",
+  "value": 0.72,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [],
+  "method": "E = alpha k R / h^2 with alpha = 1, R = 14 nm, h = 5.6 nm",
+  "conditions": "",
+  "source": "aav2_2017",
+  "verification": "quoted_by_fetch_tool",
+  "note": "authors state the thin-shell formula overestimates E",
+  "id": 59,
+  "proteins": []
+ },
+ {
+  "virus": "aav2",
+  "state": "all particles",
+  "quantity": "breaking_force",
+  "value": 4.0,
+  "error": null,
+  "unit": "nN",
+  "pdb": [],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "aav2_2017",
+  "verification": "quoted_by_fetch_tool",
+  "note": "lower bound: 'over 4 nN', independent of genome content",
+  "id": 60,
+  "proteins": []
+ },
+ {
+  "virus": "ccmv",
+  "state": "native capsid",
+  "quantity": "youngs_modulus",
+  "value": 0.32,
+  "error": 0.04,
+  "unit": "GPa",
+  "pdb": [
+   "1CWP"
+  ],
+  "method": "finite-element fit of AFM force curves",
+  "conditions": "",
+  "source": "gibbons2007",
+  "verification": "verbatim_text",
+  "note": "abstract: ~280-360 MPa (thick shell)",
+  "id": 61,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "phi29",
+  "state": "empty capsid",
+  "quantity": "youngs_modulus",
+  "value": 4.5,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [],
+  "method": "finite-element fit of AFM force curves",
+  "conditions": "",
+  "source": "gibbons2007",
+  "verification": "verbatim_text",
+  "note": "abstract: ~4.5 GPa",
+  "id": 62,
+  "proteins": []
+ },
+ {
+  "virus": "phi29",
+  "state": "empty capsid",
+  "quantity": "youngs_modulus",
+  "value": 1.8,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [],
+  "method": "cited by Carrasco et al. as an earlier estimate",
+  "conditions": "",
+  "source": "carrasco2006",
+  "verification": "quoted_by_fetch_tool",
+  "note": "differs from the 4.5 GPa fit by 2.5x: the modulus depends on the model used",
+  "id": 63,
+  "proteins": []
+ },
+ {
+  "virus": "ccmv",
+  "state": "native capsid",
+  "quantity": "characteristic_force",
+  "value": 0.6,
+  "error": null,
+  "unit": "nN",
+  "pdb": [
+   "1CWP"
+  ],
+  "method": "AFM (as cited by Cieplak & Robbins)",
+  "conditions": "",
+  "source": "cieplak2013",
+  "verification": "quoted_by_fetch_tool",
+  "note": "",
+  "id": 64,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "empty capsid",
+  "quantity": "characteristic_force",
+  "value": 1.2,
+  "error": null,
+  "unit": "nN",
+  "pdb": [
+   "1MVM"
+  ],
+  "method": "AFM (as cited by Cieplak & Robbins)",
+  "conditions": "",
+  "source": "cieplak2013",
+  "verification": "quoted_by_fetch_tool",
+  "note": "",
+  "id": 65,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "hbv",
+  "state": "empty capsid",
+  "quantity": "spring_constant",
+  "value": 0.09,
+  "error": null,
+  "unit": "N/m",
+  "pdb": [
+   "1QGT"
+  ],
+  "method": "AFM (as cited by Cieplak & Robbins)",
+  "conditions": "",
+  "source": "cieplak2013",
+  "verification": "quoted_by_fetch_tool",
+  "note": "secondary citation",
+  "id": 66,
+  "proteins": [
+   "Q67855"
+  ]
+ },
+ {
+  "virus": "t7",
+  "state": "mature capsid",
+  "quantity": "breaking_force",
+  "value": 6.9,
+  "error": null,
+  "unit": "nN",
+  "pdb": [
+   "3J7W"
+  ],
+  "method": "AFM nanoindentation",
+  "conditions": "",
+  "source": "t7_2018",
+  "verification": "search_excerpt",
+  "note": "room temperature; 1.61 nN after 65 C treatment",
+  "id": 67,
+  "proteins": [
+   "P19726"
+  ]
+ },
+ {
+  "virus": "p22",
+  "state": "procapsid",
+  "quantity": "youngs_modulus_hertzian",
+  "value": 0.03,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [
+   "2XYY"
+  ],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, EH",
+  "id": 68,
+  "proteins": [
+   "P26747"
+  ]
+ },
+ {
+  "virus": "p22",
+  "state": "procapsid",
+  "quantity": "critical_force",
+  "value": 0.46,
+  "error": null,
+  "unit": "nN",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, Fcr (theory value)",
+  "id": 69,
+  "proteins": []
+ },
+ {
+  "virus": "p22",
+  "state": "procapsid",
+  "quantity": "fracture_free_energy",
+  "value": 1.52,
+  "error": null,
+  "unit": "MJ/mol",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 2, per particle",
+  "id": 70,
+  "proteins": []
+ },
+ {
+  "virus": "p22",
+  "state": "expanded capsid",
+  "quantity": "youngs_modulus_hertzian",
+  "value": 0.12,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, EH",
+  "id": 71,
+  "proteins": []
+ },
+ {
+  "virus": "p22",
+  "state": "expanded capsid",
+  "quantity": "critical_force",
+  "value": 0.9,
+  "error": null,
+  "unit": "nN",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, Fcr (theory value)",
+  "id": 72,
+  "proteins": []
+ },
+ {
+  "virus": "p22",
+  "state": "expanded capsid",
+  "quantity": "fracture_free_energy",
+  "value": 2.22,
+  "error": null,
+  "unit": "MJ/mol",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 2, per particle",
+  "id": 73,
+  "proteins": []
+ },
+ {
+  "virus": "hadv",
+  "state": "weak response",
+  "quantity": "youngs_modulus_hertzian",
+  "value": 0.22,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, EH; human adenovirus capsid",
+  "id": 74,
+  "proteins": []
+ },
+ {
+  "virus": "hadv",
+  "state": "weak response",
+  "quantity": "critical_force",
+  "value": 1.01,
+  "error": null,
+  "unit": "nN",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, Fcr (theory value)",
+  "id": 75,
+  "proteins": []
+ },
+ {
+  "virus": "hadv",
+  "state": "weak response",
+  "quantity": "fracture_free_energy",
+  "value": 5.7,
+  "error": null,
+  "unit": "MJ/mol",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 2, per particle",
+  "id": 76,
+  "proteins": []
+ },
+ {
+  "virus": "hadv",
+  "state": "strong response",
+  "quantity": "youngs_modulus_hertzian",
+  "value": 0.27,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, EH; human adenovirus capsid",
+  "id": 77,
+  "proteins": []
+ },
+ {
+  "virus": "hadv",
+  "state": "strong response",
+  "quantity": "critical_force",
+  "value": 2.12,
+  "error": null,
+  "unit": "nN",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, Fcr (theory value)",
+  "id": 78,
+  "proteins": []
+ },
+ {
+  "virus": "hadv",
+  "state": "strong response",
+  "quantity": "fracture_free_energy",
+  "value": 14.8,
+  "error": null,
+  "unit": "MJ/mol",
+  "pdb": [],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 2, per particle",
+  "id": 79,
+  "proteins": []
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "youngs_modulus_hertzian",
+  "value": 0.17,
+  "error": null,
+  "unit": "GPa",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 1, EH",
+  "id": 80,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "hsv1",
+  "state": "intact",
+  "quantity": "fracture_free_energy",
+  "value": 12.8,
+  "error": null,
+  "unit": "MJ/mol",
+  "pdb": [
+   "6CGR"
+  ],
+  "method": "fluctuating-nonlinear-spring fit",
+  "conditions": "",
+  "source": "fns2020",
+  "verification": "verbatim_table",
+  "note": "Table 2, per particle",
+  "id": 81,
+  "proteins": [
+   "G8HBD2"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1MVM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "parvovirus minute virus of mice",
+  "quantity": "model_spring_constant",
+  "value": 0.23870000000000002,
+  "unit": "N/m",
+  "note": "raw 0.217 eps/A^2; fits experiment better if x2",
+  "id": 82,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1MVM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "parvovirus minute virus of mice",
+  "quantity": "model_critical_force",
+  "value": 0.9569999999999999,
+  "unit": "nN",
+  "note": "raw 8.7 eps/A (force at onset of irreversibility)",
+  "id": 83,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1MVM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "parvovirus minute virus of mice",
+  "quantity": "model_youngs_modulus",
+  "value": 0.4069999999999999,
+  "unit": "GPa",
+  "note": "raw 0.037 eps/A^3 (thin-shell Eq. 1)",
+  "id": 84,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1MVM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "parvovirus minute virus of mice",
+  "quantity": "mean_coordination",
+  "value": 6.76,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 85,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1MVM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "parvovirus minute virus of mice",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.551,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 86,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "mvm",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1MVM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "parvovirus minute virus of mice",
+  "quantity": "shell_radius",
+  "value": 11.054,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 87,
+  "proteins": [
+   "P07302"
+  ]
+ },
+ {
+  "virus": "stmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1A34"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite mosaic virus",
+  "quantity": "model_spring_constant",
+  "value": 0.1364,
+  "unit": "N/m",
+  "note": "raw 0.124 eps/A^2; fits experiment better if x2",
+  "id": 88,
+  "proteins": []
+ },
+ {
+  "virus": "stmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1A34"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite mosaic virus",
+  "quantity": "model_critical_force",
+  "value": 0.77,
+  "unit": "nN",
+  "note": "raw 7.0 eps/A (force at onset of irreversibility)",
+  "id": 89,
+  "proteins": []
+ },
+ {
+  "virus": "stmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1A34"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite mosaic virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.528,
+  "unit": "GPa",
+  "note": "raw 0.048 eps/A^3 (thin-shell Eq. 1)",
+  "id": 90,
+  "proteins": []
+ },
+ {
+  "virus": "stmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1A34"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite mosaic virus",
+  "quantity": "mean_coordination",
+  "value": 7.1,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 91,
+  "proteins": []
+ },
+ {
+  "virus": "stmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1A34"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite mosaic virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.371,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 92,
+  "proteins": []
+ },
+ {
+  "virus": "stmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1A34"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite mosaic virus",
+  "quantity": "shell_radius",
+  "value": 7.3069999999999995,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 93,
+  "proteins": []
+ },
+ {
+  "virus": "fpv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1C8E"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "feline panleukopenia virus",
+  "quantity": "model_spring_constant",
+  "value": 0.30800000000000005,
+  "unit": "N/m",
+  "note": "raw 0.28 eps/A^2; fits experiment better if x2",
+  "id": 94,
+  "proteins": [
+   "P24840"
+  ]
+ },
+ {
+  "virus": "fpv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1C8E"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "feline panleukopenia virus",
+  "quantity": "model_critical_force",
+  "value": 1.43,
+  "unit": "nN",
+  "note": "raw 13.0 eps/A (force at onset of irreversibility)",
+  "id": 95,
+  "proteins": [
+   "P24840"
+  ]
+ },
+ {
+  "virus": "fpv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1C8E"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "feline panleukopenia virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.517,
+  "unit": "GPa",
+  "note": "raw 0.047 eps/A^3 (thin-shell Eq. 1)",
+  "id": 96,
+  "proteins": [
+   "P24840"
+  ]
+ },
+ {
+  "virus": "fpv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1C8E"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "feline panleukopenia virus",
+  "quantity": "mean_coordination",
+  "value": 7.17,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 97,
+  "proteins": [
+   "P24840"
+  ]
+ },
+ {
+  "virus": "fpv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1C8E"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "feline panleukopenia virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.558,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 98,
+  "proteins": [
+   "P24840"
+  ]
+ },
+ {
+  "virus": "fpv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1C8E"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "feline panleukopenia virus",
+  "quantity": "shell_radius",
+  "value": 10.969,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 99,
+  "proteins": [
+   "P24840"
+  ]
+ },
+ {
+  "virus": "stnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BUK"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite tobacco necrosis virus",
+  "quantity": "model_spring_constant",
+  "value": 0.1716,
+  "unit": "N/m",
+  "note": "raw 0.156 eps/A^2; fits experiment better if x2",
+  "id": 100,
+  "proteins": [
+   "P03606"
+  ]
+ },
+ {
+  "virus": "stnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BUK"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite tobacco necrosis virus",
+  "quantity": "model_critical_force",
+  "value": 0.88,
+  "unit": "nN",
+  "note": "raw 8.0 eps/A (force at onset of irreversibility)",
+  "id": 101,
+  "proteins": [
+   "P03606"
+  ]
+ },
+ {
+  "virus": "stnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BUK"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite tobacco necrosis virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.36300000000000004,
+  "unit": "GPa",
+  "note": "raw 0.033 eps/A^3 (thin-shell Eq. 1)",
+  "id": 102,
+  "proteins": [
+   "P03606"
+  ]
+ },
+ {
+  "virus": "stnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BUK"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite tobacco necrosis virus",
+  "quantity": "mean_coordination",
+  "value": 7.58,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 103,
+  "proteins": [
+   "P03606"
+  ]
+ },
+ {
+  "virus": "stnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BUK"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite tobacco necrosis virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.919,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 104,
+  "proteins": [
+   "P03606"
+  ]
+ },
+ {
+  "virus": "stnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BUK"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite tobacco necrosis virus",
+  "quantity": "shell_radius",
+  "value": 7.787000000000001,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 105,
+  "proteins": [
+   "P03606"
+  ]
+ },
+ {
+  "virus": "ibdv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1WCD"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "avian infectious bursal disease virus",
+  "quantity": "model_spring_constant",
+  "value": 0.09569999999999998,
+  "unit": "N/m",
+  "note": "raw 0.087 eps/A^2; fits experiment better if x2",
+  "id": 106,
+  "proteins": []
+ },
+ {
+  "virus": "ibdv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1WCD"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "avian infectious bursal disease virus",
+  "quantity": "model_critical_force",
+  "value": 0.198,
+  "unit": "nN",
+  "note": "raw 1.8 eps/A (force at onset of irreversibility)",
+  "id": 107,
+  "proteins": []
+ },
+ {
+  "virus": "ibdv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1WCD"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "avian infectious bursal disease virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.066,
+  "unit": "GPa",
+  "note": "raw 0.006 eps/A^3 (thin-shell Eq. 1)",
+  "id": 108,
+  "proteins": []
+ },
+ {
+  "virus": "ibdv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1WCD"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "avian infectious bursal disease virus",
+  "quantity": "mean_coordination",
+  "value": 7.23,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 109,
+  "proteins": []
+ },
+ {
+  "virus": "ibdv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1WCD"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "avian infectious bursal disease virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 3.624,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 110,
+  "proteins": []
+ },
+ {
+  "virus": "ibdv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1WCD"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "avian infectious bursal disease virus",
+  "quantity": "shell_radius",
+  "value": 9.046,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 111,
+  "proteins": []
+ },
+ {
+  "virus": "spmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1STM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite panicum mosaic virus",
+  "quantity": "model_spring_constant",
+  "value": 0.19139999999999996,
+  "unit": "N/m",
+  "note": "raw 0.174 eps/A^2; fits experiment better if x2",
+  "id": 112,
+  "proteins": []
+ },
+ {
+  "virus": "spmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1STM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite panicum mosaic virus",
+  "quantity": "model_critical_force",
+  "value": 1.21,
+  "unit": "nN",
+  "note": "raw 11.0 eps/A (force at onset of irreversibility)",
+  "id": 113,
+  "proteins": []
+ },
+ {
+  "virus": "spmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1STM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite panicum mosaic virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.7590000000000001,
+  "unit": "GPa",
+  "note": "raw 0.069 eps/A^3 (thin-shell Eq. 1)",
+  "id": 114,
+  "proteins": []
+ },
+ {
+  "virus": "spmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1STM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite panicum mosaic virus",
+  "quantity": "mean_coordination",
+  "value": 7.34,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 115,
+  "proteins": []
+ },
+ {
+  "virus": "spmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1STM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite panicum mosaic virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.3279999999999998,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 116,
+  "proteins": []
+ },
+ {
+  "virus": "spmv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1STM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "satellite panicum mosaic virus",
+  "quantity": "shell_radius",
+  "value": 6.965999999999999,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 117,
+  "proteins": []
+ },
+ {
+  "virus": "b19",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1S58"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "B19 parvovirus",
+  "quantity": "model_spring_constant",
+  "value": 0.17490000000000003,
+  "unit": "N/m",
+  "note": "raw 0.159 eps/A^2; fits experiment better if x2",
+  "id": 118,
+  "proteins": [
+   "Q9PZT0"
+  ]
+ },
+ {
+  "virus": "b19",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1S58"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "B19 parvovirus",
+  "quantity": "model_critical_force",
+  "value": 0.726,
+  "unit": "nN",
+  "note": "raw 6.6 eps/A (force at onset of irreversibility)",
+  "id": 119,
+  "proteins": [
+   "Q9PZT0"
+  ]
+ },
+ {
+  "virus": "b19",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1S58"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "B19 parvovirus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.32999999999999996,
+  "unit": "GPa",
+  "note": "raw 0.03 eps/A^3 (thin-shell Eq. 1)",
+  "id": 120,
+  "proteins": [
+   "Q9PZT0"
+  ]
+ },
+ {
+  "virus": "b19",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1S58"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "B19 parvovirus",
+  "quantity": "mean_coordination",
+  "value": 6.6,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 121,
+  "proteins": [
+   "Q9PZT0"
+  ]
+ },
+ {
+  "virus": "b19",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1S58"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "B19 parvovirus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.4059999999999997,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 122,
+  "proteins": [
+   "Q9PZT0"
+  ]
+ },
+ {
+  "virus": "b19",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1S58"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "B19 parvovirus",
+  "quantity": "shell_radius",
+  "value": 10.918000000000001,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 123,
+  "proteins": [
+   "Q9PZT0"
+  ]
+ },
+ {
+  "virus": "phix",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BPA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage PhiX-174",
+  "quantity": "model_spring_constant",
+  "value": 0.20679999999999998,
+  "unit": "N/m",
+  "note": "raw 0.188 eps/A^2; fits experiment better if x2",
+  "id": 124,
+  "proteins": []
+ },
+ {
+  "virus": "phix",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BPA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage PhiX-174",
+  "quantity": "model_critical_force",
+  "value": 1.54,
+  "unit": "nN",
+  "note": "raw 14.0 eps/A (force at onset of irreversibility)",
+  "id": 125,
+  "proteins": []
+ },
+ {
+  "virus": "phix",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BPA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage PhiX-174",
+  "quantity": "model_youngs_modulus",
+  "value": 0.22000000000000003,
+  "unit": "GPa",
+  "note": "raw 0.02 eps/A^3 (thin-shell Eq. 1)",
+  "id": 126,
+  "proteins": []
+ },
+ {
+  "virus": "phix",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BPA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage PhiX-174",
+  "quantity": "mean_coordination",
+  "value": 7.27,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 127,
+  "proteins": []
+ },
+ {
+  "virus": "phix",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BPA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage PhiX-174",
+  "quantity": "shell_thickness_cieplak",
+  "value": 3.4539999999999997,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 128,
+  "proteins": []
+ },
+ {
+  "virus": "phix",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "2BPA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage PhiX-174",
+  "quantity": "shell_radius",
+  "value": 12.541,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 129,
+  "proteins": []
+ },
+ {
+  "virus": "ppv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1K3V"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "porcine parvovirus",
+  "quantity": "model_spring_constant",
+  "value": 0.3201,
+  "unit": "N/m",
+  "note": "raw 0.291 eps/A^2; fits experiment better if x2",
+  "id": 130,
+  "proteins": [
+   "P18546"
+  ]
+ },
+ {
+  "virus": "ppv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1K3V"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "porcine parvovirus",
+  "quantity": "model_critical_force",
+  "value": 1.155,
+  "unit": "nN",
+  "note": "raw 10.5 eps/A (force at onset of irreversibility)",
+  "id": 131,
+  "proteins": [
+   "P18546"
+  ]
+ },
+ {
+  "virus": "ppv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1K3V"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "porcine parvovirus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.55,
+  "unit": "GPa",
+  "note": "raw 0.05 eps/A^3 (thin-shell Eq. 1)",
+  "id": 132,
+  "proteins": [
+   "P18546"
+  ]
+ },
+ {
+  "virus": "ppv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1K3V"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "porcine parvovirus",
+  "quantity": "mean_coordination",
+  "value": 7.14,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 133,
+  "proteins": [
+   "P18546"
+  ]
+ },
+ {
+  "virus": "ppv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1K3V"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "porcine parvovirus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.5140000000000002,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 134,
+  "proteins": [
+   "P18546"
+  ]
+ },
+ {
+  "virus": "ppv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "1K3V"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "porcine parvovirus",
+  "quantity": "shell_radius",
+  "value": 10.940000000000001,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 135,
+  "proteins": [
+   "P18546"
+  ]
+ },
+ {
+  "virus": "bmdnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "3P0S"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bombyx mori densovirus 1",
+  "quantity": "model_spring_constant",
+  "value": 0.28380000000000005,
+  "unit": "N/m",
+  "note": "raw 0.258 eps/A^2; fits experiment better if x2",
+  "id": 136,
+  "proteins": [
+   "Q8V0M6"
+  ]
+ },
+ {
+  "virus": "bmdnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "3P0S"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bombyx mori densovirus 1",
+  "quantity": "model_critical_force",
+  "value": 2.75,
+  "unit": "nN",
+  "note": "raw 25.0 eps/A (force at onset of irreversibility)",
+  "id": 137,
+  "proteins": [
+   "Q8V0M6"
+  ]
+ },
+ {
+  "virus": "bmdnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "3P0S"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bombyx mori densovirus 1",
+  "quantity": "model_youngs_modulus",
+  "value": 0.9019999999999999,
+  "unit": "GPa",
+  "note": "raw 0.082 eps/A^3 (thin-shell Eq. 1)",
+  "id": 138,
+  "proteins": [
+   "Q8V0M6"
+  ]
+ },
+ {
+  "virus": "bmdnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "3P0S"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bombyx mori densovirus 1",
+  "quantity": "mean_coordination",
+  "value": 9.36,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 139,
+  "proteins": [
+   "Q8V0M6"
+  ]
+ },
+ {
+  "virus": "bmdnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "3P0S"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bombyx mori densovirus 1",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.826,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 140,
+  "proteins": [
+   "Q8V0M6"
+  ]
+ },
+ {
+  "virus": "bmdnv",
+  "state": "T=1 capsid model",
+  "pdb": [
+   "3P0S"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bombyx mori densovirus 1",
+  "quantity": "shell_radius",
+  "value": 10.695,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 141,
+  "proteins": [
+   "Q8V0M6"
+  ]
+ },
+ {
+  "virus": "pic",
+  "state": "T=2 capsid model",
+  "pdb": [
+   "2VF1"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "picobirnavirus",
+  "quantity": "model_spring_constant",
+  "value": 0.1056,
+  "unit": "N/m",
+  "note": "raw 0.096 eps/A^2; fits experiment better if x2",
+  "id": 142,
+  "proteins": [
+   "Q9Q1V2"
+  ]
+ },
+ {
+  "virus": "pic",
+  "state": "T=2 capsid model",
+  "pdb": [
+   "2VF1"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "picobirnavirus",
+  "quantity": "model_critical_force",
+  "value": 0.44,
+  "unit": "nN",
+  "note": "raw 4.0 eps/A (force at onset of irreversibility)",
+  "id": 143,
+  "proteins": [
+   "Q9Q1V2"
+  ]
+ },
+ {
+  "virus": "pic",
+  "state": "T=2 capsid model",
+  "pdb": [
+   "2VF1"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "picobirnavirus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.297,
+  "unit": "GPa",
+  "note": "raw 0.027 eps/A^3 (thin-shell Eq. 1)",
+  "id": 144,
+  "proteins": [
+   "Q9Q1V2"
+  ]
+ },
+ {
+  "virus": "pic",
+  "state": "T=2 capsid model",
+  "pdb": [
+   "2VF1"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "picobirnavirus",
+  "quantity": "mean_coordination",
+  "value": 6.91,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 145,
+  "proteins": [
+   "Q9Q1V2"
+  ]
+ },
+ {
+  "virus": "pic",
+  "state": "T=2 capsid model",
+  "pdb": [
+   "2VF1"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "picobirnavirus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.3890000000000002,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 146,
+  "proteins": [
+   "Q9Q1V2"
+  ]
+ },
+ {
+  "virus": "pic",
+  "state": "T=2 capsid model",
+  "pdb": [
+   "2VF1"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "picobirnavirus",
+  "quantity": "shell_radius",
+  "value": 15.901,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 147,
+  "proteins": [
+   "Q9Q1V2"
+  ]
+ },
+ {
+  "virus": "ccmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1CWP"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpeak chlorotic mottle virus",
+  "quantity": "model_spring_constant",
+  "value": 0.055,
+  "unit": "N/m",
+  "note": "raw 0.05 eps/A^2; fits experiment better if x2",
+  "id": 148,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "ccmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1CWP"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpeak chlorotic mottle virus",
+  "quantity": "model_critical_force",
+  "value": 0.605,
+  "unit": "nN",
+  "note": "raw 5.5 eps/A (force at onset of irreversibility)",
+  "id": 149,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "ccmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1CWP"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpeak chlorotic mottle virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.154,
+  "unit": "GPa",
+  "note": "raw 0.014 eps/A^3 (thin-shell Eq. 1)",
+  "id": 150,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "ccmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1CWP"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpeak chlorotic mottle virus",
+  "quantity": "mean_coordination",
+  "value": 6.36,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 151,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "ccmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1CWP"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpeak chlorotic mottle virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.109,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 152,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "ccmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1CWP"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpeak chlorotic mottle virus",
+  "quantity": "shell_radius",
+  "value": 11.956,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 153,
+  "proteins": [
+   "P03601"
+  ]
+ },
+ {
+  "virus": "nv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1IHM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Norwalk virus",
+  "quantity": "model_spring_constant",
+  "value": 0.209,
+  "unit": "N/m",
+  "note": "raw 0.19 eps/A^2; fits experiment better if x2",
+  "id": 154,
+  "proteins": [
+   "Q83884"
+  ]
+ },
+ {
+  "virus": "nv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1IHM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Norwalk virus",
+  "quantity": "model_critical_force",
+  "value": 1.32,
+  "unit": "nN",
+  "note": "raw 12.0 eps/A (force at onset of irreversibility)",
+  "id": 155,
+  "proteins": [
+   "Q83884"
+  ]
+ },
+ {
+  "virus": "nv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1IHM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Norwalk virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.187,
+  "unit": "GPa",
+  "note": "raw 0.017 eps/A^3 (thin-shell Eq. 1)",
+  "id": 156,
+  "proteins": [
+   "Q83884"
+  ]
+ },
+ {
+  "virus": "nv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1IHM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Norwalk virus",
+  "quantity": "mean_coordination",
+  "value": 6.78,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 157,
+  "proteins": [
+   "Q83884"
+  ]
+ },
+ {
+  "virus": "nv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1IHM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Norwalk virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 4.174,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 158,
+  "proteins": [
+   "Q83884"
+  ]
+ },
+ {
+  "virus": "nv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1IHM"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Norwalk virus",
+  "quantity": "shell_radius",
+  "value": 15.962,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 159,
+  "proteins": [
+   "Q83884"
+  ]
+ },
+ {
+  "virus": "rymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F2N"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "rice yellow mottle virus",
+  "quantity": "model_spring_constant",
+  "value": 0.264,
+  "unit": "N/m",
+  "note": "raw 0.24 eps/A^2; fits experiment better if x2",
+  "id": 160,
+  "proteins": [
+   "Q86527"
+  ]
+ },
+ {
+  "virus": "rymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F2N"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "rice yellow mottle virus",
+  "quantity": "model_critical_force",
+  "value": 1.43,
+  "unit": "nN",
+  "note": "raw 13.0 eps/A (force at onset of irreversibility)",
+  "id": 161,
+  "proteins": [
+   "Q86527"
+  ]
+ },
+ {
+  "virus": "rymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F2N"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "rice yellow mottle virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.9789999999999999,
+  "unit": "GPa",
+  "note": "raw 0.089 eps/A^3 (thin-shell Eq. 1)",
+  "id": 162,
+  "proteins": [
+   "Q86527"
+  ]
+ },
+ {
+  "virus": "rymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F2N"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "rice yellow mottle virus",
+  "quantity": "mean_coordination",
+  "value": 7.29,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 163,
+  "proteins": [
+   "Q86527"
+  ]
+ },
+ {
+  "virus": "rymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F2N"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "rice yellow mottle virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.8719999999999999,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 164,
+  "proteins": [
+   "Q86527"
+  ]
+ },
+ {
+  "virus": "rymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F2N"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "rice yellow mottle virus",
+  "quantity": "shell_radius",
+  "value": 13.016,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 165,
+  "proteins": [
+   "Q86527"
+  ]
+ },
+ {
+  "virus": "cal",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "2GH8"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "calicivirus",
+  "quantity": "model_spring_constant",
+  "value": 0.1925,
+  "unit": "N/m",
+  "note": "raw 0.175 eps/A^2; fits experiment better if x2",
+  "id": 166,
+  "proteins": [
+   "P36285"
+  ]
+ },
+ {
+  "virus": "cal",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "2GH8"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "calicivirus",
+  "quantity": "model_critical_force",
+  "value": 0.495,
+  "unit": "nN",
+  "note": "raw 4.5 eps/A (force at onset of irreversibility)",
+  "id": 167,
+  "proteins": [
+   "P36285"
+  ]
+ },
+ {
+  "virus": "cal",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "2GH8"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "calicivirus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.143,
+  "unit": "GPa",
+  "note": "raw 0.013 eps/A^3 (thin-shell Eq. 1)",
+  "id": 168,
+  "proteins": [
+   "P36285"
+  ]
+ },
+ {
+  "virus": "cal",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "2GH8"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "calicivirus",
+  "quantity": "mean_coordination",
+  "value": 6.78,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 169,
+  "proteins": [
+   "P36285"
+  ]
+ },
+ {
+  "virus": "cal",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "2GH8"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "calicivirus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 4.633,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 170,
+  "proteins": [
+   "P36285"
+  ]
+ },
+ {
+  "virus": "cal",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "2GH8"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "calicivirus",
+  "quantity": "shell_radius",
+  "value": 16.29,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 171,
+  "proteins": [
+   "P36285"
+  ]
+ },
+ {
+  "virus": "tymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1AUY"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "turnip yellow mosaic virus",
+  "quantity": "model_spring_constant",
+  "value": 0.2464,
+  "unit": "N/m",
+  "note": "raw 0.224 eps/A^2; fits experiment better if x2",
+  "id": 172,
+  "proteins": []
+ },
+ {
+  "virus": "tymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1AUY"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "turnip yellow mosaic virus",
+  "quantity": "model_critical_force",
+  "value": 0.88,
+  "unit": "nN",
+  "note": "raw 8.0 eps/A (force at onset of irreversibility)",
+  "id": 173,
+  "proteins": []
+ },
+ {
+  "virus": "tymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1AUY"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "turnip yellow mosaic virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.8029999999999999,
+  "unit": "GPa",
+  "note": "raw 0.073 eps/A^3 (thin-shell Eq. 1)",
+  "id": 174,
+  "proteins": []
+ },
+ {
+  "virus": "tymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1AUY"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "turnip yellow mosaic virus",
+  "quantity": "mean_coordination",
+  "value": 7.24,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 175,
+  "proteins": []
+ },
+ {
+  "virus": "tymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1AUY"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "turnip yellow mosaic virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.989,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 176,
+  "proteins": []
+ },
+ {
+  "virus": "tymv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1AUY"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "turnip yellow mosaic virus",
+  "quantity": "shell_radius",
+  "value": 12.934999999999999,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 177,
+  "proteins": []
+ },
+ {
+  "virus": "bmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1JS9"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "brome mosaic virus",
+  "quantity": "model_spring_constant",
+  "value": 0.0583,
+  "unit": "N/m",
+  "note": "raw 0.053 eps/A^2; fits experiment better if x2",
+  "id": 178,
+  "proteins": [
+   "P03602"
+  ]
+ },
+ {
+  "virus": "bmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1JS9"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "brome mosaic virus",
+  "quantity": "model_critical_force",
+  "value": 0.165,
+  "unit": "nN",
+  "note": "raw 1.5 eps/A (force at onset of irreversibility)",
+  "id": 179,
+  "proteins": [
+   "P03602"
+  ]
+ },
+ {
+  "virus": "bmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1JS9"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "brome mosaic virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.132,
+  "unit": "GPa",
+  "note": "raw 0.012 eps/A^3 (thin-shell Eq. 1)",
+  "id": 180,
+  "proteins": [
+   "P03602"
+  ]
+ },
+ {
+  "virus": "bmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1JS9"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "brome mosaic virus",
+  "quantity": "mean_coordination",
+  "value": 6.4,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 181,
+  "proteins": [
+   "P03602"
+  ]
+ },
+ {
+  "virus": "bmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1JS9"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "brome mosaic virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.319,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 182,
+  "proteins": [
+   "P03602"
+  ]
+ },
+ {
+  "virus": "bmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1JS9"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "brome mosaic virus",
+  "quantity": "shell_radius",
+  "value": 11.690999999999999,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 183,
+  "proteins": [
+   "P03602"
+  ]
+ },
+ {
+  "virus": "sbmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "4SBV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "southern bean mosaic virus",
+  "quantity": "model_spring_constant",
+  "value": 0.23099999999999998,
+  "unit": "N/m",
+  "note": "raw 0.21 eps/A^2; fits experiment better if x2",
+  "id": 184,
+  "proteins": [
+   "P03607"
+  ]
+ },
+ {
+  "virus": "sbmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "4SBV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "southern bean mosaic virus",
+  "quantity": "model_critical_force",
+  "value": 1.32,
+  "unit": "nN",
+  "note": "raw 12.0 eps/A (force at onset of irreversibility)",
+  "id": 185,
+  "proteins": [
+   "P03607"
+  ]
+ },
+ {
+  "virus": "sbmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "4SBV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "southern bean mosaic virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.8800000000000001,
+  "unit": "GPa",
+  "note": "raw 0.08 eps/A^3 (thin-shell Eq. 1)",
+  "id": 186,
+  "proteins": [
+   "P03607"
+  ]
+ },
+ {
+  "virus": "sbmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "4SBV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "southern bean mosaic virus",
+  "quantity": "mean_coordination",
+  "value": 7.16,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 187,
+  "proteins": [
+   "P03607"
+  ]
+ },
+ {
+  "virus": "sbmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "4SBV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "southern bean mosaic virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.859,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 188,
+  "proteins": [
+   "P03607"
+  ]
+ },
+ {
+  "virus": "sbmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "4SBV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "southern bean mosaic virus",
+  "quantity": "shell_radius",
+  "value": 13.159,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 189,
+  "proteins": [
+   "P03607"
+  ]
+ },
+ {
+  "virus": "cmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F15"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cucumber mosaic virus",
+  "quantity": "model_spring_constant",
+  "value": 0.0616,
+  "unit": "N/m",
+  "note": "raw 0.056 eps/A^2; fits experiment better if x2",
+  "id": 190,
+  "proteins": [
+   "P69466"
+  ]
+ },
+ {
+  "virus": "cmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F15"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cucumber mosaic virus",
+  "quantity": "model_critical_force",
+  "value": 0.176,
+  "unit": "nN",
+  "note": "raw 1.6 eps/A (force at onset of irreversibility)",
+  "id": 191,
+  "proteins": [
+   "P69466"
+  ]
+ },
+ {
+  "virus": "cmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F15"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cucumber mosaic virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.121,
+  "unit": "GPa",
+  "note": "raw 0.011 eps/A^3 (thin-shell Eq. 1)",
+  "id": 192,
+  "proteins": [
+   "P69466"
+  ]
+ },
+ {
+  "virus": "cmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F15"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cucumber mosaic virus",
+  "quantity": "mean_coordination",
+  "value": 6.48,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 193,
+  "proteins": [
+   "P69466"
+  ]
+ },
+ {
+  "virus": "cmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F15"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cucumber mosaic virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.506,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 194,
+  "proteins": [
+   "P69466"
+  ]
+ },
+ {
+  "virus": "cmv",
+  "state": "T=3 capsid model",
+  "pdb": [
+   "1F15"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cucumber mosaic virus",
+  "quantity": "shell_radius",
+  "value": 12.626999999999999,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 195,
+  "proteins": [
+   "P69466"
+  ]
+ },
+ {
+  "virus": "cpmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1NY7"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpea mosaic virus",
+  "quantity": "model_spring_constant",
+  "value": 0.385,
+  "unit": "N/m",
+  "note": "raw 0.35 eps/A^2; fits experiment better if x2",
+  "id": 196,
+  "proteins": []
+ },
+ {
+  "virus": "cpmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1NY7"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpea mosaic virus",
+  "quantity": "model_critical_force",
+  "value": 1.65,
+  "unit": "nN",
+  "note": "raw 15.0 eps/A (force at onset of irreversibility)",
+  "id": 197,
+  "proteins": []
+ },
+ {
+  "virus": "cpmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1NY7"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpea mosaic virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.968,
+  "unit": "GPa",
+  "note": "raw 0.088 eps/A^3 (thin-shell Eq. 1)",
+  "id": 198,
+  "proteins": []
+ },
+ {
+  "virus": "cpmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1NY7"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpea mosaic virus",
+  "quantity": "mean_coordination",
+  "value": 7.4,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 199,
+  "proteins": []
+ },
+ {
+  "virus": "cpmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1NY7"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpea mosaic virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.226,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 200,
+  "proteins": []
+ },
+ {
+  "virus": "cpmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1NY7"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cowpea mosaic virus",
+  "quantity": "shell_radius",
+  "value": 12.429,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 201,
+  "proteins": []
+ },
+ {
+  "virus": "chrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1K5M"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16/HIV type 1V3",
+  "quantity": "model_spring_constant",
+  "value": 0.2596,
+  "unit": "N/m",
+  "note": "raw 0.236 eps/A^2; fits experiment better if x2",
+  "id": 202,
+  "proteins": [
+   "P03303",
+   "P05877"
+  ]
+ },
+ {
+  "virus": "chrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1K5M"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16/HIV type 1V3",
+  "quantity": "model_critical_force",
+  "value": 2.31,
+  "unit": "nN",
+  "note": "raw 21.0 eps/A (force at onset of irreversibility)",
+  "id": 203,
+  "proteins": [
+   "P03303",
+   "P05877"
+  ]
+ },
+ {
+  "virus": "chrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1K5M"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16/HIV type 1V3",
+  "quantity": "model_youngs_modulus",
+  "value": 0.616,
+  "unit": "GPa",
+  "note": "raw 0.056 eps/A^3 (thin-shell Eq. 1)",
+  "id": 204,
+  "proteins": [
+   "P03303",
+   "P05877"
+  ]
+ },
+ {
+  "virus": "chrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1K5M"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16/HIV type 1V3",
+  "quantity": "mean_coordination",
+  "value": 7.29,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 205,
+  "proteins": [
+   "P03303",
+   "P05877"
+  ]
+ },
+ {
+  "virus": "chrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1K5M"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16/HIV type 1V3",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.3649999999999998,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 206,
+  "proteins": [
+   "P03303",
+   "P05877"
+  ]
+ },
+ {
+  "virus": "chrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1K5M"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16/HIV type 1V3",
+  "quantity": "shell_radius",
+  "value": 13.212,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 207,
+  "proteins": [
+   "P03303",
+   "P05877"
+  ]
+ },
+ {
+  "virus": "polio",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1ASJ"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "polio virus – type I Mahoney strain",
+  "quantity": "model_spring_constant",
+  "value": 0.55,
+  "unit": "N/m",
+  "note": "raw 0.5 eps/A^2; fits experiment better if x2",
+  "id": 208,
+  "proteins": []
+ },
+ {
+  "virus": "polio",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1ASJ"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "polio virus – type I Mahoney strain",
+  "quantity": "model_critical_force",
+  "value": 2.97,
+  "unit": "nN",
+  "note": "raw 27.0 eps/A (force at onset of irreversibility)",
+  "id": 209,
+  "proteins": []
+ },
+ {
+  "virus": "polio",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1ASJ"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "polio virus – type I Mahoney strain",
+  "quantity": "model_youngs_modulus",
+  "value": 1.2870000000000001,
+  "unit": "GPa",
+  "note": "raw 0.117 eps/A^3 (thin-shell Eq. 1)",
+  "id": 210,
+  "proteins": []
+ },
+ {
+  "virus": "polio",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1ASJ"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "polio virus – type I Mahoney strain",
+  "quantity": "mean_coordination",
+  "value": 7.52,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 211,
+  "proteins": []
+ },
+ {
+  "virus": "polio",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1ASJ"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "polio virus – type I Mahoney strain",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.37,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 212,
+  "proteins": []
+ },
+ {
+  "virus": "polio",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1ASJ"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "polio virus – type I Mahoney strain",
+  "quantity": "shell_radius",
+  "value": 13.163999999999998,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 213,
+  "proteins": []
+ },
+ {
+  "virus": "trsv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1A6C"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "tobacco ringspot virus",
+  "quantity": "model_spring_constant",
+  "value": 0.20679999999999998,
+  "unit": "N/m",
+  "note": "raw 0.188 eps/A^2; fits experiment better if x2",
+  "id": 214,
+  "proteins": [
+   "Q88894"
+  ]
+ },
+ {
+  "virus": "trsv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1A6C"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "tobacco ringspot virus",
+  "quantity": "model_critical_force",
+  "value": 0.99,
+  "unit": "nN",
+  "note": "raw 9.0 eps/A (force at onset of irreversibility)",
+  "id": 215,
+  "proteins": [
+   "Q88894"
+  ]
+ },
+ {
+  "virus": "trsv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1A6C"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "tobacco ringspot virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.605,
+  "unit": "GPa",
+  "note": "raw 0.055 eps/A^3 (thin-shell Eq. 1)",
+  "id": 216,
+  "proteins": [
+   "Q88894"
+  ]
+ },
+ {
+  "virus": "trsv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1A6C"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "tobacco ringspot virus",
+  "quantity": "mean_coordination",
+  "value": 7.19,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 217,
+  "proteins": [
+   "Q88894"
+  ]
+ },
+ {
+  "virus": "trsv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1A6C"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "tobacco ringspot virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.087,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 218,
+  "proteins": [
+   "Q88894"
+  ]
+ },
+ {
+  "virus": "trsv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1A6C"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "tobacco ringspot virus",
+  "quantity": "shell_radius",
+  "value": 12.686,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 219,
+  "proteins": [
+   "Q88894"
+  ]
+ },
+ {
+  "virus": "svdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1MQT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "swine vesicular disease virus",
+  "quantity": "model_spring_constant",
+  "value": 0.5214,
+  "unit": "N/m",
+  "note": "raw 0.474 eps/A^2; fits experiment better if x2",
+  "id": 220,
+  "proteins": [
+   "Q8B8X4"
+  ]
+ },
+ {
+  "virus": "svdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1MQT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "swine vesicular disease virus",
+  "quantity": "model_critical_force",
+  "value": 2.145,
+  "unit": "nN",
+  "note": "raw 19.5 eps/A (force at onset of irreversibility)",
+  "id": 221,
+  "proteins": [
+   "Q8B8X4"
+  ]
+ },
+ {
+  "virus": "svdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1MQT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "swine vesicular disease virus",
+  "quantity": "model_youngs_modulus",
+  "value": 1.2870000000000001,
+  "unit": "GPa",
+  "note": "raw 0.117 eps/A^3 (thin-shell Eq. 1)",
+  "id": 222,
+  "proteins": [
+   "Q8B8X4"
+  ]
+ },
+ {
+  "virus": "svdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1MQT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "swine vesicular disease virus",
+  "quantity": "mean_coordination",
+  "value": 7.33,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 223,
+  "proteins": [
+   "Q8B8X4"
+  ]
+ },
+ {
+  "virus": "svdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1MQT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "swine vesicular disease virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.314,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 224,
+  "proteins": [
+   "Q8B8X4"
+  ]
+ },
+ {
+  "virus": "svdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1MQT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "swine vesicular disease virus",
+  "quantity": "shell_radius",
+  "value": 13.169999999999998,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 225,
+  "proteins": [
+   "Q8B8X4"
+  ]
+ },
+ {
+  "virus": "hrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1AYN"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16",
+  "quantity": "model_spring_constant",
+  "value": 0.48730000000000007,
+  "unit": "N/m",
+  "note": "raw 0.443 eps/A^2; fits experiment better if x2",
+  "id": 226,
+  "proteins": [
+   "P23008",
+   "Q82122"
+  ]
+ },
+ {
+  "virus": "hrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1AYN"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16",
+  "quantity": "model_critical_force",
+  "value": 3.52,
+  "unit": "nN",
+  "note": "raw 32.0 eps/A (force at onset of irreversibility)",
+  "id": 227,
+  "proteins": [
+   "P23008",
+   "Q82122"
+  ]
+ },
+ {
+  "virus": "hrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1AYN"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16",
+  "quantity": "model_youngs_modulus",
+  "value": 1.166,
+  "unit": "GPa",
+  "note": "raw 0.106 eps/A^3 (thin-shell Eq. 1)",
+  "id": 228,
+  "proteins": [
+   "P23008",
+   "Q82122"
+  ]
+ },
+ {
+  "virus": "hrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1AYN"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16",
+  "quantity": "mean_coordination",
+  "value": 7.51,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 229,
+  "proteins": [
+   "P23008",
+   "Q82122"
+  ]
+ },
+ {
+  "virus": "hrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1AYN"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.35,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 230,
+  "proteins": [
+   "P23008",
+   "Q82122"
+  ]
+ },
+ {
+  "virus": "hrv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1AYN"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human rhinovirus 16",
+  "quantity": "shell_radius",
+  "value": 13.16,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 231,
+  "proteins": [
+   "P23008",
+   "Q82122"
+  ]
+ },
+ {
+  "virus": "rcmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "RCMV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "red clover mottle virus",
+  "quantity": "model_spring_constant",
+  "value": 0.2662,
+  "unit": "N/m",
+  "note": "raw 0.242 eps/A^2; fits experiment better if x2",
+  "id": 232,
+  "proteins": []
+ },
+ {
+  "virus": "rcmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "RCMV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "red clover mottle virus",
+  "quantity": "model_critical_force",
+  "value": 1.21,
+  "unit": "nN",
+  "note": "raw 11.0 eps/A (force at onset of irreversibility)",
+  "id": 233,
+  "proteins": []
+ },
+ {
+  "virus": "rcmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "RCMV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "red clover mottle virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.682,
+  "unit": "GPa",
+  "note": "raw 0.062 eps/A^3 (thin-shell Eq. 1)",
+  "id": 234,
+  "proteins": []
+ },
+ {
+  "virus": "rcmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "RCMV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "red clover mottle virus",
+  "quantity": "mean_coordination",
+  "value": 7.32,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 235,
+  "proteins": []
+ },
+ {
+  "virus": "rcmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "RCMV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "red clover mottle virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.202,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 236,
+  "proteins": []
+ },
+ {
+  "virus": "rcmv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "RCMV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "red clover mottle virus",
+  "quantity": "shell_radius",
+  "value": 12.423,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 237,
+  "proteins": []
+ },
+ {
+  "virus": "mengo",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "2MEV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "mengo encephalomyocarditis virus",
+  "quantity": "model_spring_constant",
+  "value": 0.45649999999999996,
+  "unit": "N/m",
+  "note": "raw 0.415 eps/A^2; fits experiment better if x2",
+  "id": 238,
+  "proteins": [
+   "P12296"
+  ]
+ },
+ {
+  "virus": "mengo",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "2MEV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "mengo encephalomyocarditis virus",
+  "quantity": "model_critical_force",
+  "value": 2.64,
+  "unit": "nN",
+  "note": "raw 24.0 eps/A (force at onset of irreversibility)",
+  "id": 239,
+  "proteins": [
+   "P12296"
+  ]
+ },
+ {
+  "virus": "mengo",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "2MEV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "mengo encephalomyocarditis virus",
+  "quantity": "model_youngs_modulus",
+  "value": 1.3199999999999998,
+  "unit": "GPa",
+  "note": "raw 0.12 eps/A^3 (thin-shell Eq. 1)",
+  "id": 240,
+  "proteins": [
+   "P12296"
+  ]
+ },
+ {
+  "virus": "mengo",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "2MEV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "mengo encephalomyocarditis virus",
+  "quantity": "mean_coordination",
+  "value": 7.4,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 241,
+  "proteins": [
+   "P12296"
+  ]
+ },
+ {
+  "virus": "mengo",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "2MEV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "mengo encephalomyocarditis virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.144,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 242,
+  "proteins": [
+   "P12296"
+  ]
+ },
+ {
+  "virus": "mengo",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "2MEV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "mengo encephalomyocarditis virus",
+  "quantity": "shell_radius",
+  "value": 13.325999999999999,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 243,
+  "proteins": [
+   "P12296"
+  ]
+ },
+ {
+  "virus": "cpv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1B35"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cricket paralysis virus",
+  "quantity": "model_spring_constant",
+  "value": 0.47850000000000004,
+  "unit": "N/m",
+  "note": "raw 0.435 eps/A^2; fits experiment better if x2",
+  "id": 244,
+  "proteins": []
+ },
+ {
+  "virus": "cpv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1B35"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cricket paralysis virus",
+  "quantity": "model_critical_force",
+  "value": 2.09,
+  "unit": "nN",
+  "note": "raw 19.0 eps/A (force at onset of irreversibility)",
+  "id": 245,
+  "proteins": []
+ },
+ {
+  "virus": "cpv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1B35"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cricket paralysis virus",
+  "quantity": "model_youngs_modulus",
+  "value": 1.177,
+  "unit": "GPa",
+  "note": "raw 0.107 eps/A^3 (thin-shell Eq. 1)",
+  "id": 246,
+  "proteins": []
+ },
+ {
+  "virus": "cpv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1B35"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cricket paralysis virus",
+  "quantity": "mean_coordination",
+  "value": 7.37,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 247,
+  "proteins": []
+ },
+ {
+  "virus": "cpv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1B35"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cricket paralysis virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.3449999999999998,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 248,
+  "proteins": []
+ },
+ {
+  "virus": "cpv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1B35"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "cricket paralysis virus",
+  "quantity": "shell_radius",
+  "value": 13.566999999999998,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 249,
+  "proteins": []
+ },
+ {
+  "virus": "tme",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1TME"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Theiler’s murine encephalomyelitis v.",
+  "quantity": "model_spring_constant",
+  "value": 0.3322,
+  "unit": "N/m",
+  "note": "raw 0.302 eps/A^2; fits experiment better if x2",
+  "id": 250,
+  "proteins": []
+ },
+ {
+  "virus": "tme",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1TME"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Theiler’s murine encephalomyelitis v.",
+  "quantity": "model_critical_force",
+  "value": 2.64,
+  "unit": "nN",
+  "note": "raw 24.0 eps/A (force at onset of irreversibility)",
+  "id": 251,
+  "proteins": []
+ },
+ {
+  "virus": "tme",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1TME"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Theiler’s murine encephalomyelitis v.",
+  "quantity": "model_youngs_modulus",
+  "value": 1.056,
+  "unit": "GPa",
+  "note": "raw 0.096 eps/A^3 (thin-shell Eq. 1)",
+  "id": 252,
+  "proteins": []
+ },
+ {
+  "virus": "tme",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1TME"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Theiler’s murine encephalomyelitis v.",
+  "quantity": "mean_coordination",
+  "value": 7.43,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 253,
+  "proteins": []
+ },
+ {
+  "virus": "tme",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1TME"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Theiler’s murine encephalomyelitis v.",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.058,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 254,
+  "proteins": []
+ },
+ {
+  "virus": "tme",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1TME"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "Theiler’s murine encephalomyelitis v.",
+  "quantity": "shell_radius",
+  "value": 13.383000000000001,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 255,
+  "proteins": []
+ },
+ {
+  "virus": "cvbt",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1COV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "coxsackievirus B3",
+  "quantity": "model_spring_constant",
+  "value": 0.5973,
+  "unit": "N/m",
+  "note": "raw 0.543 eps/A^2; fits experiment better if x2",
+  "id": 256,
+  "proteins": [
+   "Q66282"
+  ]
+ },
+ {
+  "virus": "cvbt",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1COV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "coxsackievirus B3",
+  "quantity": "model_critical_force",
+  "value": 2.75,
+  "unit": "nN",
+  "note": "raw 25.0 eps/A (force at onset of irreversibility)",
+  "id": 257,
+  "proteins": [
+   "Q66282"
+  ]
+ },
+ {
+  "virus": "cvbt",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1COV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "coxsackievirus B3",
+  "quantity": "model_youngs_modulus",
+  "value": 1.5180000000000002,
+  "unit": "GPa",
+  "note": "raw 0.138 eps/A^3 (thin-shell Eq. 1)",
+  "id": 258,
+  "proteins": [
+   "Q66282"
+  ]
+ },
+ {
+  "virus": "cvbt",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1COV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "coxsackievirus B3",
+  "quantity": "mean_coordination",
+  "value": 7.63,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 259,
+  "proteins": [
+   "Q66282"
+  ]
+ },
+ {
+  "virus": "cvbt",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1COV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "coxsackievirus B3",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.2760000000000002,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 260,
+  "proteins": [
+   "Q66282"
+  ]
+ },
+ {
+  "virus": "cvbt",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1COV"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "coxsackievirus B3",
+  "quantity": "shell_radius",
+  "value": 13.166,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 261,
+  "proteins": [
+   "Q66282"
+  ]
+ },
+ {
+  "virus": "fmdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1BBT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "foot and mouth disease virus",
+  "quantity": "model_spring_constant",
+  "value": 0.275,
+  "unit": "N/m",
+  "note": "raw 0.25 eps/A^2; fits experiment better if x2",
+  "id": 262,
+  "proteins": []
+ },
+ {
+  "virus": "fmdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1BBT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "foot and mouth disease virus",
+  "quantity": "model_critical_force",
+  "value": 2.31,
+  "unit": "nN",
+  "note": "raw 21.0 eps/A (force at onset of irreversibility)",
+  "id": 263,
+  "proteins": []
+ },
+ {
+  "virus": "fmdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1BBT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "foot and mouth disease virus",
+  "quantity": "model_youngs_modulus",
+  "value": 1.133,
+  "unit": "GPa",
+  "note": "raw 0.103 eps/A^3 (thin-shell Eq. 1)",
+  "id": 264,
+  "proteins": []
+ },
+ {
+  "virus": "fmdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1BBT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "foot and mouth disease virus",
+  "quantity": "mean_coordination",
+  "value": 7.32,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 265,
+  "proteins": []
+ },
+ {
+  "virus": "fmdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1BBT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "foot and mouth disease virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 1.784,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 266,
+  "proteins": []
+ },
+ {
+  "virus": "fmdv",
+  "state": "p. T = 3 capsid model",
+  "pdb": [
+   "1BBT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "foot and mouth disease virus",
+  "quantity": "shell_radius",
+  "value": 13.14,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 267,
+  "proteins": []
+ },
+ {
+  "virus": "hbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1QGT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human hepatitis B virus",
+  "quantity": "model_spring_constant",
+  "value": 0.04069999999999999,
+  "unit": "N/m",
+  "note": "raw 0.037 eps/A^2; fits experiment better if x2",
+  "id": 268,
+  "proteins": [
+   "Q67855"
+  ]
+ },
+ {
+  "virus": "hbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1QGT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human hepatitis B virus",
+  "quantity": "model_critical_force",
+  "value": 0.66,
+  "unit": "nN",
+  "note": "raw 6.0 eps/A (force at onset of irreversibility)",
+  "id": 269,
+  "proteins": [
+   "Q67855"
+  ]
+ },
+ {
+  "virus": "hbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1QGT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human hepatitis B virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.121,
+  "unit": "GPa",
+  "note": "raw 0.011 eps/A^3 (thin-shell Eq. 1)",
+  "id": 270,
+  "proteins": [
+   "Q67855"
+  ]
+ },
+ {
+  "virus": "hbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1QGT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human hepatitis B virus",
+  "quantity": "mean_coordination",
+  "value": 6.98,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 271,
+  "proteins": [
+   "Q67855"
+  ]
+ },
+ {
+  "virus": "hbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1QGT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human hepatitis B virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.214,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 272,
+  "proteins": [
+   "Q67855"
+  ]
+ },
+ {
+  "virus": "hbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1QGT"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "human hepatitis B virus",
+  "quantity": "shell_radius",
+  "value": 14.528,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 273,
+  "proteins": [
+   "Q67855"
+  ]
+ },
+ {
+  "virus": "nbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1OHF"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "nudaurelia",
+  "quantity": "model_spring_constant",
+  "value": 0.4818,
+  "unit": "N/m",
+  "note": "raw 0.438 eps/A^2; fits experiment better if x2",
+  "id": 274,
+  "proteins": []
+ },
+ {
+  "virus": "nbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1OHF"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "nudaurelia",
+  "quantity": "model_critical_force",
+  "value": 1.54,
+  "unit": "nN",
+  "note": "raw 14.0 eps/A (force at onset of irreversibility)",
+  "id": 275,
+  "proteins": []
+ },
+ {
+  "virus": "nbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1OHF"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "nudaurelia",
+  "quantity": "model_youngs_modulus",
+  "value": 0.429,
+  "unit": "GPa",
+  "note": "raw 0.039 eps/A^3 (thin-shell Eq. 1)",
+  "id": 276,
+  "proteins": []
+ },
+ {
+  "virus": "nbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1OHF"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "nudaurelia",
+  "quantity": "mean_coordination",
+  "value": 7.49,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 277,
+  "proteins": []
+ },
+ {
+  "virus": "nbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1OHF"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "nudaurelia",
+  "quantity": "shell_thickness_cieplak",
+  "value": 4.36,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 278,
+  "proteins": []
+ },
+ {
+  "virus": "nbv",
+  "state": "T=4 capsid model",
+  "pdb": [
+   "1OHF"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "nudaurelia",
+  "quantity": "shell_radius",
+  "value": 16.766,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 279,
+  "proteins": []
+ },
+ {
+  "virus": "hk97",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1OHG"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage HK97 mature",
+  "quantity": "model_spring_constant",
+  "value": 0.08800000000000001,
+  "unit": "N/m",
+  "note": "raw 0.08 eps/A^2; fits experiment better if x2",
+  "id": 280,
+  "proteins": [
+   "P49861"
+  ]
+ },
+ {
+  "virus": "hk97",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1OHG"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage HK97 mature",
+  "quantity": "model_critical_force",
+  "value": 0.825,
+  "unit": "nN",
+  "note": "raw 7.5 eps/A (force at onset of irreversibility)",
+  "id": 281,
+  "proteins": [
+   "P49861"
+  ]
+ },
+ {
+  "virus": "hk97",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1OHG"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage HK97 mature",
+  "quantity": "model_youngs_modulus",
+  "value": 0.462,
+  "unit": "GPa",
+  "note": "raw 0.042 eps/A^3 (thin-shell Eq. 1)",
+  "id": 282,
+  "proteins": [
+   "P49861"
+  ]
+ },
+ {
+  "virus": "hk97",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1OHG"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage HK97 mature",
+  "quantity": "mean_coordination",
+  "value": 6.76,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 283,
+  "proteins": [
+   "P49861"
+  ]
+ },
+ {
+  "virus": "hk97",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1OHG"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage HK97 mature",
+  "quantity": "shell_thickness_cieplak",
+  "value": 2.318,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 284,
+  "proteins": [
+   "P49861"
+  ]
+ },
+ {
+  "virus": "hk97",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1OHG"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "bacteriophage HK97 mature",
+  "quantity": "shell_radius",
+  "value": 28.403,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 285,
+  "proteins": [
+   "P49861"
+  ]
+ },
+ {
+  "virus": "sv40",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1SVA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "simian virus",
+  "quantity": "model_spring_constant",
+  "value": 0.0638,
+  "unit": "N/m",
+  "note": "raw 0.058 eps/A^2; fits experiment better if x2",
+  "id": 286,
+  "proteins": []
+ },
+ {
+  "virus": "sv40",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1SVA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "simian virus",
+  "quantity": "model_critical_force",
+  "value": 1.43,
+  "unit": "nN",
+  "note": "raw 13.0 eps/A (force at onset of irreversibility)",
+  "id": 287,
+  "proteins": []
+ },
+ {
+  "virus": "sv40",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1SVA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "simian virus",
+  "quantity": "model_youngs_modulus",
+  "value": 0.132,
+  "unit": "GPa",
+  "note": "raw 0.012 eps/A^3 (thin-shell Eq. 1)",
+  "id": 288,
+  "proteins": []
+ },
+ {
+  "virus": "sv40",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1SVA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "simian virus",
+  "quantity": "mean_coordination",
+  "value": 6.95,
+  "unit": "1",
+  "note": "mean number of neighbouring C-alpha interactions",
+  "id": 289,
+  "proteins": []
+ },
+ {
+  "virus": "sv40",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1SVA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "simian virus",
+  "quantity": "shell_thickness_cieplak",
+  "value": 3.2340000000000004,
+  "unit": "nm",
+  "note": "twice the rms radial variation of C-alpha",
+  "id": 290,
+  "proteins": []
+ },
+ {
+  "virus": "sv40",
+  "state": "T=7 capsid model",
+  "pdb": [
+   "1SVA"
+  ],
+  "source": "cieplak2013",
+  "verification": "model_output",
+  "error": null,
+  "method": "structure-based coarse-grained nanoindentation (eps/A = 110 pN)",
+  "conditions": "kT = 0.3 eps, flat plates",
+  "name": "simian virus",
+  "quantity": "shell_radius",
+  "value": 21.44,
+  "unit": "nm",
+  "note": "mean C-alpha radius",
+  "id": 291,
+  "proteins": []
+ }
+]

@@ -1,0 +1,3070 @@
+{
+ "1A34:SATELLITE TOBACCO MOSAIC VIRUS|SATELLITE TOBACCO MOSAIC VIRUS|all": {
+  "pdb": "1A34",
+  "protein_a": "P17574",
+  "protein_b": "P17574",
+  "name_a": "SATELLITE TOBACCO MOSAIC VIRUS",
+  "name_b": "SATELLITE TOBACCO MOSAIC VIRUS",
+  "kind": "all",
+  "n_contacts_asu": 7,
+  "bsa_A2": 1503.096679325252,
+  "apolar_fraction": 0.49880167132369857,
+  "n_ca_contacts_8A": 39.285714285714285,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   47.054130243343785,
+   78.42355040557297
+  ],
+  "depth_kJmol_contact_count": [
+   129.64285714285714,
+   518.5714285714286
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1A6C:TOBACCO RINGSPOT VIRUS CAPSID PROTEIN|TOBACCO RINGSPOT VIRUS CAPSID PROTEIN|all": {
+  "pdb": "1A6C",
+  "protein_a": "Q88894",
+  "protein_b": "Q88894",
+  "name_a": "TOBACCO RINGSPOT VIRUS CAPSID PROTEIN",
+  "name_b": "TOBACCO RINGSPOT VIRUS CAPSID PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 2943.407045793606,
+  "apolar_fraction": 0.6326637596229544,
+  "n_ca_contacts_8A": 97.2,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   116.87085409237982,
+   194.78475682063302
+  ],
+  "depth_kJmol_contact_count": [
+   320.76,
+   1283.04
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1ASJ:P1/MAHONEY POLIOVIRUS|P1/MAHONEY POLIOVIRUS|all": {
+  "pdb": "1ASJ",
+  "protein_a": null,
+  "protein_b": null,
+  "name_a": "P1/MAHONEY POLIOVIRUS",
+  "name_b": "P1/MAHONEY POLIOVIRUS",
+  "kind": "all",
+  "n_contacts_asu": 55,
+  "bsa_A2": 1367.969904936169,
+  "apolar_fraction": 0.5635103721979063,
+  "n_ca_contacts_8A": 40.945454545454545,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   48.37950185275659,
+   80.63250308792766
+  ],
+  "depth_kJmol_contact_count": [
+   135.12,
+   540.48
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1AUY:TURNIP YELLOW MOSAIC VIRUS|TURNIP YELLOW MOSAIC VIRUS|all": {
+  "pdb": "1AUY",
+  "protein_a": "P03608",
+  "protein_b": "P03608",
+  "name_a": "TURNIP YELLOW MOSAIC VIRUS",
+  "name_b": "TURNIP YELLOW MOSAIC VIRUS",
+  "kind": "all",
+  "n_contacts_asu": 19,
+  "bsa_A2": 1411.5422785024705,
+  "apolar_fraction": 0.5938560908559444,
+  "n_ca_contacts_8A": 46.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   52.608756999028856,
+   87.68126166504808
+  ],
+  "depth_kJmol_contact_count": [
+   151.79999999999998,
+   607.1999999999999
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1AYN:HUMAN RHINOVIRUS 16 COAT PROTEIN|HUMAN RHINOVIRUS 16 COAT PROTEIN|all": {
+  "pdb": "1AYN",
+  "protein_a": "Q82122",
+  "protein_b": "Q82122",
+  "name_a": "HUMAN RHINOVIRUS 16 COAT PROTEIN",
+  "name_b": "HUMAN RHINOVIRUS 16 COAT PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 45,
+  "bsa_A2": 1451.1483969307014,
+  "apolar_fraction": 0.5723743126700439,
+  "n_ca_contacts_8A": 43.977777777777774,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   52.12846015944701,
+   86.88076693241169
+  ],
+  "depth_kJmol_contact_count": [
+   145.12666666666664,
+   580.5066666666665
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP1)|PROTEIN (CRICKET PARALYSIS VIRUS, VP1)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP1)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP1)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 2647.880468117559,
+  "apolar_fraction": 0.47624380036961905,
+  "n_ca_contacts_8A": 78.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   79.14266059713532,
+   131.90443432855886
+  ],
+  "depth_kJmol_contact_count": [
+   257.4,
+   1029.6
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP1)|PROTEIN (CRICKET PARALYSIS VIRUS, VP2)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP1)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP2)",
+  "kind": "all",
+  "n_contacts_asu": 8,
+  "bsa_A2": 1034.6505281261257,
+  "apolar_fraction": 0.5946878210193653,
+  "n_ca_contacts_8A": 21.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   38.61585571319417,
+   64.35975952199028
+  ],
+  "depth_kJmol_contact_count": [
+   70.95,
+   283.8
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP1)|PROTEIN (CRICKET PARALYSIS VIRUS, VP3)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP1)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP3)",
+  "kind": "all",
+  "n_contacts_asu": 8,
+  "bsa_A2": 2964.945455695173,
+  "apolar_fraction": 0.5836444941753294,
+  "n_ca_contacts_8A": 80.25,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   108.6045539352598,
+   181.00758989209967
+  ],
+  "depth_kJmol_contact_count": [
+   264.825,
+   1059.3
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP1)|PROTEIN (CRICKET PARALYSIS VIRUS, VP4)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP1)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP4)",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 810.4847778505527,
+  "apolar_fraction": 0.6341623115289186,
+  "n_ca_contacts_8A": 18.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   32.257315775341276,
+   53.76219295890212
+  ],
+  "depth_kJmol_contact_count": [
+   61.05,
+   244.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP2)|PROTEIN (CRICKET PARALYSIS VIRUS, VP2)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP2)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP2)",
+  "kind": "all",
+  "n_contacts_asu": 3,
+  "bsa_A2": 2796.3925041152943,
+  "apolar_fraction": 0.5617412933499172,
+  "n_ca_contacts_8A": 77.66666666666667,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   98.58649215039739,
+   164.31082025066232
+  ],
+  "depth_kJmol_contact_count": [
+   256.3,
+   1025.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP2)|PROTEIN (CRICKET PARALYSIS VIRUS, VP3)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP2)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP3)",
+  "kind": "all",
+  "n_contacts_asu": 8,
+  "bsa_A2": 2163.378076640124,
+  "apolar_fraction": 0.5074431926225523,
+  "n_ca_contacts_8A": 57.75,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   68.8973931630394,
+   114.82898860506567
+  ],
+  "depth_kJmol_contact_count": [
+   190.575,
+   762.3
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP2)|PROTEIN (CRICKET PARALYSIS VIRUS, VP4)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP2)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP4)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 146.30461185530584,
+  "apolar_fraction": 0.6280373147712379,
+  "n_ca_contacts_8A": 4.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   5.766687259463652,
+   9.61114543243942
+  ],
+  "depth_kJmol_contact_count": [
+   13.2,
+   52.8
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP3)|PROTEIN (CRICKET PARALYSIS VIRUS, VP3)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP3)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP3)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 961.6025168141522,
+  "apolar_fraction": 0.5228786566588304,
+  "n_ca_contacts_8A": 24.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   31.555817886851088,
+   52.59302981141848
+  ],
+  "depth_kJmol_contact_count": [
+   79.19999999999999,
+   316.79999999999995
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP3)|PROTEIN (CRICKET PARALYSIS VIRUS, VP4)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP3)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP4)",
+  "kind": "all",
+  "n_contacts_asu": 10,
+  "bsa_A2": 547.9427826564641,
+  "apolar_fraction": 0.5927600848818145,
+  "n_ca_contacts_8A": 13.6,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   20.384360786056995,
+   33.97393464342832
+  ],
+  "depth_kJmol_contact_count": [
+   44.879999999999995,
+   179.51999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1B35:PROTEIN (CRICKET PARALYSIS VIRUS, VP4)|PROTEIN (CRICKET PARALYSIS VIRUS, VP4)|all": {
+  "pdb": "1B35",
+  "protein_a": "P13418",
+  "protein_b": "P13418",
+  "name_a": "PROTEIN (CRICKET PARALYSIS VIRUS, VP4)",
+  "name_b": "PROTEIN (CRICKET PARALYSIS VIRUS, VP4)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 1811.0730161843462,
+  "apolar_fraction": 0.6164300225213313,
+  "n_ca_contacts_8A": 45.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   70.06525020248336,
+   116.77541700413894
+  ],
+  "depth_kJmol_contact_count": [
+   148.5,
+   594.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "Q84771",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 1233.356575917558,
+  "apolar_fraction": 0.6300550217249774,
+  "n_ca_contacts_8A": 40.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   48.76969796574975,
+   81.28282994291625
+  ],
+  "depth_kJmol_contact_count": [
+   132.0,
+   528.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "Q84771",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 1073.3075485626746,
+  "apolar_fraction": 0.5621180698906919,
+  "n_ca_contacts_8A": 28.666666666666668,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   37.86471262239781,
+   63.10785437066302
+  ],
+  "depth_kJmol_contact_count": [
+   94.6,
+   378.4
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "Q84771",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 8,
+  "bsa_A2": 2302.2172535772124,
+  "apolar_fraction": 0.5683100126853728,
+  "n_ca_contacts_8A": 71.75,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   82.11349679687146,
+   136.85582799478576
+  ],
+  "depth_kJmol_contact_count": [
+   236.77499999999998,
+   947.0999999999999
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "O90754",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 734.2853831570144,
+  "apolar_fraction": 0.5175223488845303,
+  "n_ca_contacts_8A": 26.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   23.849370880210394,
+   39.74895146701732
+  ],
+  "depth_kJmol_contact_count": [
+   85.8,
+   343.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "Q84771",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)",
+  "kind": "all",
+  "n_contacts_asu": 3,
+  "bsa_A2": 713.4887967319582,
+  "apolar_fraction": 0.5181955992048332,
+  "n_ca_contacts_8A": 7.666666666666667,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   23.20405111546088,
+   38.67341852576814
+  ],
+  "depth_kJmol_contact_count": [
+   25.3,
+   101.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "Q84771",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 2256.6508185757066,
+  "apolar_fraction": 0.5745905576272907,
+  "n_ca_contacts_8A": 67.33333333333333,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   81.3777698290446,
+   135.62961638174102
+  ],
+  "depth_kJmol_contact_count": [
+   222.19999999999996,
+   888.7999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "O90754",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 531.7361140922703,
+  "apolar_fraction": 0.6881199402659886,
+  "n_ca_contacts_8A": 13.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   22.963772479649894,
+   38.27295413274983
+  ],
+  "depth_kJmol_contact_count": [
+   42.9,
+   171.6
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "Q84771",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 971.0884374528127,
+  "apolar_fraction": 0.6150985697279504,
+  "n_ca_contacts_8A": 26.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   37.487496238114666,
+   62.47916039685779
+  ],
+  "depth_kJmol_contact_count": [
+   87.44999999999999,
+   349.79999999999995
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1BBT",
+  "protein_a": "Q84771",
+  "protein_b": "O90754",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 8,
+  "bsa_A2": 693.3528365894617,
+  "apolar_fraction": 0.530097081569033,
+  "n_ca_contacts_8A": 23.25,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   23.067081220300427,
+   38.44513536716738
+  ],
+  "depth_kJmol_contact_count": [
+   76.725,
+   306.9
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1BBT:FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)|FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1BBT",
+  "protein_a": "O90754",
+  "protein_b": "O90754",
+  "name_a": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)",
+  "name_b": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 547.302838867018,
+  "apolar_fraction": 0.5756694907635973,
+  "n_ca_contacts_8A": 12.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   19.773513701104413,
+   32.95585616850736
+  ],
+  "depth_kJmol_contact_count": [
+   39.599999999999994,
+   158.39999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1C8E:FELINE PANLEUKOPENIA VIRUS CAPSID|FELINE PANLEUKOPENIA VIRUS CAPSID|all": {
+  "pdb": "1C8E",
+  "protein_a": "P24840",
+  "protein_b": "P24840",
+  "name_a": "FELINE PANLEUKOPENIA VIRUS CAPSID",
+  "name_b": "FELINE PANLEUKOPENIA VIRUS CAPSID",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 6374.933851485839,
+  "apolar_fraction": 0.5823557397963015,
+  "n_ca_contacts_8A": 204.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   232.99520207515857,
+   388.32533679193097
+  ],
+  "depth_kJmol_contact_count": [
+   673.1999999999999,
+   2692.7999999999997
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1CWP:Coat protein|Coat protein|all": {
+  "pdb": "1CWP",
+  "protein_a": "P03601",
+  "protein_b": "P03601",
+  "name_a": "Coat protein",
+  "name_b": "Coat protein",
+  "kind": "all",
+  "n_contacts_asu": 25,
+  "bsa_A2": 977.1460801742958,
+  "apolar_fraction": 0.5726080886842292,
+  "n_ca_contacts_8A": 27.08,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   35.11558498819495,
+   58.525974980324904
+  ],
+  "depth_kJmol_contact_count": [
+   89.36399999999999,
+   357.45599999999996
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1F15:COAT PROTEIN|COAT PROTEIN|all": {
+  "pdb": "1F15",
+  "protein_a": "P69466",
+  "protein_b": "P69466",
+  "name_a": "COAT PROTEIN",
+  "name_b": "COAT PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 15,
+  "bsa_A2": 1278.6852221775525,
+  "apolar_fraction": 0.5902099117242722,
+  "n_ca_contacts_8A": 34.93333333333333,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   47.364513356481226,
+   78.94085559413539
+  ],
+  "depth_kJmol_contact_count": [
+   115.27999999999999,
+   461.11999999999995
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1F2N:CAPSID PROTEIN|CAPSID PROTEIN|all": {
+  "pdb": "1F2N",
+  "protein_a": "Q86527",
+  "protein_b": "Q86527",
+  "name_a": "CAPSID PROTEIN",
+  "name_b": "CAPSID PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 21,
+  "bsa_A2": 1344.4549791333382,
+  "apolar_fraction": 0.5396458531074044,
+  "n_ca_contacts_8A": 39.142857142857146,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   45.53423482026827,
+   75.89039136711376
+  ],
+  "depth_kJmol_contact_count": [
+   129.17142857142858,
+   516.6857142857143
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1IHM:capsid protein|capsid protein|all": {
+  "pdb": "1IHM",
+  "protein_a": "Q83884",
+  "protein_b": "Q83884",
+  "name_a": "capsid protein",
+  "name_b": "capsid protein",
+  "kind": "all",
+  "n_contacts_asu": 19,
+  "bsa_A2": 2212.872326677376,
+  "apolar_fraction": 0.6023543784400995,
+  "n_ca_contacts_8A": 65.10526315789474,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   83.65489609851527,
+   139.4248268308588
+  ],
+  "depth_kJmol_contact_count": [
+   214.84736842105264,
+   859.3894736842105
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1JS9:Coat protein|Coat protein|all": {
+  "pdb": "1JS9",
+  "protein_a": "P03602",
+  "protein_b": "P03602",
+  "name_a": "Coat protein",
+  "name_b": "Coat protein",
+  "kind": "all",
+  "n_contacts_asu": 23,
+  "bsa_A2": 1145.4820586206206,
+  "apolar_fraction": 0.5785937299631673,
+  "n_ca_contacts_8A": 35.56521739130435,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   41.59536592804435,
+   69.32560988007391
+  ],
+  "depth_kJmol_contact_count": [
+   117.36521739130436,
+   469.4608695652174
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K3V:capsid protein VP2|capsid protein VP2|all": {
+  "pdb": "1K3V",
+  "protein_a": "P18546",
+  "protein_b": "P18546",
+  "name_a": "capsid protein VP2",
+  "name_b": "capsid protein VP2",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 6598.515752816183,
+  "apolar_fraction": 0.5599335595876608,
+  "n_ca_contacts_8A": 212.4,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   231.88128074935327,
+   386.4688012489221
+  ],
+  "depth_kJmol_contact_count": [
+   700.92,
+   2803.68
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:COAT PROTEIN VP1 (P1D)|COAT PROTEIN VP1 (P1D)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "COAT PROTEIN VP1 (P1D)",
+  "name_b": "COAT PROTEIN VP1 (P1D)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 1887.3369125557474,
+  "apolar_fraction": 0.47189550705252326,
+  "n_ca_contacts_8A": 55.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   55.895675793515544,
+   93.15945965585924
+  ],
+  "depth_kJmol_contact_count": [
+   181.5,
+   726.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120|COAT PROTEIN VP1 (P1D)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120",
+  "name_b": "COAT PROTEIN VP1 (P1D)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 2014.7331114341048,
+  "apolar_fraction": 0.5327263686872376,
+  "n_ca_contacts_8A": 62.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   67.36039927363971,
+   112.26733212273287
+  ],
+  "depth_kJmol_contact_count": [
+   204.6,
+   818.4
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:COAT PROTEIN VP1 (P1D)|COAT PROTEIN VP3 (P1C)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "COAT PROTEIN VP1 (P1D)",
+  "name_b": "COAT PROTEIN VP3 (P1C)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 3685.316560511128,
+  "apolar_fraction": 0.5679166680058454,
+  "n_ca_contacts_8A": 99.33333333333333,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   131.35371155192917,
+   218.92285258654857
+  ],
+  "depth_kJmol_contact_count": [
+   327.79999999999995,
+   1311.1999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:COAT PROTEIN VP1 (P1D)|COAT PROTEIN VP4 (P1A)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "COAT PROTEIN VP1 (P1D)",
+  "name_b": "COAT PROTEIN VP4 (P1A)",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 950.8111506021038,
+  "apolar_fraction": 0.5896231675188551,
+  "n_ca_contacts_8A": 29.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   35.184528919047104,
+   58.640881531745165
+  ],
+  "depth_kJmol_contact_count": [
+   95.69999999999999,
+   382.79999999999995
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120|CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120",
+  "name_b": "CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120",
+  "kind": "all",
+  "n_contacts_asu": 3,
+  "bsa_A2": 464.1821752184174,
+  "apolar_fraction": 0.6145869099399162,
+  "n_ca_contacts_8A": 12.333333333333334,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   17.90419091985858,
+   29.8403181997643
+  ],
+  "depth_kJmol_contact_count": [
+   40.7,
+   162.8
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120|COAT PROTEIN VP3 (P1C)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120",
+  "name_b": "COAT PROTEIN VP3 (P1C)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 2367.4575141814516,
+  "apolar_fraction": 0.5600953991251646,
+  "n_ca_contacts_8A": 72.33333333333333,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   83.21988936827564,
+   138.69981561379274
+  ],
+  "depth_kJmol_contact_count": [
+   238.69999999999996,
+   954.7999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120|COAT PROTEIN VP4 (P1A)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120",
+  "name_b": "COAT PROTEIN VP4 (P1A)",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 616.4248741191969,
+  "apolar_fraction": 0.5940000077887401,
+  "n_ca_contacts_8A": 21.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   22.979974410555776,
+   38.2999573509263
+  ],
+  "depth_kJmol_contact_count": [
+   69.3,
+   277.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:COAT PROTEIN VP3 (P1C)|COAT PROTEIN VP3 (P1C)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "COAT PROTEIN VP3 (P1C)",
+  "name_b": "COAT PROTEIN VP3 (P1C)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 599.5854742248652,
+  "apolar_fraction": 0.5976638229594581,
+  "n_ca_contacts_8A": 18.333333333333332,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   22.49008031190824,
+   37.483467186513735
+  ],
+  "depth_kJmol_contact_count": [
+   60.49999999999999,
+   241.99999999999997
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:COAT PROTEIN VP3 (P1C)|COAT PROTEIN VP4 (P1A)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "COAT PROTEIN VP3 (P1C)",
+  "name_b": "COAT PROTEIN VP4 (P1A)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 603.5089432709573,
+  "apolar_fraction": 0.5087208882895019,
+  "n_ca_contacts_8A": 12.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   19.26842493445123,
+   32.11404155741872
+  ],
+  "depth_kJmol_contact_count": [
+   39.599999999999994,
+   158.39999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1K5M:COAT PROTEIN VP4 (P1A)|COAT PROTEIN VP4 (P1A)|all": {
+  "pdb": "1K5M",
+  "protein_a": "P03303",
+  "protein_b": "P03303",
+  "name_a": "COAT PROTEIN VP4 (P1A)",
+  "name_b": "COAT PROTEIN VP4 (P1A)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 91.50819471142628,
+  "apolar_fraction": 0.1936507597696909,
+  "n_ca_contacts_8A": 0.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   1.1121468286108471,
+   1.8535780476847454
+  ],
+  "depth_kJmol_contact_count": [
+   0.0,
+   0.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1MQT:Polyprotein|Polyprotein|all": {
+  "pdb": "1MQT",
+  "protein_a": "Q8B8X4",
+  "protein_b": "Q8B8X4",
+  "name_a": "Polyprotein",
+  "name_b": "Polyprotein",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 1911.411633674229,
+  "apolar_fraction": 0.48002999466605945,
+  "n_ca_contacts_8A": 68.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   57.58449134807276,
+   95.97415224678792
+  ],
+  "depth_kJmol_contact_count": [
+   224.39999999999998,
+   897.5999999999999
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1MQT:Polyprotein|Polyprotein Capsid Protein|all": {
+  "pdb": "1MQT",
+  "protein_a": "Q8B8X4",
+  "protein_b": "Q8B8X4",
+  "name_a": "Polyprotein",
+  "name_b": "Polyprotein Capsid Protein",
+  "kind": "all",
+  "n_contacts_asu": 16,
+  "bsa_A2": 2492.411057045279,
+  "apolar_fraction": 0.5617997594209881,
+  "n_ca_contacts_8A": 75.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   87.87880710651936,
+   146.4646785108656
+  ],
+  "depth_kJmol_contact_count": [
+   247.5,
+   990.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1MQT:Polyprotein Capsid Protein|Polyprotein Capsid Protein|all": {
+  "pdb": "1MQT",
+  "protein_a": "Q8B8X4",
+  "protein_b": "Q8B8X4",
+  "name_a": "Polyprotein Capsid Protein",
+  "name_b": "Polyprotein Capsid Protein",
+  "kind": "all",
+  "n_contacts_asu": 31,
+  "bsa_A2": 931.5282291580295,
+  "apolar_fraction": 0.5532231029407999,
+  "n_ca_contacts_8A": 28.774193548387096,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   32.34292275196166,
+   53.90487125326943
+  ],
+  "depth_kJmol_contact_count": [
+   94.95483870967742,
+   379.81935483870967
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1MVM:PROTEIN (MURINE MINUTE VIRUS COAT PROTEIN)|PROTEIN (MURINE MINUTE VIRUS COAT PROTEIN)|all": {
+  "pdb": "1MVM",
+  "protein_a": "P07302",
+  "protein_b": "P07302",
+  "name_a": "PROTEIN (MURINE MINUTE VIRUS COAT PROTEIN)",
+  "name_b": "PROTEIN (MURINE MINUTE VIRUS COAT PROTEIN)",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 6369.756987592989,
+  "apolar_fraction": 0.5555279372962473,
+  "n_ca_contacts_8A": 197.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   222.08115279444615,
+   370.13525465741026
+  ],
+  "depth_kJmol_contact_count": [
+   650.0999999999999,
+   2600.3999999999996
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1NY7:COWPEA MOSAIC VIRUS, SMALL (S) SUBUNIT|COWPEA MOSAIC VIRUS, SMALL (S) SUBUNIT|all": {
+  "pdb": "1NY7",
+  "protein_a": "P03599",
+  "protein_b": "P03599",
+  "name_a": "COWPEA MOSAIC VIRUS, SMALL (S) SUBUNIT",
+  "name_b": "COWPEA MOSAIC VIRUS, SMALL (S) SUBUNIT",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 1607.8004841952534,
+  "apolar_fraction": 0.5429885057803273,
+  "n_ca_contacts_8A": 51.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   54.790558374080796,
+   91.31759729013466
+  ],
+  "depth_kJmol_contact_count": [
+   169.95,
+   679.8
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1NY7:COWPEA MOSAIC VIRUS, LARGE (L) SUBUNIT|COWPEA MOSAIC VIRUS, SMALL (S) SUBUNIT|all": {
+  "pdb": "1NY7",
+  "protein_a": "P03599",
+  "protein_b": "P03599",
+  "name_a": "COWPEA MOSAIC VIRUS, LARGE (L) SUBUNIT",
+  "name_b": "COWPEA MOSAIC VIRUS, SMALL (S) SUBUNIT",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 2515.677297831296,
+  "apolar_fraction": 0.6125971193973466,
+  "n_ca_contacts_8A": 94.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   96.71922675720307,
+   161.19871126200513
+  ],
+  "depth_kJmol_contact_count": [
+   311.84999999999997,
+   1247.3999999999999
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1NY7:COWPEA MOSAIC VIRUS, LARGE (L) SUBUNIT|COWPEA MOSAIC VIRUS, LARGE (L) SUBUNIT|all": {
+  "pdb": "1NY7",
+  "protein_a": "P03599",
+  "protein_b": "P03599",
+  "name_a": "COWPEA MOSAIC VIRUS, LARGE (L) SUBUNIT",
+  "name_b": "COWPEA MOSAIC VIRUS, LARGE (L) SUBUNIT",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 2162.7226045045554,
+  "apolar_fraction": 0.5451140371163652,
+  "n_ca_contacts_8A": 55.2,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   73.98967504854576,
+   123.3161250809096
+  ],
+  "depth_kJmol_contact_count": [
+   182.16,
+   728.64
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1OHF:p70|p70|all": {
+  "pdb": "1OHF",
+  "protein_a": "Q4TVT6",
+  "protein_b": "Q4TVT6",
+  "name_a": "p70",
+  "name_b": "p70",
+  "kind": "all",
+  "n_contacts_asu": 66,
+  "bsa_A2": 1667.6337903502608,
+  "apolar_fraction": 0.598756523613328,
+  "n_ca_contacts_8A": 48.89393939393939,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   62.666274904492234,
+   104.44379150748706
+  ],
+  "depth_kJmol_contact_count": [
+   161.35,
+   645.4
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1OHG:MAJOR CAPSID PROTEIN|MAJOR CAPSID PROTEIN|all": {
+  "pdb": "1OHG",
+  "protein_a": "P49861",
+  "protein_b": "P49861",
+  "name_a": "MAJOR CAPSID PROTEIN",
+  "name_b": "MAJOR CAPSID PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 63,
+  "bsa_A2": 1760.3471311554156,
+  "apolar_fraction": 0.5512231011685751,
+  "n_ca_contacts_8A": null,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   60.89878973928314,
+   101.49798289880523
+  ],
+  "depth_kJmol_contact_count": null,
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1QGT:PROTEIN (HBV CAPSID PROTEIN)|PROTEIN (HBV CAPSID PROTEIN)|all": {
+  "pdb": "1QGT",
+  "protein_a": "Q67855",
+  "protein_b": "Q67855",
+  "name_a": "PROTEIN (HBV CAPSID PROTEIN)",
+  "name_b": "PROTEIN (HBV CAPSID PROTEIN)",
+  "kind": "all",
+  "n_contacts_asu": 12,
+  "bsa_A2": 2069.6835975177037,
+  "apolar_fraction": 0.6844543232398259,
+  "n_ca_contacts_8A": 50.666666666666664,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   88.90605988909725,
+   148.17676648182876
+  ],
+  "depth_kJmol_contact_count": [
+   167.2,
+   668.8
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1S58:B19 parvovirus capsid|B19 parvovirus capsid|all": {
+  "pdb": "1S58",
+  "protein_a": "Q9PZT0",
+  "protein_b": "Q9PZT0",
+  "name_a": "B19 parvovirus capsid",
+  "name_b": "B19 parvovirus capsid",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 5305.088447755512,
+  "apolar_fraction": 0.6066364094056934,
+  "n_ca_contacts_8A": 175.2,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   201.9779855203335,
+   336.62997586722247
+  ],
+  "depth_kJmol_contact_count": [
+   578.16,
+   2312.64
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1SVA:SIMIAN VIRUS 40|SIMIAN VIRUS 40|all": {
+  "pdb": "1SVA",
+  "protein_a": "P03087",
+  "protein_b": "P03087",
+  "name_a": "SIMIAN VIRUS 40",
+  "name_b": "SIMIAN VIRUS 40",
+  "kind": "all",
+  "n_contacts_asu": 51,
+  "bsa_A2": 2895.305496051953,
+  "apolar_fraction": 0.5826686640793152,
+  "n_ca_contacts_8A": 93.92156862745098,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   105.87635757710704,
+   176.46059596184506
+  ],
+  "depth_kJmol_contact_count": [
+   309.94117647058823,
+   1239.764705882353
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 2005.5222212966505,
+  "apolar_fraction": 0.6329135886544828,
+  "n_ca_contacts_8A": 60.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   79.66266542716218,
+   132.7711090452703
+  ],
+  "depth_kJmol_contact_count": [
+   198.0,
+   792.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 1706.1567407851064,
+  "apolar_fraction": 0.6088660300433865,
+  "n_ca_contacts_8A": 49.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   65.19639851626178,
+   108.66066419376962
+  ],
+  "depth_kJmol_contact_count": [
+   161.7,
+   646.8
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 8,
+  "bsa_A2": 2389.3648818303222,
+  "apolar_fraction": 0.5831217818944604,
+  "n_ca_contacts_8A": 64.75,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   87.44292480200615,
+   145.73820800334357
+  ],
+  "depth_kJmol_contact_count": [
+   213.67499999999998,
+   854.6999999999999
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 4,
+  "bsa_A2": 464.13005437508116,
+  "apolar_fraction": 0.4864454880622692,
+  "n_ca_contacts_8A": 11.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   14.169574408967833,
+   23.615957348279718
+  ],
+  "depth_kJmol_contact_count": [
+   36.3,
+   145.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)",
+  "kind": "all",
+  "n_contacts_asu": 3,
+  "bsa_A2": 456.8343952215928,
+  "apolar_fraction": 0.6761920742450459,
+  "n_ca_contacts_8A": 12.666666666666666,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   19.387053358006373,
+   32.311755596677294
+  ],
+  "depth_kJmol_contact_count": [
+   41.8,
+   167.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 2364.2919452569718,
+  "apolar_fraction": 0.5770762017431976,
+  "n_ca_contacts_8A": 84.33333333333333,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   85.62827639385914,
+   142.71379398976524
+  ],
+  "depth_kJmol_contact_count": [
+   278.29999999999995,
+   1113.1999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 72.96387183438075,
+  "apolar_fraction": 0.9354937625637006,
+  "n_ca_contacts_8A": 3.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   4.283824821315855,
+   7.139708035526426
+  ],
+  "depth_kJmol_contact_count": [
+   9.899999999999999,
+   39.599999999999994
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 754.7433673599568,
+  "apolar_fraction": 0.5671457744015295,
+  "n_ca_contacts_8A": 20.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   26.864387345240804,
+   44.77397890873467
+  ],
+  "depth_kJmol_contact_count": [
+   66.0,
+   264.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 8,
+  "bsa_A2": 508.90456045672215,
+  "apolar_fraction": 0.5916367778989392,
+  "n_ca_contacts_8A": 16.25,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   18.896198430563928,
+   31.49366405093988
+  ],
+  "depth_kJmol_contact_count": [
+   53.625,
+   214.5
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1TME:THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)|THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)|all": {
+  "pdb": "1TME",
+  "protein_a": "P13899",
+  "protein_b": "P13899",
+  "name_a": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)",
+  "name_b": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 482.700356857462,
+  "apolar_fraction": 0.6662448865432596,
+  "n_ca_contacts_8A": 12.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   20.18340540812278,
+   33.63900901353797
+  ],
+  "depth_kJmol_contact_count": [
+   39.599999999999994,
+   158.39999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "1WCD:MAJOR STRUCTURAL PROTEIN VP2|MAJOR STRUCTURAL PROTEIN VP2|all": {
+  "pdb": "1WCD",
+  "protein_a": "P15480",
+  "protein_b": "P15480",
+  "name_a": "MAJOR STRUCTURAL PROTEIN VP2",
+  "name_b": "MAJOR STRUCTURAL PROTEIN VP2",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 3007.3234913858482,
+  "apolar_fraction": 0.5052730539423086,
+  "n_ca_contacts_8A": 86.2,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   95.36504536922897,
+   158.94174228204824
+  ],
+  "depth_kJmol_contact_count": [
+   284.46,
+   1137.84
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2BUK:COAT PROTEIN|COAT PROTEIN|all": {
+  "pdb": "2BUK",
+  "protein_a": "P03606",
+  "protein_b": "P03606",
+  "name_a": "COAT PROTEIN",
+  "name_b": "COAT PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 1556.3297761572019,
+  "apolar_fraction": 0.5012399175195456,
+  "n_ca_contacts_8A": 37.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   48.95873763788545,
+   81.5978960631424
+  ],
+  "depth_kJmol_contact_count": [
+   122.1,
+   488.4
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2GH8:Capsid protein|Capsid protein|all": {
+  "pdb": "2GH8",
+  "protein_a": "P36285",
+  "protein_b": "P36285",
+  "name_a": "Capsid protein",
+  "name_b": "Capsid protein",
+  "kind": "all",
+  "n_contacts_asu": 31,
+  "bsa_A2": 1828.9858626352257,
+  "apolar_fraction": 0.5772988799708745,
+  "n_ca_contacts_8A": 50.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   66.26649471126275,
+   110.44415785210458
+  ],
+  "depth_kJmol_contact_count": [
+   165.0,
+   660.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 2616.1828841411675,
+  "apolar_fraction": 0.5538614807829906,
+  "n_ca_contacts_8A": 88.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   90.93942364891086,
+   151.5657060815181
+  ],
+  "depth_kJmol_contact_count": [
+   290.4,
+   1161.6
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 1699.2365338249517,
+  "apolar_fraction": 0.5904758986194235,
+  "n_ca_contacts_8A": 55.666666666666664,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   62.97076184183976,
+   104.95126973639961
+  ],
+  "depth_kJmol_contact_count": [
+   183.7,
+   734.8
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 3404.094578907843,
+  "apolar_fraction": 0.590462730448467,
+  "n_ca_contacts_8A": 96.66666666666667,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   126.1470338901612,
+   210.24505648360199
+  ],
+  "depth_kJmol_contact_count": [
+   319.0,
+   1276.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 762.2264088561333,
+  "apolar_fraction": 0.5281143948870317,
+  "n_ca_contacts_8A": 20.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   25.26358227955505,
+   42.105970465925076
+  ],
+  "depth_kJmol_contact_count": [
+   66.0,
+   264.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)",
+  "kind": "all",
+  "n_contacts_asu": 3,
+  "bsa_A2": 501.79367760375527,
+  "apolar_fraction": 0.617351122638428,
+  "n_ca_contacts_8A": 10.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   19.441974189048885,
+   32.40329031508147
+  ],
+  "depth_kJmol_contact_count": [
+   33.0,
+   132.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 2439.2333016932207,
+  "apolar_fraction": 0.5830364344711572,
+  "n_ca_contacts_8A": 80.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   89.25488003204399,
+   148.75813338673998
+  ],
+  "depth_kJmol_contact_count": [
+   264.0,
+   1056.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 503.386446866994,
+  "apolar_fraction": 0.5632454045216738,
+  "n_ca_contacts_8A": 17.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   17.794349257773554,
+   29.65724876295592
+  ],
+  "depth_kJmol_contact_count": [
+   56.099999999999994,
+   224.39999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)",
+  "kind": "all",
+  "n_contacts_asu": 6,
+  "bsa_A2": 741.6258156971074,
+  "apolar_fraction": 0.6075999898628557,
+  "n_ca_contacts_8A": 21.333333333333332,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   28.280398959130554,
+   47.13399826521759
+  ],
+  "depth_kJmol_contact_count": [
+   70.39999999999999,
+   281.59999999999997
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 10,
+  "bsa_A2": 605.2401848323005,
+  "apolar_fraction": 0.5862241624427132,
+  "n_ca_contacts_8A": 17.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   22.267650946186077,
+   37.11275157697679
+  ],
+  "depth_kJmol_contact_count": [
+   56.099999999999994,
+   224.39999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2MEV:MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)|MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)|all": {
+  "pdb": "2MEV",
+  "protein_a": "P12296",
+  "protein_b": "P12296",
+  "name_a": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)",
+  "name_b": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)",
+  "kind": "all",
+  "n_contacts_asu": 2,
+  "bsa_A2": 518.7442864632495,
+  "apolar_fraction": 0.6389302945157885,
+  "n_ca_contacts_8A": 12.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   20.801264757351035,
+   34.668774595585056
+  ],
+  "depth_kJmol_contact_count": [
+   39.599999999999994,
+   158.39999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "2VF1:CAPSID PROTEIN|CAPSID PROTEIN|all": {
+  "pdb": "2VF1",
+  "protein_a": "Q9Q1V2",
+  "protein_b": "Q9Q1V2",
+  "name_a": "CAPSID PROTEIN",
+  "name_b": "CAPSID PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 14,
+  "bsa_A2": 3074.5611194586777,
+  "apolar_fraction": 0.6227153554813056,
+  "n_ca_contacts_8A": 84.64285714285714,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   120.15881614761217,
+   200.2646935793536
+  ],
+  "depth_kJmol_contact_count": [
+   279.32142857142856,
+   1117.2857142857142
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "3J7W:Major capsid protein 10A|Major capsid protein 10A|all": {
+  "pdb": "3J7W",
+  "protein_a": "P19726",
+  "protein_b": "P19726",
+  "name_a": "Major capsid protein 10A",
+  "name_b": "Major capsid protein 10A",
+  "kind": "all",
+  "n_contacts_asu": 63,
+  "bsa_A2": 2034.6002160990702,
+  "apolar_fraction": 0.5800449786370361,
+  "n_ca_contacts_8A": null,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   74.06681893624022,
+   123.44469822706704
+  ],
+  "depth_kJmol_contact_count": null,
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "3P0S:Capsid protein VP|Capsid protein VP|all": {
+  "pdb": "3P0S",
+  "protein_a": "Q8V0M6",
+  "protein_b": "Q8V0M6",
+  "name_a": "Capsid protein VP",
+  "name_b": "Capsid protein VP",
+  "kind": "all",
+  "n_contacts_asu": 5,
+  "bsa_A2": 4929.398850183823,
+  "apolar_fraction": 0.5480352802066174,
+  "n_ca_contacts_8A": 140.4,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   169.54516597174563,
+   282.575276619576
+  ],
+  "depth_kJmol_contact_count": [
+   463.32,
+   1853.28
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "4SBV:SOUTHERN BEAN MOSAIC VIRUS COAT PROTEIN|SOUTHERN BEAN MOSAIC VIRUS COAT PROTEIN|all": {
+  "pdb": "4SBV",
+  "protein_a": "P03607",
+  "protein_b": "P03607",
+  "name_a": "SOUTHERN BEAN MOSAIC VIRUS COAT PROTEIN",
+  "name_b": "SOUTHERN BEAN MOSAIC VIRUS COAT PROTEIN",
+  "kind": "all",
+  "n_contacts_asu": 17,
+  "bsa_A2": 1694.5797262606802,
+  "apolar_fraction": 0.5273610579382598,
+  "n_ca_contacts_8A": 51.1764705882353,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   56.08581021796986,
+   93.47635036328309
+  ],
+  "depth_kJmol_contact_count": [
+   168.88235294117646,
+   675.5294117647059
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Major capsid protein|Major capsid protein|intra_tile": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD2",
+  "protein_b": "G8HBD2",
+  "name_a": "Major capsid protein",
+  "name_b": "Major capsid protein",
+  "kind": "intra_tile",
+  "n_contacts_asu": 32,
+  "bsa_A2": 10725.234063676118,
+  "apolar_fraction": 0.49720407438142833,
+  "n_ca_contacts_8A": 291.0625,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   334.67586351668075,
+   557.7931058611346
+  ],
+  "depth_kJmol_contact_count": [
+   960.5062499999999,
+   3842.0249999999996
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Major capsid protein|Small capsomere-interacting protein|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD2",
+  "protein_b": "Q25BW6",
+  "name_a": "Major capsid protein",
+  "name_b": "Small capsomere-interacting protein",
+  "kind": "unassigned",
+  "n_contacts_asu": 60,
+  "bsa_A2": 2325.2263633138186,
+  "apolar_fraction": 0.598190005574777,
+  "n_ca_contacts_8A": 50.6,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   87.29458926660263,
+   145.49098211100437
+  ],
+  "depth_kJmol_contact_count": [
+   166.98,
+   667.92
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Major capsid protein|Major capsid protein|inter_tile": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD2",
+  "protein_b": "G8HBD2",
+  "name_a": "Major capsid protein",
+  "name_b": "Major capsid protein",
+  "kind": "inter_tile",
+  "n_contacts_asu": 64,
+  "bsa_A2": 3405.1909658606432,
+  "apolar_fraction": 0.59381194307539,
+  "n_ca_contacts_8A": 76.875,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   126.90342269541448,
+   211.50570449235744
+  ],
+  "depth_kJmol_contact_count": [
+   253.6875,
+   1014.75
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Major capsid protein|Triplex capsid protein 2|inter_tile": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD2",
+  "protein_b": "G8H8D9",
+  "name_a": "Major capsid protein",
+  "name_b": "Triplex capsid protein 2",
+  "kind": "inter_tile",
+  "n_contacts_asu": 100,
+  "bsa_A2": 612.6125693274847,
+  "apolar_fraction": 0.48824221724014816,
+  "n_ca_contacts_8A": 14.68,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   18.77172431033318,
+   31.28620718388863
+  ],
+  "depth_kJmol_contact_count": [
+   48.443999999999996,
+   193.77599999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Major capsid protein|Triplex capsid protein 1|inter_tile": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD2",
+  "protein_b": "F8REX2",
+  "name_a": "Major capsid protein",
+  "name_b": "Triplex capsid protein 1",
+  "kind": "inter_tile",
+  "n_contacts_asu": 53,
+  "bsa_A2": 672.6224295382218,
+  "apolar_fraction": 0.5020415896840326,
+  "n_ca_contacts_8A": 17.339622641509433,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   21.19307506419002,
+   35.321791773650034
+  ],
+  "depth_kJmol_contact_count": [
+   57.220754716981126,
+   228.8830188679245
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Small capsomere-interacting protein|Small capsomere-interacting protein|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "Q25BW6",
+  "protein_b": "Q25BW6",
+  "name_a": "Small capsomere-interacting protein",
+  "name_b": "Small capsomere-interacting protein",
+  "kind": "unassigned",
+  "n_contacts_asu": 30,
+  "bsa_A2": 770.3005114153693,
+  "apolar_fraction": 0.6696696488135155,
+  "n_ca_contacts_8A": 16.133333333333333,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   32.374549746994816,
+   53.95758291165803
+  ],
+  "depth_kJmol_contact_count": [
+   53.239999999999995,
+   212.95999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 1|Major capsid protein|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "F8RFA1",
+  "protein_b": "G8HBD2",
+  "name_a": "Capsid vertex component 1",
+  "name_b": "Major capsid protein",
+  "kind": "unassigned",
+  "n_contacts_asu": 4,
+  "bsa_A2": 1086.7795606609893,
+  "apolar_fraction": 0.5904576230941943,
+  "n_ca_contacts_8A": 31.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   40.27292105526849,
+   67.12153509211416
+  ],
+  "depth_kJmol_contact_count": [
+   102.3,
+   409.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 2|Major capsid protein|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD8",
+  "protein_b": "G8HBD2",
+  "name_a": "Capsid vertex component 2",
+  "name_b": "Major capsid protein",
+  "kind": "unassigned",
+  "n_contacts_asu": 2,
+  "bsa_A2": 741.3914096313378,
+  "apolar_fraction": 0.591552306087031,
+  "n_ca_contacts_8A": 14.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   27.52476604753422,
+   45.87461007922371
+  ],
+  "depth_kJmol_contact_count": [
+   46.199999999999996,
+   184.79999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Triplex capsid protein 1|Triplex capsid protein 2|intra_tile": {
+  "pdb": "6CGR",
+  "protein_a": "F8REX2",
+  "protein_b": "G8H8D9",
+  "name_a": "Triplex capsid protein 1",
+  "name_b": "Triplex capsid protein 2",
+  "kind": "intra_tile",
+  "n_contacts_asu": 20,
+  "bsa_A2": 4051.0966769953193,
+  "apolar_fraction": 0.5726905171607488,
+  "n_ca_contacts_8A": 93.3,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   145.60474709780436,
+   242.6745784963406
+  ],
+  "depth_kJmol_contact_count": [
+   307.89,
+   1231.56
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 1|Triplex capsid protein 1|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "F8RFA1",
+  "protein_b": "F8REX2",
+  "name_a": "Capsid vertex component 1",
+  "name_b": "Triplex capsid protein 1",
+  "kind": "unassigned",
+  "n_contacts_asu": 4,
+  "bsa_A2": 316.2071535075173,
+  "apolar_fraction": 0.4441784777002657,
+  "n_ca_contacts_8A": 5.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   8.814793382323009,
+   14.691322303871683
+  ],
+  "depth_kJmol_contact_count": [
+   16.5,
+   66.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Triplex capsid protein 2|Triplex capsid protein 2|intra_tile": {
+  "pdb": "6CGR",
+  "protein_a": "G8H8D9",
+  "protein_b": "G8H8D9",
+  "name_a": "Triplex capsid protein 2",
+  "name_b": "Triplex capsid protein 2",
+  "kind": "intra_tile",
+  "n_contacts_asu": 10,
+  "bsa_A2": 6005.18163455658,
+  "apolar_fraction": 0.6828805429097472,
+  "n_ca_contacts_8A": 111.2,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   257.36756957052074,
+   428.9459492842012
+  ],
+  "depth_kJmol_contact_count": [
+   366.96,
+   1467.84
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Triplex capsid protein 2|Triplex capsid protein 2|inter_tile": {
+  "pdb": "6CGR",
+  "protein_a": "G8H8D9",
+  "protein_b": "G8H8D9",
+  "name_a": "Triplex capsid protein 2",
+  "name_b": "Triplex capsid protein 2",
+  "kind": "inter_tile",
+  "n_contacts_asu": 6,
+  "bsa_A2": 98.89392878993247,
+  "apolar_fraction": 0.12167104353240538,
+  "n_ca_contacts_8A": 0.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   0.7551614268345259,
+   1.258602378057543
+  ],
+  "depth_kJmol_contact_count": [
+   0.0,
+   0.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 1|Triplex capsid protein 2|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "F8RFA1",
+  "protein_b": "G8H8D9",
+  "name_a": "Capsid vertex component 1",
+  "name_b": "Triplex capsid protein 2",
+  "kind": "unassigned",
+  "n_contacts_asu": 4,
+  "bsa_A2": 401.23541725705826,
+  "apolar_fraction": 0.5692400015850236,
+  "n_ca_contacts_8A": 12.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   14.334336902095366,
+   23.890561503492275
+  ],
+  "depth_kJmol_contact_count": [
+   39.599999999999994,
+   158.39999999999998
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 2|Triplex capsid protein 1|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD8",
+  "protein_b": "F8REX2",
+  "name_a": "Capsid vertex component 2",
+  "name_b": "Triplex capsid protein 1",
+  "kind": "unassigned",
+  "n_contacts_asu": 4,
+  "bsa_A2": 831.6005762691525,
+  "apolar_fraction": 0.6566349176888363,
+  "n_ca_contacts_8A": 10.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   34.27059857052684,
+   57.11766428421141
+  ],
+  "depth_kJmol_contact_count": [
+   34.65,
+   138.6
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 2|Triplex capsid protein 2|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD8",
+  "protein_b": "G8H8D9",
+  "name_a": "Capsid vertex component 2",
+  "name_b": "Triplex capsid protein 2",
+  "kind": "unassigned",
+  "n_contacts_asu": 4,
+  "bsa_A2": 373.00342658008117,
+  "apolar_fraction": 0.45220538583925557,
+  "n_ca_contacts_8A": 5.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   10.58599018344399,
+   17.64331697240665
+  ],
+  "depth_kJmol_contact_count": [
+   16.5,
+   66.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 1|Capsid vertex component 2|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "F8RFA1",
+  "protein_b": "G8HBD8",
+  "name_a": "Capsid vertex component 1",
+  "name_b": "Capsid vertex component 2",
+  "kind": "unassigned",
+  "n_contacts_asu": 4,
+  "bsa_A2": 3623.8560217386894,
+  "apolar_fraction": 0.6226887269444532,
+  "n_ca_contacts_8A": 89.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   141.62009221653312,
+   236.03348702755522
+  ],
+  "depth_kJmol_contact_count": [
+   295.34999999999997,
+   1181.3999999999999
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 1|Large tegument protein deneddylase|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "F8RFA1",
+  "protein_b": "G8HBF0",
+  "name_a": "Capsid vertex component 1",
+  "name_b": "Large tegument protein deneddylase",
+  "kind": "unassigned",
+  "n_contacts_asu": 2,
+  "bsa_A2": 1323.9589060464205,
+  "apolar_fraction": 0.6272300021547793,
+  "n_ca_contacts_8A": 21.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   52.11758267261897,
+   86.8626377876983
+  ],
+  "depth_kJmol_contact_count": [
+   69.3,
+   277.2
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 2|Capsid vertex component 2|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD8",
+  "protein_b": "G8HBD8",
+  "name_a": "Capsid vertex component 2",
+  "name_b": "Capsid vertex component 2",
+  "kind": "unassigned",
+  "n_contacts_asu": 2,
+  "bsa_A2": 2154.178267446324,
+  "apolar_fraction": 0.574512855499109,
+  "n_ca_contacts_8A": 58.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   77.67197103829247,
+   129.45328506382077
+  ],
+  "depth_kJmol_contact_count": [
+   191.39999999999998,
+   765.5999999999999
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Capsid vertex component 2|Large tegument protein deneddylase|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBD8",
+  "protein_b": "G8HBF0",
+  "name_a": "Capsid vertex component 2",
+  "name_b": "Large tegument protein deneddylase",
+  "kind": "unassigned",
+  "n_contacts_asu": 8,
+  "bsa_A2": 1267.2382292544708,
+  "apolar_fraction": 0.7526300543377943,
+  "n_ca_contacts_8A": 22.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   59.85807659402928,
+   99.76346099004878
+  ],
+  "depth_kJmol_contact_count": [
+   74.25,
+   297.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "6CGR:Large tegument protein deneddylase|Large tegument protein deneddylase|unassigned": {
+  "pdb": "6CGR",
+  "protein_a": "G8HBF0",
+  "protein_b": "G8HBF0",
+  "name_a": "Large tegument protein deneddylase",
+  "name_b": "Large tegument protein deneddylase",
+  "kind": "unassigned",
+  "n_contacts_asu": 2,
+  "bsa_A2": 56.44349270621348,
+  "apolar_fraction": 1.0,
+  "n_ca_contacts_8A": 0.0,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   3.542393602241958,
+   5.90398933706993
+  ],
+  "depth_kJmol_contact_count": [
+   0.0,
+   0.0
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "7VI9:Major capsid protein|Major capsid protein|all": {
+  "pdb": "7VI9",
+  "protein_a": "P03713",
+  "protein_b": "P03713",
+  "name_a": "Major capsid protein",
+  "name_b": "Major capsid protein",
+  "kind": "all",
+  "n_contacts_asu": 55,
+  "bsa_A2": 1206.6357789735355,
+  "apolar_fraction": 0.5322038092936734,
+  "n_ca_contacts_8A": 35.56363636363636,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   40.3029756760646,
+   67.17162612677433
+  ],
+  "depth_kJmol_contact_count": [
+   117.35999999999999,
+   469.43999999999994
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "7VIK:Major capsid protein|Major capsid protein|inter_tile": {
+  "pdb": "7VIK",
+  "protein_a": "P03713",
+  "protein_b": "P03713",
+  "name_a": "Major capsid protein",
+  "name_b": "Major capsid protein",
+  "kind": "inter_tile",
+  "n_contacts_asu": 35,
+  "bsa_A2": 1264.3200818905427,
+  "apolar_fraction": 0.5177984590010986,
+  "n_ca_contacts_8A": 39.74285714285714,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   41.08664925786425,
+   68.47774876310709
+  ],
+  "depth_kJmol_contact_count": [
+   131.15142857142857,
+   524.6057142857143
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "7VIK:Major capsid protein|Major capsid protein|intra_tile": {
+  "pdb": "7VIK",
+  "protein_a": "P03713",
+  "protein_b": "P03713",
+  "name_a": "Major capsid protein",
+  "name_b": "Major capsid protein",
+  "kind": "intra_tile",
+  "n_contacts_asu": 16,
+  "bsa_A2": 4954.677479975086,
+  "apolar_fraction": 0.5489440393218665,
+  "n_ca_contacts_8A": 170.5,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   170.69720041120573,
+   284.4953340186762
+  ],
+  "depth_kJmol_contact_count": [
+   562.65,
+   2250.6
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "7VIK:Capsid decoration protein|Major capsid protein|inter_tile": {
+  "pdb": "7VIK",
+  "protein_a": "P03712",
+  "protein_b": "P03713",
+  "name_a": "Capsid decoration protein",
+  "name_b": "Major capsid protein",
+  "kind": "inter_tile",
+  "n_contacts_asu": 80,
+  "bsa_A2": 545.6392426250559,
+  "apolar_fraction": 0.48699053799960257,
+  "n_ca_contacts_8A": 15.15,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   16.676659268542597,
+   27.794432114237658
+  ],
+  "depth_kJmol_contact_count": [
+   49.995,
+   199.98
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ },
+ "7VIK:Capsid decoration protein|Capsid decoration protein|intra_tile": {
+  "pdb": "7VIK",
+  "protein_a": "P03712",
+  "protein_b": "P03712",
+  "name_a": "Capsid decoration protein",
+  "name_b": "Capsid decoration protein",
+  "kind": "intra_tile",
+  "n_contacts_asu": 14,
+  "bsa_A2": 1183.879031240189,
+  "apolar_fraction": 0.5423427162564372,
+  "n_ca_contacts_8A": 40.714285714285715,
+  "depth_kJmol_hydrophobic_upper_bound": [
+   40.29619831919091,
+   67.16033053198485
+  ],
+  "depth_kJmol_contact_count": [
+   134.35714285714286,
+   537.4285714285714
+  ],
+  "status": "educated_guess",
+  "split_use": "none",
+  "missing": [
+   "stiffness_N_per_m",
+   "rupture_extension_nm",
+   "rupture_force_nN",
+   "torsion_stiffness"
+  ],
+  "note": "Placeholder, order of magnitude only. Two routes: hydrophobic burial (upper bound on net binding) and Calpha-pair count within 8 A x 6.6 kJ/mol (Cieplak). They disagree by 3-8x here, and both exceed the tens of kJ/mol typical of protein-protein binding: the 8 A pair count is much denser than Cieplak's native-contact map, so the contact route is the less trustworthy. BSA is the more robust quantity; use it for RELATIVE strength between connection types. Stiffness, rupture extension, rupture force and torsion of the glue are NOT available: no source found. Replace with measured or MD/SMD-derived values."
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "contact_energy_native": {
+  "value": 1.1e-20,
+  "unit": "J",
+  "kJ_per_mol": 6.6,
+  "kelvin": 800,
+  "force_pN_per_A": 110.0,
+  "source": "cieplak2013",
+  "verification": "verbatim_text",
+  "note": "Energy of one native residue-residue contact in the coarse-grained model, from 'eps/A = 110 pN' fitted to protein-stretching experiments (~800 K). The same paper finds capsid stiffness fits better if eps is doubled, so treat as +-2x."
+ },
+ "hydrophobic_burial_energy_density": {
+  "value": [
+   15.0,
+   25.0
+  ],
+  "unit": "cal/mol/A^2",
+  "source": "hydrophobic_excerpts",
+  "verification": "search_excerpt",
+  "note": "Free energy per buried apolar area. Hydrophobic term only: polar desolvation costs offset part of it, so applied to apolar buried area it is an UPPER BOUND on net binding free energy."
+ },
+ "capsid_spring_constant_range": {
+  "value": [
+   0.018,
+   1.3
+  ],
+  "unit": "N/m",
+  "source": "jvi2024",
+  "verification": "search_excerpt",
+  "note": "across viruses"
+ },
+ "capsid_youngs_modulus_range": {
+  "value": [
+   0.14,
+   2.8
+  ],
+  "unit": "GPa",
+  "source": "jvi2024",
+  "verification": "search_excerpt",
+  "note": "across viruses"
+ },
+ "poisson_ratio": {
+  "value": 0.3333333333333333,
+  "unit": "1",
+  "source": "disclina",
+  "verification": "assumed",
+  "note": "used throughout the model; the triangular lattice gives 1/3"
+ },
+ "interlab_spring_constant_ratio_lambda": {
+  "value": 1.8,
+  "unit": "1",
+  "source": "hernando2014",
+  "verification": "derived",
+  "note": "Hernando-Perez 0.11 vs Sae-Ueng 0.06 N/m, same state: absolute AFM stiffness scatters ~2x between labs (tips, calibration, thin-shell inversion)."
+ },
+ "kT_300K": {
+  "value": 4.14,
+  "unit": "pN nm",
+  "source": "disclina",
+  "verification": "derived",
+  "note": "k_B * 300 K, for converting bending rigidities"
+ }
+}

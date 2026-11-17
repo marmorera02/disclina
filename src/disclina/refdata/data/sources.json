@@ -1,0 +1,71 @@
+{
+ "sae_ueng2014": {
+  "cite": "Sae-Ueng U et al. Major capsid reinforcement by a minor protein in herpesviruses and phage. Nucleic Acids Res 42:9096 (2014)",
+  "doi": "10.1093/nar/gku634",
+  "note": "Tables 1 (HSV-1) and 2 (phage lambda), read from the article XML (PMC4132744)."
+ },
+ "klug2012": {
+  "cite": "Klug WS, Roos WH, Wuite GJL. Unlocking internal prestress from protein nanoshells. Phys Rev Lett 109:168104 (2012)",
+  "doi": "10.1103/PhysRevLett.109.168104",
+  "note": "Accepted-manuscript text read directly."
+ },
+ "cieplak2013": {
+  "cite": "Cieplak M, Robbins MO. Nanoindentation of 35 virus capsids in a molecular model: relating mechanical properties to structure. PLoS ONE 8(6):e63640 (2013)",
+  "doi": "10.1371/journal.pone.0063640",
+  "note": "Tables 1-2 and the energy calibration read from the article PDF text layer."
+ },
+ "carrasco2006": {
+  "cite": "Carrasco C et al. DNA-mediated anisotropic mechanical reinforcement of a virus. PNAS 103:13706 (2006)",
+  "doi": "10.1073/pnas.0601881103",
+  "note": "Values quoted via a fetch tool from PMC1564217; not read from the PDF myself."
+ },
+ "gibbons2007": {
+  "cite": "Gibbons MM, Klug WS. Nonlinear finite-element analysis of nanoindentation of viral capsids. Phys Rev E 75:031901 (2007)",
+  "doi": "10.1103/PhysRevE.75.031901",
+  "note": "Abstract read from arXiv physics/0608171."
+ },
+ "hernando2014": {
+  "cite": "Hernando-Perez M et al. Nanoscale (2014), phage lambda cementing protein gpD AFM (title not verified)",
+  "doi": "10.1039/C3NR05763A",
+  "note": "Values come from a web-search excerpt only; the paper itself was not obtained."
+ },
+ "aav2_2017": {
+  "cite": "Probing the link among genomic cargo, contact mechanics, and nanoindentation in recombinant adeno-associated virus 2. J Phys Chem B (2017)",
+  "doi": "10.1021/acs.jpcb.6b10131",
+  "note": "Values quoted via a fetch tool from PMC6604837; supplementary Table S2 not seen."
+ },
+ "fns2020": {
+  "cite": "Fluctuating Nonlinear Spring theory: strength, deformability, and toughness of biological nanoparticles from theoretical reconstruction of force-deformation spectra. Acta Biomater (2020/21)",
+  "doi": "10.1016/j.actbio.2020.12.043",
+  "note": "Tables 1-3 read from the article XML (PMC7897321). Model-fitted parameters of experimental force-deformation curves."
+ },
+ "jvi2024": {
+  "cite": "From viral assembly to host interaction: AFM's contributions to virology. J Virol (2024)",
+  "doi": "10.1128/jvi.00873-24",
+  "note": "Ranges quoted from a web-search excerpt; the article returned HTTP 403."
+ },
+ "roos2009": {
+  "cite": "Roos WH et al. Scaffold expulsion and genome packaging trigger stabilization of herpes simplex virus capsids. PNAS (2009)",
+  "doi": "10.1073/pnas.0901514106",
+  "note": "Qualitative statement only, from a web-search excerpt; numbers not obtained."
+ },
+ "roos2012": {
+  "cite": "Roos WH et al. Mechanics of bacteriophage maturation. PNAS (2012)",
+  "doi": "10.1073/pnas.1109590109",
+  "note": "Qualitative statement only (search excerpt); numbers not obtained."
+ },
+ "t7_2018": {
+  "cite": "Temperature-dependent nanomechanics and topography of bacteriophage T7. J Virol (2018)",
+  "doi": "10.1128/JVI.01236-18",
+  "note": "One number from a web-search excerpt of the Table 1 caption text."
+ },
+ "hydrophobic_excerpts": {
+  "cite": "Three empirical estimates of the free energy of burying apolar surface at protein-protein interfaces (~15, ~21, ~24 cal/mol/A^2)",
+  "url": "https://core.ac.uk/download/41830083.pdf; https://med.aws.emory.edu/departments/biochemistry/research-labs/sundberg/_documents/estimation-of-the-hydrophobic-effect-in-an-antigen.pdf",
+  "note": "Web-search excerpts; the three sources use different models and conventions."
+ },
+ "disclina": {
+  "cite": "Disclina modelling assumption",
+  "note": "Assumption, not literature."
+ }
+}

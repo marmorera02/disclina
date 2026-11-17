@@ -1,0 +1,261 @@
+{
+ "aav2": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "b19": {
+  "split": "train",
+  "family": "PF00740",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "bmdnv": {
+  "split": "train",
+  "family": "PF01057",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "bmv": {
+  "split": "test",
+  "family": "PF01318",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "cal": {
+  "split": "train",
+  "family": "PF00915",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "ccmv": {
+  "split": "test",
+  "family": "PF01318",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "chrv": {
+  "split": "train",
+  "family": "PF00073",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "cmv": {
+  "split": "train",
+  "family": "PF00760",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "cpmv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "cpv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "cvbt": {
+  "split": "train",
+  "family": "PF00073",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "fmdv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "fpv": {
+  "split": "train",
+  "family": "PF00740",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "hadv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "hbv": {
+  "split": "test",
+  "family": "PF00906",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "hk97": {
+  "split": "test",
+  "family": "PF05065",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "hrv": {
+  "split": "train",
+  "family": "PF00073",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "hsv1": {
+  "split": "train",
+  "family": "PF03122",
+  "seen_in_rounds": [
+   "round 1",
+   "round 3"
+  ],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "ibdv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "lambda": {
+  "split": "test",
+  "family": "PF03864",
+  "seen_in_rounds": [
+   "round 1",
+   "round 5.2",
+   "round 6"
+  ],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "mengo": {
+  "split": "train",
+  "family": "PF00073",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "mvm": {
+  "split": "train",
+  "family": "PF00740",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "nbv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "nv": {
+  "split": "train",
+  "family": "PF00915",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "p22": {
+  "split": "test",
+  "family": "PF11651",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "phi29": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "phix": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "pic": {
+  "split": "test",
+  "family": "PF20816",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "polio": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "ppv": {
+  "split": "train",
+  "family": "PF00740",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "rcmv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "rymv": {
+  "split": "test",
+  "family": "PF00729",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "sbmv": {
+  "split": "test",
+  "family": "PF00729",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "spmv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "stmv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "stnv": {
+  "split": "train",
+  "family": "PF03898",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "sv40": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "svdv": {
+  "split": "train",
+  "family": "PF00073",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "t7": {
+  "split": "test",
+  "family": "PF21703",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "tme": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ },
+ "trsv": {
+  "split": "test",
+  "family": "PF03391",
+  "seen_in_rounds": [],
+  "note": "family split rule (md5 parity of the smallest Pfam id of the major protein; even = train)"
+ },
+ "tymv": {
+  "split": "unassigned",
+  "family": null,
+  "seen_in_rounds": [],
+  "note": "no linked protein, so no family to assign by"
+ }
+}

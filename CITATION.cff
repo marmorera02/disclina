@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Disclina in research, please cite it as below."
+title: "Disclina: capsid mechanics from structure"
+type: software
+version: 0.1.0
+date-released: 2026-11-17
+authors:
+  - family-names: Deuel
+    given-names: Christoph
+    affiliation: "Wittenbach, Switzerland"
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/marmorera02/disclina"
+abstract: >-
+  Elastic-shell model of icosahedral viral capsids on their protein lattices. From a deposited
+  structure it predicts the shape (faceting) of the capsid, the stiffening that a minor protein
+  gives, and where the load goes, with a reference database of published capsid constants.
+keywords:
+  - viral capsids
+  - elastic shells
+  - nanoindentation
+  - Archimedean lattices
+  - structural virology

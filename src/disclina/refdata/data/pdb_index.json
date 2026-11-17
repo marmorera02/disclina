@@ -1,0 +1,6461 @@
+{
+ "1A34": {
+  "title": "SATELLITE TOBACCO MOSAIC VIRUS/RNA COMPLEX",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "SATELLITE TOBACCO MOSAIC VIRUS",
+    "length": 159,
+    "uniprot": [
+     "P17574"
+    ],
+    "organism": "Satellite Tobacco Mosaic Virus",
+    "taxid": 12881
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "RNA (5'-R(P*AP*AP*AP*AP*AP*AP*AP*AP*AP*A)-3')",
+    "length": 10,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "RNA (5'-R(P*UP*UP*UP*UP*UP*UP*UP*UP*UP*U)-3')",
+    "length": 10,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   }
+  ]
+ },
+ "1S58": {
+  "title": "The structure of B19 parvovirus capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "B19 parvovirus capsid",
+    "length": 554,
+    "uniprot": [
+     "Q9PZT0"
+    ],
+    "organism": "Human parvovirus B19",
+    "taxid": 10798
+   }
+  ]
+ },
+ "2BPA": {
+  "title": "ATOMIC STRUCTURE OF SINGLE-STRANDED DNA BACTERIOPHAGE PHIX174 AND ITS FUNCTIONAL IMPLICATIONS",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "PROTEIN (SUBUNIT OF BACTERIOPHAGE PHIX174)",
+    "length": 37,
+    "uniprot": [
+     "P69592"
+    ],
+    "organism": "Enterobacteria phage phiX174",
+    "taxid": 10847
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "PROTEIN (SUBUNIT OF BACTERIOPHAGE PHIX174)",
+    "length": 175,
+    "uniprot": [
+     "P03643"
+    ],
+    "organism": "Enterobacteria phage phiX174",
+    "taxid": 10847
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "PROTEIN (SUBUNIT OF BACTERIOPHAGE PHIX174)",
+    "length": 426,
+    "uniprot": [
+     "P03641"
+    ],
+    "organism": "Enterobacteria phage phiX174",
+    "taxid": 10847
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "DNA (5'-D(*AP*AP*AP*AP*C)-3')",
+    "length": 5,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   }
+  ]
+ },
+ "1F2N": {
+  "title": "RICE YELLOW MOTTLE VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "CAPSID PROTEIN",
+    "length": 238,
+    "uniprot": [
+     "Q86527"
+    ],
+    "organism": "Rice yellow mottle virus",
+    "taxid": 31744
+   }
+  ]
+ },
+ "7VIK": {
+  "title": "Asymmetric unit of cryoEM structure of bacteriophage lambda capsid at 3.76 Angstrom",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Capsid decoration protein",
+    "length": 110,
+    "uniprot": [
+     "P03712"
+    ],
+    "organism": "Escherichia phage lambda",
+    "taxid": 10710
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 341,
+    "uniprot": [
+     "P03713"
+    ],
+    "organism": "Escherichia phage lambda",
+    "taxid": 10710
+   }
+  ]
+ },
+ "7VII": {
+  "title": "cryoEM structure of bacteriophage lambda capsid at 5.6 Angstrom",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Capsid decoration protein",
+    "length": 110,
+    "uniprot": [
+     "P03712"
+    ],
+    "organism": "Escherichia phage lambda",
+    "taxid": 10710
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 341,
+    "uniprot": [
+     "P03713"
+    ],
+    "organism": "Escherichia phage lambda",
+    "taxid": 10710
+   }
+  ]
+ },
+ "7VI9": {
+  "title": "Cryo-EM structure of bacteriophage lambda procapsid at 5.03 Angstrom",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 341,
+    "uniprot": [
+     "P03713"
+    ],
+    "organism": "Escherichia phage lambda",
+    "taxid": 10710
+   }
+  ]
+ },
+ "6CGR": {
+  "title": "CryoEM structure of herpes simplex virus 1 capsid with associated tegument protein complexes.",
+  "entities": [
+   {
+    "entity_id": "7",
+    "n_chains": 2,
+    "name": "Large tegument protein deneddylase",
+    "length": 3139,
+    "uniprot": [
+     "G8HBF0"
+    ],
+    "organism": "Human herpesvirus 1",
+    "taxid": 10298
+   },
+   {
+    "entity_id": "6",
+    "n_chains": 2,
+    "name": "Capsid vertex component 2",
+    "length": 580,
+    "uniprot": [
+     "G8HBD8"
+    ],
+    "organism": "Human herpesvirus 1",
+    "taxid": 10298
+   },
+   {
+    "entity_id": "5",
+    "n_chains": 1,
+    "name": "Capsid vertex component 1",
+    "length": 703,
+    "uniprot": [
+     "F8RFA1"
+    ],
+    "organism": "Human herpesvirus 1",
+    "taxid": 10298
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 318,
+    "uniprot": [
+     "G8H8D9"
+    ],
+    "organism": "Human herpesvirus 1",
+    "taxid": 10298
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 465,
+    "uniprot": [
+     "F8REX2"
+    ],
+    "organism": "Human herpesvirus 1",
+    "taxid": 10298
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 112,
+    "uniprot": [
+     "Q25BW6"
+    ],
+    "organism": "Human herpesvirus 1",
+    "taxid": 10298
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1374,
+    "uniprot": [
+     "G8HBD2"
+    ],
+    "organism": "Human herpesvirus 1",
+    "taxid": 10298
+   }
+  ]
+ },
+ "5VKU": {
+  "title": "An atomic structure of the human cytomegalovirus (HCMV) capsid with its securing layer of pp150 tegument protein",
+  "entities": [
+   {
+    "entity_id": "5",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 306,
+    "uniprot": [
+     "P16728"
+    ],
+    "organism": "Human cytomegalovirus (strain AD169)",
+    "taxid": 10360
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 290,
+    "uniprot": [
+     "P16783"
+    ],
+    "organism": "Human cytomegalovirus (strain AD169)",
+    "taxid": 10360
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 16,
+    "name": "Small capsomere-interacting protein",
+    "length": 75,
+    "uniprot": [
+     "Q7M6N6"
+    ],
+    "organism": "Human cytomegalovirus (strain AD169)",
+    "taxid": 10360
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1370,
+    "uniprot": [
+     "P16729"
+    ],
+    "organism": "Human cytomegalovirus (strain AD169)",
+    "taxid": 10360
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 15,
+    "name": "Tegument protein pp150",
+    "length": 285,
+    "uniprot": [
+     "P08318"
+    ],
+    "organism": "Human cytomegalovirus (strain AD169)",
+    "taxid": 10360
+   }
+  ]
+ },
+ "4SBV": {
+  "title": "The REFINEMENT OF SOUTHERN BEAN MOSAIC VIRUS IN RECIPROCAL SPACE",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "SOUTHERN BEAN MOSAIC VIRUS COAT PROTEIN",
+    "length": 260,
+    "uniprot": [
+     "P03607"
+    ],
+    "organism": "Southern bean mosaic virus",
+    "taxid": 12139
+   }
+  ]
+ },
+ "3P0S": {
+  "title": "Crystal structure of Bombyx mori densovirus 1 capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "Capsid protein VP",
+    "length": 494,
+    "uniprot": [
+     "Q8V0M6"
+    ],
+    "organism": "Bombyx mori densovirus 1",
+    "taxid": 46253
+   }
+  ]
+ },
+ "2VF1": {
+  "title": "X-ray crystallographic structure of the picobirnavirus capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "CAPSID PROTEIN",
+    "length": 525,
+    "uniprot": [
+     "Q9Q1V2"
+    ],
+    "organism": "RABBIT PICOBIRNAVIRUS",
+    "taxid": 104395
+   }
+  ]
+ },
+ "2MEV": {
+  "title": "STRUCTURAL REFINEMENT AND ANALYSIS OF MENGO VIRUS",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP4)",
+    "length": 70,
+    "uniprot": [
+     "P12296"
+    ],
+    "organism": "Mengo virus",
+    "taxid": 12107
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP3)",
+    "length": 231,
+    "uniprot": [
+     "P12296"
+    ],
+    "organism": "Mengo virus",
+    "taxid": 12107
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP2)",
+    "length": 256,
+    "uniprot": [
+     "P12296"
+    ],
+    "organism": "Mengo virus",
+    "taxid": 12107
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "MENGO VIRUS COAT PROTEIN (SUBUNIT VP1)",
+    "length": 277,
+    "uniprot": [
+     "P12296"
+    ],
+    "organism": "Mengo virus",
+    "taxid": 12107
+   }
+  ]
+ },
+ "2GH8": {
+  "title": "X-ray structure of a native calicivirus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 558,
+    "uniprot": [
+     "P36285"
+    ],
+    "organism": "San Miguel sea lion virus 4",
+    "taxid": 36407
+   }
+  ]
+ },
+ "2BUK": {
+  "title": "SATELLITE TOBACCO NECROSIS VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "COAT PROTEIN",
+    "length": 196,
+    "uniprot": [
+     "P03606"
+    ],
+    "organism": "TOBACCO NECROSIS VIRUS",
+    "taxid": 12054
+   }
+  ]
+ },
+ "1WCD": {
+  "title": "Crystal structure of IBDV T1 virus-like particle reveals a missing link in icosahedral viruses evolution",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "MAJOR STRUCTURAL PROTEIN VP2",
+    "length": 441,
+    "uniprot": [
+     "P15480"
+    ],
+    "organism": "INFECTIOUS BURSAL DISEASE VIRUS",
+    "taxid": 10995
+   }
+  ]
+ },
+ "1TME": {
+  "title": "THREE-DIMENSIONAL STRUCTURE OF THEILER VIRUS",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP4)",
+    "length": 71,
+    "uniprot": [
+     "P13899"
+    ],
+    "organism": "Theiler's encephalomyelitis virus (STRAIN DA)",
+    "taxid": 12126
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP3)",
+    "length": 236,
+    "uniprot": [
+     "P13899"
+    ],
+    "organism": "Theiler's encephalomyelitis virus (STRAIN DA)",
+    "taxid": 12126
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP2)",
+    "length": 267,
+    "uniprot": [
+     "P13899"
+    ],
+    "organism": "Theiler's encephalomyelitis virus (STRAIN DA)",
+    "taxid": 12126
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "THEILER'S MURINE ENCEPHALOMYELITIS VIRUS (SUBUNIT VP1)",
+    "length": 274,
+    "uniprot": [
+     "P13899"
+    ],
+    "organism": "Theiler's encephalomyelitis virus (STRAIN DA)",
+    "taxid": 12126
+   }
+  ]
+ },
+ "1SVA": {
+  "title": "SIMIAN VIRUS 40",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 6,
+    "name": "SIMIAN VIRUS 40",
+    "length": 361,
+    "uniprot": [
+     "P03087"
+    ],
+    "organism": "Simian virus 40",
+    "taxid": 1891767
+   }
+  ]
+ },
+ "1STM": {
+  "title": "SATELLITE PANICUM MOSAIC VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 5,
+    "name": "SATELLITE PANICUM MOSAIC VIRUS",
+    "length": 157,
+    "uniprot": [
+     "Q86993"
+    ],
+    "organism": "Panicum mosaic satellite virus",
+    "taxid": 154834
+   }
+  ]
+ },
+ "1QGT": {
+  "title": "HUMAN HEPATITIS B VIRAL CAPSID (HBCAG)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "PROTEIN (HBV CAPSID PROTEIN)",
+    "length": 149,
+    "uniprot": [
+     "Q67855"
+    ],
+    "organism": "Hepatitis B virus",
+    "taxid": 10407
+   }
+  ]
+ },
+ "1OHG": {
+  "title": "STRUCTURE OF THE DSDNA BACTERIOPHAGE HK97 MATURE EMPTY CAPSID",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "MAJOR CAPSID PROTEIN",
+    "length": 282,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "BACTERIOPHAGE HK97",
+    "taxid": 37554
+   }
+  ]
+ },
+ "1OHF": {
+  "title": "The refined structure of Nudaurelia capensis omega virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 74,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 570,
+    "uniprot": [
+     "Q4TVT6"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "1NY7": {
+  "title": "COWPEA MOSAIC VIRUS (CPMV)",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "COWPEA MOSAIC VIRUS, LARGE (L) SUBUNIT",
+    "length": 369,
+    "uniprot": [
+     "P03599"
+    ],
+    "organism": "Cowpea mosaic virus",
+    "taxid": 12264
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "COWPEA MOSAIC VIRUS, SMALL (S) SUBUNIT",
+    "length": 189,
+    "uniprot": [
+     "P03599"
+    ],
+    "organism": "Cowpea mosaic virus",
+    "taxid": 12264
+   }
+  ]
+ },
+ "1MVM": {
+  "title": "MVM(STRAIN I), COMPLEX(VIRAL COAT/DNA), VP2, PH=7.5, T=4 DEGREES C",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "DNA (5'-D(P*A)-3')",
+    "length": 1,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "DNA (5'-D(*CP*AP*AP*A)-3')",
+    "length": 4,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "DNA (5'-D(*CP*CP*AP*CP*CP*CP*CP*AP*AP*CP*A)-3')",
+    "length": 11,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "PROTEIN (MURINE MINUTE VIRUS COAT PROTEIN)",
+    "length": 587,
+    "uniprot": [
+     "P07302"
+    ],
+    "organism": "Minute virus of mice",
+    "taxid": 10794
+   }
+  ]
+ },
+ "1MQT": {
+  "title": "Swine Vesicular Disease Virus coat protein",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "Polyprotein Capsid Protein",
+    "length": 68,
+    "uniprot": [
+     "Q8B8X4"
+    ],
+    "organism": "Swine vesicular disease virus",
+    "taxid": 12075
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Polyprotein Capsid Protein",
+    "length": 238,
+    "uniprot": [
+     "Q8B8X4"
+    ],
+    "organism": "Swine vesicular disease virus",
+    "taxid": 12075
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "Polyprotein Capsid Protein",
+    "length": 261,
+    "uniprot": [
+     "Q8B8X4"
+    ],
+    "organism": "Swine vesicular disease virus",
+    "taxid": 12075
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "Polyprotein",
+    "length": 283,
+    "uniprot": [
+     "Q8B8X4"
+    ],
+    "organism": "Swine vesicular disease virus",
+    "taxid": 12075
+   }
+  ]
+ },
+ "1K5M": {
+  "title": "Crystal Structure of a Human Rhinovirus Type 14:Human Immunodeficiency Virus Type 1 V3 Loop Chimeric Virus MN-III-2",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "COAT PROTEIN VP4 (P1A)",
+    "length": 68,
+    "uniprot": [
+     "P03303"
+    ],
+    "organism": "Human rhinovirus 14",
+    "taxid": 12131
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "COAT PROTEIN VP3 (P1C)",
+    "length": 236,
+    "uniprot": [
+     "P03303"
+    ],
+    "organism": "Human rhinovirus 14",
+    "taxid": 12131
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "CHIMERA OF HRV14 COAT PROTEIN VP2 (P1B) AND the V3 loop of HIV-1 gp120",
+    "length": 277,
+    "uniprot": [
+     "P03303",
+     "P05877"
+    ],
+    "organism": "Human rhinovirus 14",
+    "taxid": 12131
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "COAT PROTEIN VP1 (P1D)",
+    "length": 289,
+    "uniprot": [
+     "P03303"
+    ],
+    "organism": "Human rhinovirus 14",
+    "taxid": 12131
+   }
+  ]
+ },
+ "1K3V": {
+  "title": "Porcine Parvovirus Capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "capsid protein VP2",
+    "length": 579,
+    "uniprot": [
+     "P18546"
+    ],
+    "organism": "Porcine parvovirus",
+    "taxid": 10796
+   }
+  ]
+ },
+ "1JS9": {
+  "title": "Brome Mosaic Virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Coat protein",
+    "length": 189,
+    "uniprot": [
+     "P03602"
+    ],
+    "organism": "Brome mosaic virus",
+    "taxid": 12302
+   }
+  ]
+ },
+ "1IHM": {
+  "title": "CRYSTAL STRUCTURE ANALYSIS OF NORWALK VIRUS CAPSID",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "capsid protein",
+    "length": 530,
+    "uniprot": [
+     "Q83884"
+    ],
+    "organism": "Norwalk virus",
+    "taxid": 11983
+   }
+  ]
+ },
+ "1F15": {
+  "title": "CUCUMBER MOSAIC VIRUS (STRAIN FNY)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "COAT PROTEIN",
+    "length": 218,
+    "uniprot": [
+     "P69466"
+    ],
+    "organism": "Cucumber mosaic virus (strain FNY)",
+    "taxid": 12307
+   }
+  ]
+ },
+ "1CWP": {
+  "title": "STRUCTURES OF THE NATIVE AND SWOLLEN FORMS OF COWPEA CHLOROTIC MOTTLE VIRUS DETERMINED BY X-RAY CRYSTALLOGRAPHY AND CRYO-ELECTRON MICROSCOPY",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 3,
+    "name": "Coat protein",
+    "length": 190,
+    "uniprot": [
+     "P03601"
+    ],
+    "organism": "Cowpea chlorotic mottle virus",
+    "taxid": 12303
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "RNA (5'-R(*AP*U)-3')",
+    "length": 2,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "RNA (5'-R(*AP*UP*AP*U)-3')",
+    "length": 4,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   }
+  ]
+ },
+ "1COV": {
+  "title": "COXSACKIEVIRUS B3 COAT PROTEIN",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "COXSACKIEVIRUS COAT PROTEIN",
+    "length": 68,
+    "uniprot": [
+     "Q66282"
+    ],
+    "organism": "Human coxsackievirus B3",
+    "taxid": 12072
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "COXSACKIEVIRUS COAT PROTEIN",
+    "length": 238,
+    "uniprot": [
+     "Q66282"
+    ],
+    "organism": "Human coxsackievirus B3",
+    "taxid": 12072
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "COXSACKIEVIRUS COAT PROTEIN",
+    "length": 263,
+    "uniprot": [
+     "Q66282"
+    ],
+    "organism": "Human coxsackievirus B3",
+    "taxid": 12072
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "COXSACKIEVIRUS COAT PROTEIN",
+    "length": 281,
+    "uniprot": [
+     "Q66282"
+    ],
+    "organism": "Human coxsackievirus B3",
+    "taxid": 12072
+   }
+  ]
+ },
+ "1C8E": {
+  "title": "FELINE PANLEUKOPENIA VIRUS EMPTY CAPSID STRUCTURE",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "FELINE PANLEUKOPENIA VIRUS CAPSID",
+    "length": 548,
+    "uniprot": [
+     "P24840"
+    ],
+    "organism": "Feline parvovirus",
+    "taxid": 10785
+   }
+  ]
+ },
+ "1BBT": {
+  "title": "METHODS USED IN THE STRUCTURE DETERMINATION OF FOOT AND MOUTH DISEASE VIRUS",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP4)",
+    "length": 85,
+    "uniprot": [
+     "O90754"
+    ],
+    "organism": "Foot-and-mouth disease virus",
+    "taxid": 12110
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP3)",
+    "length": 220,
+    "uniprot": [
+     "Q84771"
+    ],
+    "organism": "Foot-and-mouth disease virus",
+    "taxid": 12110
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP2)",
+    "length": 218,
+    "uniprot": [
+     "Q84771"
+    ],
+    "organism": "Foot-and-mouth disease virus",
+    "taxid": 12110
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "FOOT-AND-MOUTH DISEASE VIRUS (SUBUNIT VP1)",
+    "length": 213,
+    "uniprot": [
+     "Q84771"
+    ],
+    "organism": "Foot-and-mouth disease virus",
+    "taxid": 12110
+   }
+  ]
+ },
+ "1B35": {
+  "title": "CRICKET PARALYSIS VIRUS (CRPV)",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "PROTEIN (CRICKET PARALYSIS VIRUS, VP4)",
+    "length": 57,
+    "uniprot": [
+     "P13418"
+    ],
+    "organism": "Cricket paralysis virus",
+    "taxid": 12136
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "PROTEIN (CRICKET PARALYSIS VIRUS, VP3)",
+    "length": 282,
+    "uniprot": [
+     "P13418"
+    ],
+    "organism": "Cricket paralysis virus",
+    "taxid": 12136
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "PROTEIN (CRICKET PARALYSIS VIRUS, VP2)",
+    "length": 255,
+    "uniprot": [
+     "P13418"
+    ],
+    "organism": "Cricket paralysis virus",
+    "taxid": 12136
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "PROTEIN (CRICKET PARALYSIS VIRUS, VP1)",
+    "length": 260,
+    "uniprot": [
+     "P13418"
+    ],
+    "organism": "Cricket paralysis virus",
+    "taxid": 12136
+   }
+  ]
+ },
+ "1AYN": {
+  "title": "HUMAN RHINOVIRUS 16 COAT PROTEIN",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "HUMAN RHINOVIRUS 16 COAT PROTEIN",
+    "length": 68,
+    "uniprot": [
+     "P23008"
+    ],
+    "organism": "Human rhinovirus sp.",
+    "taxid": 169066
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "HUMAN RHINOVIRUS 16 COAT PROTEIN",
+    "length": 238,
+    "uniprot": [
+     "Q82122"
+    ],
+    "organism": "Human rhinovirus sp.",
+    "taxid": 169066
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "HUMAN RHINOVIRUS 16 COAT PROTEIN",
+    "length": 261,
+    "uniprot": [
+     "Q82122"
+    ],
+    "organism": "Human rhinovirus sp.",
+    "taxid": 169066
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "HUMAN RHINOVIRUS 16 COAT PROTEIN",
+    "length": 285,
+    "uniprot": [
+     "Q82122"
+    ],
+    "organism": "Human rhinovirus sp.",
+    "taxid": 169066
+   }
+  ]
+ },
+ "1AUY": {
+  "title": "TURNIP YELLOW MOSAIC VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "TURNIP YELLOW MOSAIC VIRUS",
+    "length": 190,
+    "uniprot": [
+     "P03608"
+    ],
+    "organism": "Turnip yellow mosaic virus",
+    "taxid": 12154
+   }
+  ]
+ },
+ "1ASJ": {
+  "title": "P1/MAHONEY POLIOVIRUS, AT CRYOGENIC TEMPERATURE",
+  "entities": [
+   {
+    "entity_id": "5",
+    "n_chains": 1,
+    "name": "P1/MAHONEY POLIOVIRUS",
+    "length": 68,
+    "uniprot": [
+     "P03300"
+    ],
+    "organism": "Human poliovirus 1",
+    "taxid": 12081
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "P1/MAHONEY POLIOVIRUS",
+    "length": 238,
+    "uniprot": [
+     "P03300"
+    ],
+    "organism": "Human poliovirus 1",
+    "taxid": 12081
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "P1/MAHONEY POLIOVIRUS",
+    "length": 272,
+    "uniprot": [
+     "P03300"
+    ],
+    "organism": "Human poliovirus 1",
+    "taxid": 12081
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "P1/MAHONEY POLIOVIRUS",
+    "length": 302,
+    "uniprot": [
+     "P03300"
+    ],
+    "organism": "Human poliovirus 1",
+    "taxid": 12081
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "P1/MAHONEY POLIOVIRUS",
+    "length": 5,
+    "uniprot": [],
+    "organism": "Human poliovirus 1",
+    "taxid": 12081
+   }
+  ]
+ },
+ "1A6C": {
+  "title": "STRUCTURE OF TOBACCO RINGSPOT VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "TOBACCO RINGSPOT VIRUS CAPSID PROTEIN",
+    "length": 513,
+    "uniprot": [
+     "Q88894"
+    ],
+    "organism": "Tobacco ringspot virus",
+    "taxid": 12282
+   }
+  ]
+ },
+ "6B43": {
+  "title": "CryoEM structure and atomic model of the Kaposi's sarcoma-associated herpesvirus capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1376,
+    "uniprot": [
+     "D0UZN7"
+    ],
+    "organism": "Human herpesvirus 8",
+    "taxid": 37296
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 170,
+    "uniprot": [
+     "Q76RF4"
+    ],
+    "organism": "Human herpesvirus 8",
+    "taxid": 37296
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 331,
+    "uniprot": [
+     "Q76RF6"
+    ],
+    "organism": "Human herpesvirus 8",
+    "taxid": 37296
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 305,
+    "uniprot": [
+     "C7E5A9"
+    ],
+    "organism": "Human herpesvirus 8",
+    "taxid": 37296
+   }
+  ]
+ },
+ "7FJ3": {
+  "title": "Cryo-EM structure of PRV A-capid",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 103,
+    "uniprot": [
+     "G3G8R4"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 1",
+    "length": 368,
+    "uniprot": [
+     "Q85211"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 296,
+    "uniprot": [
+     "G3G8T3"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1330,
+    "uniprot": [
+     "G3G8T2"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   }
+  ]
+ },
+ "7FJ1": {
+  "title": "Cryo-EM structure of pseudorabies virus C-capsid",
+  "entities": [
+   {
+    "entity_id": "7",
+    "n_chains": 2,
+    "name": "VP1/2",
+    "length": 62,
+    "uniprot": [
+     "G3G8Y0"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "6",
+    "n_chains": 2,
+    "name": "DNA packaging tegument protein UL25",
+    "length": 534,
+    "uniprot": [
+     "G3G971"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "5",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 368,
+    "uniprot": [
+     "Q85211"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 103,
+    "uniprot": [
+     "G3G8R4"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Capsid vertex component 1",
+    "length": 597,
+    "uniprot": [
+     "G3G8T5"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 296,
+    "uniprot": [
+     "G3G8T3"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1330,
+    "uniprot": [
+     "G3G8T2"
+    ],
+    "organism": "Suid alphaherpesvirus 1",
+    "taxid": 10345
+   }
+  ]
+ },
+ "7BSI": {
+  "title": "Epstein-Barr virus, one asymmetric unit structure of the icosahedral tegumented capsid",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 301,
+    "uniprot": [
+     "P25214"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 364,
+    "uniprot": [
+     "P03187"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1381,
+    "uniprot": [
+     "P03226"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Small capsomere-interacting protein",
+    "length": 176,
+    "uniprot": [
+     "P14348"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   }
+  ]
+ },
+ "6Q1F": {
+  "title": "Atomic structure of the Human Herpesvirus 6B Capsid and Capsid-Associated Tegument Complexes",
+  "entities": [
+   {
+    "entity_id": "5",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 296,
+    "uniprot": [
+     "Q9QJ27"
+    ],
+    "organism": "Human herpesvirus 6B (strain Z29)",
+    "taxid": 36351
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 299,
+    "uniprot": [
+     "Q9WT35"
+    ],
+    "organism": "Human herpesvirus 6B (strain Z29)",
+    "taxid": 36351
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 16,
+    "name": "Small capsomere-interacting protein",
+    "length": 89,
+    "uniprot": [
+     "Q9WT32"
+    ],
+    "organism": "Human herpesvirus 6B (strain Z29)",
+    "taxid": 36351
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 12,
+    "name": "Large structural phosphoprotein",
+    "length": 858,
+    "uniprot": [
+     "Q69535"
+    ],
+    "organism": "Human herpesvirus 6B (strain Z29)",
+    "taxid": 36351
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1345,
+    "uniprot": [
+     "Q9QJ26"
+    ],
+    "organism": "Human herpesvirus 6B (strain Z29)",
+    "taxid": 36351
+   }
+  ]
+ },
+ "6LGN": {
+  "title": "The atomic structure of varicella zoster virus C-capsid",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 316,
+    "uniprot": [
+     "Q6QCL4"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 483,
+    "uniprot": [
+     "Q6QCN5"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 235,
+    "uniprot": [
+     "Q6QCN2"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1396,
+    "uniprot": [
+     "Q6QCL5"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   }
+  ]
+ },
+ "6LGL": {
+  "title": "The atomic structure of varicella-zoster virus A-capsid",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 316,
+    "uniprot": [
+     "Q6QCL4"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 483,
+    "uniprot": [
+     "Q6QCN5"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 235,
+    "uniprot": [
+     "Q6QCN2"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1396,
+    "uniprot": [
+     "Q6QCL5"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   }
+  ]
+ },
+ "5ZAP": {
+  "title": "Atomic structure of the herpes simplex virus type 2 B-capsid",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 112,
+    "uniprot": [
+     "G9I257"
+    ],
+    "organism": "Human herpesvirus 2",
+    "taxid": 10310
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 466,
+    "uniprot": [
+     "A0A1U9ZFW1"
+    ],
+    "organism": "Human herpesvirus 2",
+    "taxid": 10310
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 318,
+    "uniprot": [
+     "G9I239"
+    ],
+    "organism": "Human herpesvirus 2",
+    "taxid": 10310
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1374,
+    "uniprot": [
+     "G9I240"
+    ],
+    "organism": "Human herpesvirus 2",
+    "taxid": 10310
+   }
+  ]
+ },
+ "3J7W": {
+  "title": "Capsid Expansion Mechanism Of Bacteriophage T7 Revealed By Multi-State Atomic Models Derived From Cryo-EM Reconstructions",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein 10A",
+    "length": 345,
+    "uniprot": [
+     "P19726"
+    ],
+    "organism": "Enterobacteria phage T7",
+    "taxid": 10760
+   }
+  ]
+ },
+ "2XYY": {
+  "title": "De Novo model of Bacteriophage P22 procapsid coat protein",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "COAT PROTEIN",
+    "length": 430,
+    "uniprot": [
+     "P26747"
+    ],
+    "organism": "ENTEROBACTERIA PHAGE P22",
+    "taxid": 10754
+   }
+  ]
+ },
+ "2BU1": {
+  "title": "MS2-RNA HAIRPIN (5BRU -5) COMPLEX",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "MS2 COAT PROTEIN",
+    "length": 129,
+    "uniprot": [
+     "P03612"
+    ],
+    "organism": "BACTERIOPHAGE MS2",
+    "taxid": 12022
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "5'-R(*AP*CP*AP*UP*GP*AP*GP*GP*AP*UP *5BU*AP*CP*CP*CP*AP*UP*GP*U)-3'",
+    "length": 19,
+    "uniprot": [],
+    "organism": "BACTERIOPHAGE MS2",
+    "taxid": 12022
+   }
+  ]
+ },
+ "3J40": {
+  "title": "Validated Near-Atomic Resolution Structure of Bacteriophage Epsilon15 Derived from Cryo-EM and Modeling",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "gp7",
+    "length": 335,
+    "uniprot": [
+     "Q858G8"
+    ],
+    "organism": "Salmonella phage epsilon15",
+    "taxid": 215158
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "gp10",
+    "length": 111,
+    "uniprot": [
+     "Q858G5"
+    ],
+    "organism": "Salmonella phage epsilon15",
+    "taxid": 215158
+   }
+  ]
+ },
+ "3J26": {
+  "title": "The 3.5 A resolution structure of the Sputnik virophage by cryo-EM",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "Minor virion protein",
+    "length": 378,
+    "uniprot": [
+     "I0CES9"
+    ],
+    "organism": "Sputnik virophage",
+    "taxid": 543939
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 13,
+    "name": "capsid protein V20",
+    "length": 508,
+    "uniprot": [
+     "B4YNG0"
+    ],
+    "organism": "Sputnik virophage",
+    "taxid": 543939
+   }
+  ]
+ },
+ "3E8K": {
+  "title": "Crystal structure of HK97 Prohead II",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 273,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "Enterobacteria phage HK97",
+    "taxid": 37554
+   }
+  ]
+ },
+ "30YS": {
+  "title": "Capsid of the Oenococcus oeni phage OE33PA",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major Capsid Protein",
+    "length": 410,
+    "uniprot": [],
+    "organism": "Oenococcus phage phiOE33PA",
+    "taxid": 2201414
+   }
+  ]
+ },
+ "2ZAH": {
+  "title": "X-ray structure of Melon necrotic spot virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Coat protein",
+    "length": 331,
+    "uniprot": [
+     "P19899"
+    ],
+    "organism": "Melon necrotic spot virus",
+    "taxid": 11987
+   }
+  ]
+ },
+ "2YEW": {
+  "title": "Modeling Barmah Forest virus structural proteins",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "E2 ENVELOPE GLYCOPROTEIN",
+    "length": 421,
+    "uniprot": [
+     "P89946"
+    ],
+    "organism": "BARMAH FOREST VIRUS",
+    "taxid": 11020
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "E1 ENVELOPE GLYCOPROTEIN",
+    "length": 427,
+    "uniprot": [
+     "P89946"
+    ],
+    "organism": "BARMAH FOREST VIRUS",
+    "taxid": 11020
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "CAPSID PROTEIN",
+    "length": 253,
+    "uniprot": [
+     "P89946"
+    ],
+    "organism": "BARMAH FOREST VIRUS",
+    "taxid": 11020
+   }
+  ]
+ },
+ "2WBH": {
+  "title": "Icosahedral particle of covalent coat protein dimer of bacteriophage MS2",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "COAT PROTEIN",
+    "length": 257,
+    "uniprot": [
+     "P03612"
+    ],
+    "organism": "ENTEROBACTERIA PHAGE MS2",
+    "taxid": 329852
+   }
+  ]
+ },
+ "2VQ0": {
+  "title": "Capsid structure of Sesbania mosaic virus coat protein deletion mutant rCP(delta 48 to 59)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "COAT PROTEIN",
+    "length": 256,
+    "uniprot": [
+     "Q9EB06"
+    ],
+    "organism": "SESBANIA MOSAIC VIRUS",
+    "taxid": 12558
+   }
+  ]
+ },
+ "2VF9": {
+  "title": "Crystal structure of bacteriophage PRR1",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "COAT PROTEIN",
+    "length": 131,
+    "uniprot": [
+     "P03616"
+    ],
+    "organism": "BACTERIOPHAGE PRR1",
+    "taxid": 12024
+   }
+  ]
+ },
+ "2TBV": {
+  "title": "STRUCTURE OF TOMATO BUSHY STUNT VIRUS. V. COAT PROTEIN SEQUENCE DETERMINATION AND ITS STRUCTURAL IMPLICATIONS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "TOMATO BUSHY STUNT VIRUS",
+    "length": 387,
+    "uniprot": [
+     "P11795"
+    ],
+    "organism": "Tomato bushy stunt virus",
+    "taxid": 12145
+   }
+  ]
+ },
+ "2QQP": {
+  "title": "Crystal Structure of Authentic Providence Virus",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "RNA (5'-R(*UP*UP*UP*U)-3')",
+    "length": 4,
+    "uniprot": [],
+    "organism": "Synthetic construct",
+    "taxid": 32630
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "p81",
+    "length": 75,
+    "uniprot": [
+     "Q80IX5"
+    ],
+    "organism": "Providence virus",
+    "taxid": 1289469
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p81",
+    "length": 556,
+    "uniprot": [
+     "Q80IX5"
+    ],
+    "organism": "Providence virus",
+    "taxid": 1289469
+   }
+  ]
+ },
+ "2IZW": {
+  "title": "Crystal structure of Ryegrass Mottle Virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "RYEGRASS MOTTLE VIRUS COAT PROTEIN",
+    "length": 234,
+    "uniprot": [
+     "Q9E962"
+    ],
+    "organism": "RYEGRASS MOTTLE VIRUS",
+    "taxid": 119910
+   }
+  ]
+ },
+ "2GP1": {
+  "title": "Bacteriophage HK97 Prohead II crystal structure",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 282,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "Enterobacteria phage HK97",
+    "taxid": 37554
+   }
+  ]
+ },
+ "2G34": {
+  "title": "Human hepatitis B virus T=4 capsid strain adyw complexed with assembly effector HAP1",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Core antigen",
+    "length": 150,
+    "uniprot": [
+     "P03147"
+    ],
+    "organism": "Hepatitis B virus subtype",
+    "taxid": 10419
+   }
+  ]
+ },
+ "2G33": {
+  "title": "Human Hepatitis B Virus T=4 capsid, strain adyw",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Core antigen",
+    "length": 150,
+    "uniprot": [
+     "P03147"
+    ],
+    "organism": "Hepatitis B virus subtype adyw",
+    "taxid": 10419
+   }
+  ]
+ },
+ "2FZ1": {
+  "title": "Structure of Empty Head Turnip Yellow Mosaic Virus (ATC) at 100 K",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Coat protein",
+    "length": 189,
+    "uniprot": [
+     "P20125"
+    ],
+    "organism": "Turnip yellow mosaic virus",
+    "taxid": 12155
+   }
+  ]
+ },
+ "2FT1": {
+  "title": "Bacteriophage HK97 Head II",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "major capsid protein",
+    "length": 282,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "Enterobacteria phage HK97",
+    "taxid": 37554
+   }
+  ]
+ },
+ "2FSY": {
+  "title": "Bacteriophage HK97 Pepsin-treated Expansion Intermediate IV",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "major capsid protein",
+    "length": 282,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "Enterobacteria phage HK97",
+    "taxid": 37554
+   }
+  ]
+ },
+ "2FS3": {
+  "title": "Bacteriophage HK97 K169Y Head I",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 282,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "Enterobacteria phage HK97",
+    "taxid": 37554
+   }
+  ]
+ },
+ "2C4Q": {
+  "title": "MS2-RNA HAIRPIN (2ONE -5) COMPLEX",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "5'-R(*AP*CP*AP*UP*GP*AP*GP*GP*AP*UP *PYO*AP*CP*CP*CP*AP*UP*GP*U)-3'",
+    "length": 19,
+    "uniprot": [],
+    "organism": "ENTEROBACTERIO PHAGE MS2",
+    "taxid": 12022
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "COAT PROTEIN",
+    "length": 129,
+    "uniprot": [
+     "P03612"
+    ],
+    "organism": "ENTEROBACTERIO PHAGE MS2",
+    "taxid": 12022
+   }
+  ]
+ },
+ "2BBV": {
+  "title": "THE REFINED THREE-DIMENSIONAL STRUCTURE OF AN INSECT VIRUS AT 2.8 ANGSTROMS RESOLUTION",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 3,
+    "name": "PROTEIN (BLACK BEETLE VIRUS CAPSID PROTEIN)",
+    "length": 44,
+    "uniprot": [
+     "P04329"
+    ],
+    "organism": "Black beetle virus",
+    "taxid": 12285
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "PROTEIN (BLACK BEETLE VIRUS CAPSID PROTEIN)",
+    "length": 363,
+    "uniprot": [
+     "P04329"
+    ],
+    "organism": "Black beetle virus",
+    "taxid": 12285
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "RNA (5'-R(*UP*CP*UP*UP*AP*UP*AP*UP*CP*U)-3')",
+    "length": 10,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   }
+  ]
+ },
+ "27ZD": {
+  "title": "Human norovirus GII.3 TCH04-577 VP1",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Human norovirus GII.3 TCH04-577 VP1",
+    "length": 548,
+    "uniprot": [],
+    "organism": "Norovirus Hu/Texas/TCH04-577/2004/US",
+    "taxid": 479952
+   }
+  ]
+ },
+ "23SF": {
+  "title": "Cryo-EM structure of icosahedrally averaged bacteriophage RAN69 capsid",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 3,
+    "name": "decoration protein gp5",
+    "length": 60,
+    "uniprot": [
+     "A0AAE9HDJ1"
+    ],
+    "organism": "Klebsiella phage RAN69",
+    "taxid": 3683496
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "major capsid protein gp17",
+    "length": 339,
+    "uniprot": [
+     "A0AAE9KT08"
+    ],
+    "organism": "Klebsiella phage RAN69",
+    "taxid": 3683496
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "decoration protein gp6",
+    "length": 124,
+    "uniprot": [
+     "A0AAE9HEE2"
+    ],
+    "organism": "Klebsiella phage RAN69",
+    "taxid": 3683496
+   }
+  ]
+ },
+ "1W39": {
+  "title": "Crystal structure of an artificial top component of turnip yellow mosaic virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "TURNIP YELLOW MOSAIC VIRUS EMPTY CAPSID",
+    "length": 189,
+    "uniprot": [
+     "P03608"
+    ],
+    "organism": "TURNIP YELLOW MOSAIC VIRUS",
+    "taxid": 12154
+   }
+  ]
+ },
+ "1UF2": {
+  "title": "The Atomic Structure of Rice dwarf Virus (RDV)",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Structural protein P7",
+    "length": 506,
+    "uniprot": [
+     "P22473"
+    ],
+    "organism": "Rice dwarf virus",
+    "taxid": 10991
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 13,
+    "name": "Outer capsid protein P8",
+    "length": 421,
+    "uniprot": [
+     "P17379"
+    ],
+    "organism": "Rice dwarf virus",
+    "taxid": 10991
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "Core protein P3",
+    "length": 1019,
+    "uniprot": [
+     "P22472"
+    ],
+    "organism": "Rice dwarf virus",
+    "taxid": 10991
+   }
+  ]
+ },
+ "1SMV": {
+  "title": "PRIMARY STRUCTURE OF SESBANIA MOSAIC VIRUS COAT PROTEIN: ITS IMPLICATIONS TO THE ASSEMBLY AND ARCHITECTURE OF THE VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "SESBANIA MOSAIC VIRUS COAT PROTEIN",
+    "length": 266,
+    "uniprot": [
+     "Q9EB06"
+    ],
+    "organism": "Sesbania mosaic virus",
+    "taxid": 12558
+   }
+  ]
+ },
+ "1QBE": {
+  "title": "BACTERIOPHAGE Q BETA CAPSID",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "BACTERIOPHAGE Q BETA CAPSID",
+    "length": 132,
+    "uniprot": [
+     "P03615"
+    ],
+    "organism": "Enterobacteria phage Qbeta",
+    "taxid": 39803
+   }
+  ]
+ },
+ "1OPO": {
+  "title": "THE STRUCTURE OF CARNATION MOTTLE VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Coat protein",
+    "length": 348,
+    "uniprot": [
+     "P04383"
+    ],
+    "organism": "Carnation mottle virus",
+    "taxid": 11986
+   }
+  ]
+ },
+ "1NOV": {
+  "title": "NODAMURA VIRUS",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "NODAMURA VIRUS COAT PROTEINS",
+    "length": 44,
+    "uniprot": [
+     "P12871"
+    ],
+    "organism": "Nodamura virus",
+    "taxid": 12288
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "NODAMURA VIRUS COAT PROTEINS",
+    "length": 355,
+    "uniprot": [
+     "P12871"
+    ],
+    "organism": "Nodamura virus",
+    "taxid": 12288
+   }
+  ]
+ },
+ "1NG0": {
+  "title": "The three-dimensional structure of Cocksfoot mottle virus at 2.7A resolution",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "coat protein",
+    "length": 253,
+    "uniprot": [
+     "Q9E958"
+    ],
+    "organism": "Cocksfoot mottle virus",
+    "taxid": 40979
+   }
+  ]
+ },
+ "1MST": {
+  "title": "CRYSTAL STRUCTURE OF MS2 CAPSIDS WITH MUTATIONS IN THE SUBUNIT FG LOOP",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "BACTERIOPHAGE MS2 CAPSID",
+    "length": 129,
+    "uniprot": [
+     "P03612"
+    ],
+    "organism": "Enterobacterio phage MS2",
+    "taxid": 12022
+   }
+  ]
+ },
+ "1LAJ": {
+  "title": "The Structure of Tomato Aspermy Virus by X-Ray Crystallography",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "capsid protein",
+    "length": 217,
+    "uniprot": [
+     "P23627"
+    ],
+    "organism": "Tomato aspermy virus",
+    "taxid": 12315
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "5'-R(*AP*AP*A)-3'",
+    "length": 3,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   }
+  ]
+ },
+ "1FR5": {
+  "title": "PHAGE FR CAPSIDS WITH A FOUR RESIDUE DELETION IN THE COAT PROTEIN FG LOOP",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "BACTERIOPHAGE FR CAPSID",
+    "length": 125,
+    "uniprot": [
+     "P03614"
+    ],
+    "organism": "Enterobacteria phage fr",
+    "taxid": 12017
+   }
+  ]
+ },
+ "1F8V": {
+  "title": "THE STRUCTURE OF PARIACOTO VIRUS REVEALS A DODECAHEDRAL CAGE OF DUPLEX RNA",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 3,
+    "name": "MATURE CAPSID PROTEIN GAMMA",
+    "length": 40,
+    "uniprot": [
+     "Q9J7Z0"
+    ],
+    "organism": "Pariacato virus",
+    "taxid": 103782
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "MATURE CAPSID PROTEIN BETA",
+    "length": 355,
+    "uniprot": [
+     "Q9J7Z0"
+    ],
+    "organism": "Pariacato virus",
+    "taxid": 103782
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "RNA",
+    "length": 25,
+    "uniprot": [],
+    "organism": "Pariacato virus",
+    "taxid": 103782
+   }
+  ]
+ },
+ "1E57": {
+  "title": "PHYSALIS MOTTLE VIRUS: EMPTY CAPSID",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "PHYSALIS MOTTLE VIRUS",
+    "length": 188,
+    "uniprot": [
+     "P36351"
+    ],
+    "organism": "PHYSALIS MOTTLE VIRUS",
+    "taxid": 72539
+   }
+  ]
+ },
+ "1DWN": {
+  "title": "Structure of bacteriophage PP7 from Pseudomonas aeruginosa at 3.7 A resolution",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "PHAGE COAT PROTEIN",
+    "length": 127,
+    "uniprot": [
+     "P03630"
+    ],
+    "organism": "BACTERIOPHAGE PP7",
+    "taxid": 12023
+   }
+  ]
+ },
+ "1DDL": {
+  "title": "DESMODIUM YELLOW MOTTLE TYMOVIRUS",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 3,
+    "name": "DESMODIUM YELLOW MOTTLE VIRUS",
+    "length": 188,
+    "uniprot": [
+     "O89511"
+    ],
+    "organism": "Desmodium yellow mottle virus",
+    "taxid": 70821
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "RNA (5'-R(P*UP*U)-3')",
+    "length": 2,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "RNA (5'-R(P*UP*UP*UP*UP*UP*UP*U)-3')",
+    "length": 7,
+    "uniprot": [],
+    "organism": null,
+    "taxid": null
+   }
+  ]
+ },
+ "1C8N": {
+  "title": "TOBACCO NECROSIS VIRUS",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "COAT PROTEIN",
+    "length": 276,
+    "uniprot": [
+     "Q9IPS9"
+    ],
+    "organism": "unidentified tobacco necrosis virus",
+    "taxid": 12054
+   }
+  ]
+ },
+ "12QZ": {
+  "title": "Norovirus Sydney VLP T=3",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "VP1",
+    "length": 540,
+    "uniprot": [
+     "K4LM89"
+    ],
+    "organism": "Norovirus Hu/GII.4/Sydney/NSW0514/2012/AU",
+    "taxid": 1241973
+   }
+  ]
+ },
+ "3J6S": {
+  "title": "Cryo-EM structure of Dengue virus serotype 3 at 28 degrees C",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "envelope protein",
+    "length": 493,
+    "uniprot": [
+     "A9LID6"
+    ],
+    "organism": "Dengue virus 3",
+    "taxid": 11069
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "membrane protein",
+    "length": 75,
+    "uniprot": [
+     "A9LID6"
+    ],
+    "organism": "Dengue virus 3",
+    "taxid": 11069
+   }
+  ]
+ },
+ "4ANG": {
+  "title": "Small RNA phage PRR1 in complex with an RNA operator fragment",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "COAT PROTEIN",
+    "length": 131,
+    "uniprot": [
+     "P03616"
+    ],
+    "organism": "PSEUDOMONAS PHAGE PRR1",
+    "taxid": 12024
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "5'-R(*CP*CP*AP*UP*AP*AP*GP*GP*AP*GP*CP*UP*AP*CP *CP*UP*AP*UP*GP*GP)-3'",
+    "length": 20,
+    "uniprot": [],
+    "organism": "PSEUDOMONAS PHAGE PRR1",
+    "taxid": 12024
+   }
+  ]
+ },
+ "4CCT": {
+  "title": "Dengue 1 cryo-EM reconstruction",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "DENGUE VIRUS 1 E PROTEIN",
+    "length": 495,
+    "uniprot": [
+     "G3F5K5"
+    ],
+    "organism": "DENGUE VIRUS 1",
+    "taxid": 11053
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "DENGUE VIRUS 1 M PROTEIN",
+    "length": 74,
+    "uniprot": [
+     "G3F5K5"
+    ],
+    "organism": "DENGUE VIRUS 1",
+    "taxid": 11053
+   }
+  ]
+ },
+ "6AB6": {
+  "title": "Cryo-EM structure of T=3 Penaeus vannamei nodavirus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 368,
+    "uniprot": [
+     "A5H7Q8"
+    ],
+    "organism": "Penaeus vannamei nodavirus",
+    "taxid": 430911
+   }
+  ]
+ },
+ "6GSH": {
+  "title": "Feline Calicivirus Strain F9",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "VP1",
+    "length": 669,
+    "uniprot": [
+     "A2T4P8"
+    ],
+    "organism": "Feline calicivirus",
+    "taxid": 11978
+   }
+  ]
+ },
+ "6HTX": {
+  "title": "WT Hepatitis B core protein capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 183,
+    "uniprot": [
+     "P03146"
+    ],
+    "organism": "Hepatitis B virus ayw/France/Tiollais/1979",
+    "taxid": 490133
+   }
+  ]
+ },
+ "6MRM": {
+  "title": "Red Clover Necrotic Mosaic Virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 339,
+    "uniprot": [
+     "P22955"
+    ],
+    "organism": "Red clover necrotic mosaic virus",
+    "taxid": 12267
+   }
+  ]
+ },
+ "6O3H": {
+  "title": "Icosahedral reconstruction of the thermophilic bacteriophage P74-26 capsid",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "P74-26 Head Decoration Protein",
+    "length": 146,
+    "uniprot": [
+     "A7XXR5"
+    ],
+    "organism": "Thermus virus P74-26",
+    "taxid": 466052
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major head protein",
+    "length": 409,
+    "uniprot": [
+     "A7XXR6"
+    ],
+    "organism": "Thermus virus P74-26",
+    "taxid": 466052
+   }
+  ]
+ },
+ "6NK6": {
+  "title": "Electron Cryo-Microscopy Of Chikungunya VLP in complex with mouse Mxra8 receptor",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 151,
+    "uniprot": [
+     "Q5XXP3"
+    ],
+    "organism": "Chikungunya virus strain Senegal 37997",
+    "taxid": 371095
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "E2 glycoprotein",
+    "length": 419,
+    "uniprot": [
+     "Q5XXP3"
+    ],
+    "organism": "Chikungunya virus strain Senegal 37997",
+    "taxid": 371095
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "E1 glycoprotein",
+    "length": 439,
+    "uniprot": [
+     "Q5XXP3"
+    ],
+    "organism": "Chikungunya virus strain Senegal 37997",
+    "taxid": 371095
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Matrix remodeling-associated protein 8",
+    "length": 269,
+    "uniprot": [
+     "Q9DBV4"
+    ],
+    "organism": "Mus musculus",
+    "taxid": 10090
+   }
+  ]
+ },
+ "6MRL": {
+  "title": "Cucumber Leaf Spot Virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "p41",
+    "length": 386,
+    "uniprot": [
+     "A8CZ19"
+    ],
+    "organism": "Cucumber leaf spot virus",
+    "taxid": 165432
+   }
+  ]
+ },
+ "6MID": {
+  "title": "Cryo-EM structure of the ZIKV virion in complex with Fab fragments of the potently neutralizing human monoclonal antibody ZIKV-195",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "monoclonal antibody ZIKV-195 light chain",
+    "length": 110,
+    "uniprot": [
+     "A0A0B4J1U3"
+    ],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "monoclonal antibody ZIKV-195 heavy chain",
+    "length": 128,
+    "uniprot": [],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "M protein",
+    "length": 75,
+    "uniprot": [
+     "A0A024B7W1"
+    ],
+    "organism": "Zika virus (isolate ZIKV/Human/French Polynesia/10087PF/2013)",
+    "taxid": 2043570
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "E protein",
+    "length": 504,
+    "uniprot": [
+     "A0A024B7W1"
+    ],
+    "organism": "Zika virus (isolate ZIKV/Human/French Polynesia/10087PF/2013)",
+    "taxid": 2043570
+   }
+  ]
+ },
+ "6JJC": {
+  "title": "Cryo-EM structure of giant freshwater prawn Macrobrachium rosenbergii nodavirus (MrNV) semi-empty VLP",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 371,
+    "uniprot": [
+     "Q15BP6"
+    ],
+    "organism": "Macrobrachium rosenbergii nodavirus",
+    "taxid": 222557
+   }
+  ]
+ },
+ "6J3Q": {
+  "title": "Capsid structure of a freshwater cyanophage Siphoviridae Mic1",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 13,
+    "name": "cement protein",
+    "length": 99,
+    "uniprot": [],
+    "organism": "Microcystis phage Mic1",
+    "taxid": 2587456
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 13,
+    "name": "major capsid protein",
+    "length": 348,
+    "uniprot": [],
+    "organism": "Microcystis phage Mic1",
+    "taxid": 2587456
+   }
+  ]
+ },
+ "6IZL": {
+  "title": "Cryo-EM structure of Mud crab tombus-like virus at 3.3 Angstroms resolution",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "mud crab tombus-like virus",
+    "length": 337,
+    "uniprot": [
+     "A0A1L3KFA2"
+    ],
+    "organism": "Wenzhou tombus-like virus 18",
+    "taxid": 1923671
+   }
+  ]
+ },
+ "6IUK": {
+  "title": "Cryo-EM structure of Murine Norovirus capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Major capsid protein VP1",
+    "length": 541,
+    "uniprot": [
+     "B7XA03"
+    ],
+    "organism": "Murine norovirus GV/NIH-2410/2005/USA",
+    "taxid": 1028322
+   }
+  ]
+ },
+ "6IMM": {
+  "title": "Cryo-EM structure of an alphavirus, Sindbis virus",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "Assembly protein E3",
+    "length": 69,
+    "uniprot": [
+     "A0A3G2BZ29"
+    ],
+    "organism": "Sindbis virus",
+    "taxid": 11034
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E2",
+    "length": 388,
+    "uniprot": [
+     "A0A3G2BZ29"
+    ],
+    "organism": "Sindbis virus",
+    "taxid": 11034
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E1",
+    "length": 439,
+    "uniprot": [
+     "A0A3G2BZ29"
+    ],
+    "organism": "Sindbis virus",
+    "taxid": 11034
+   }
+  ]
+ },
+ "6IBC": {
+  "title": "Thermophage P23-45 procapsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major head protein",
+    "length": 409,
+    "uniprot": [
+     "A7XXC2"
+    ],
+    "organism": "Thermus virus P23-45",
+    "taxid": 466051
+   }
+  ]
+ },
+ "6IAT": {
+  "title": "Icosahedrally averaged capsid of bacteriophage P68",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Arstotzka protein",
+    "length": 60,
+    "uniprot": [
+     "G9M953"
+    ],
+    "organism": "Staphylococcus phage P68",
+    "taxid": 204090
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Major head protein",
+    "length": 408,
+    "uniprot": [
+     "Q859K5"
+    ],
+    "organism": "Staphylococcus phage P68",
+    "taxid": 204090
+   }
+  ]
+ },
+ "6I9E": {
+  "title": "Thermophage P23-45 empty expanded capsid",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Auxiliary protein",
+    "length": 146,
+    "uniprot": [
+     "A7XXC1"
+    ],
+    "organism": "Thermus virus P23-45",
+    "taxid": 466051
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major head protein",
+    "length": 409,
+    "uniprot": [
+     "A7XXC2"
+    ],
+    "organism": "Thermus virus P23-45",
+    "taxid": 466051
+   }
+  ]
+ },
+ "6EDJ": {
+  "title": "Cryo-EM structure of Woodchuck hepatitis virus capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "External core antigen",
+    "length": 149,
+    "uniprot": [
+     "P0C6J2"
+    ],
+    "organism": "Woodchuck hepatitis virus",
+    "taxid": 35269
+   }
+  ]
+ },
+ "6C21": {
+  "title": "Capsid protein in the Staphylococcus aureus phage 80alpha mature capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major head protein",
+    "length": 324,
+    "uniprot": [
+     "A4ZFB3"
+    ],
+    "organism": "Staphylococcus virus 80alpha",
+    "taxid": 53369
+   }
+  ]
+ },
+ "6BVF": {
+  "title": "Cryo-EM Structure of Hepatitis B virus T=4 capsid in complex with the fluorescent allosteric modulator HAP-TAMRA",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 150,
+    "uniprot": [
+     "P03147"
+    ],
+    "organism": "Hepatitis B virus genotype D subtype adw",
+    "taxid": 10419
+   }
+  ]
+ },
+ "6B23": {
+  "title": "Capsid protein and C-terminal part of CpmB protein in the Staphylococcus aureus pathogenicity island 1 80alpha-derived procapsid",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Capsid morphogenesis B protein",
+    "length": 72,
+    "uniprot": [
+     "O54465"
+    ],
+    "organism": "Staphylococcus aureus",
+    "taxid": 1280
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Major head protein",
+    "length": 324,
+    "uniprot": [
+     "A4ZFB3"
+    ],
+    "organism": "Staphylococcus phage 80alpha",
+    "taxid": 53369
+   }
+  ]
+ },
+ "5WSN": {
+  "title": "Structure of Japanese encephalitis virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "M protein",
+    "length": 74,
+    "uniprot": [
+     "P27395"
+    ],
+    "organism": "Japanese encephalitis virus",
+    "taxid": 11072
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "E protein",
+    "length": 500,
+    "uniprot": [
+     "A1E4C6"
+    ],
+    "organism": "Japanese encephalitis virus",
+    "taxid": 11072
+   }
+  ]
+ },
+ "5WK1": {
+  "title": "Structure of the major capsid protein and the capsid stabilizing protein of the marine siphovirus TW1",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Major Capsid Protein",
+    "length": 352,
+    "uniprot": [
+     "S5M825"
+    ],
+    "organism": "Pseudoalteromonas phage TW1",
+    "taxid": 1366055
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Capsid Stabilizing Protein",
+    "length": 148,
+    "uniprot": [
+     "S5MS27"
+    ],
+    "organism": "Pseudoalteromonas phage TW1",
+    "taxid": 1366055
+   }
+  ]
+ },
+ "5UU5": {
+  "title": "Bacteriophage P22 mature virion capsid protein",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 430,
+    "uniprot": [
+     "P26747"
+    ],
+    "organism": "Salmonella phage P22",
+    "taxid": 10754
+   }
+  ]
+ },
+ "5O6A": {
+  "title": "The cryo-EM structure of Tick-borne encephalitis virus mature particle",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Small envelope protein M",
+    "length": 75,
+    "uniprot": [
+     "Q01299"
+    ],
+    "organism": "Tick-borne encephalitis virus (strain Hypr)",
+    "taxid": 70733
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein",
+    "length": 496,
+    "uniprot": [
+     "Q01299"
+    ],
+    "organism": "Tick-borne encephalitis virus (strain Hypr)",
+    "taxid": 70733
+   }
+  ]
+ },
+ "5L35": {
+  "title": "Cryo-EM structure of bacteriophage Sf6 at 2.9 Angstrom resolution",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Gene 5 protein",
+    "length": 422,
+    "uniprot": [
+     "Q716H0"
+    ],
+    "organism": "Shigella phage Sf6",
+    "taxid": 10761
+   }
+  ]
+ },
+ "5IZ7": {
+  "title": "Cryo-EM structure of thermally stable Zika virus strain H/PF/2013",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "structural protein M",
+    "length": 75,
+    "uniprot": [
+     "A0A024B7W1"
+    ],
+    "organism": "Zika virus",
+    "taxid": 64320
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "structural protein E",
+    "length": 504,
+    "uniprot": [
+     "A0A024B7W1"
+    ],
+    "organism": "Zika virus",
+    "taxid": 64320
+   }
+  ]
+ },
+ "4NWW": {
+  "title": "Crystal structure of an N-terminally truncated capsid protein mutant of Orsay virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 358,
+    "uniprot": [
+     "E9KNV5"
+    ],
+    "organism": "Orsay nodavirus",
+    "taxid": 977912
+   }
+  ]
+ },
+ "4NWV": {
+  "title": "Crystal structure of Orsay virus-like particle",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 391,
+    "uniprot": [
+     "E9KNV5"
+    ],
+    "organism": "Orsay virus",
+    "taxid": 977912
+   }
+  ]
+ },
+ "4FTB": {
+  "title": "Crystal structure of the authentic Flock House virus particle",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Flock House virus genomic RNA",
+    "length": 15,
+    "uniprot": [],
+    "organism": "Flock house virus",
+    "taxid": 12287
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Capsid protein gamma",
+    "length": 44,
+    "uniprot": [
+     "P12870"
+    ],
+    "organism": "Flock house virus",
+    "taxid": 12287
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein beta",
+    "length": 363,
+    "uniprot": [
+     "P12870"
+    ],
+    "organism": "Flock house virus",
+    "taxid": 12287
+   }
+  ]
+ },
+ "4CBF": {
+  "title": "Near-atomic resolution cryo-EM structure of Dengue serotype 4 virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "M PROTEIN",
+    "length": 74,
+    "uniprot": [
+     "E0WXI2"
+    ],
+    "organism": "DENGUE VIRUS 4",
+    "taxid": 11070
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "ENVELOPE PROTEIN E",
+    "length": 495,
+    "uniprot": [
+     "P14340"
+    ],
+    "organism": "DENGUE VIRUS 2",
+    "taxid": 11060
+   }
+  ]
+ },
+ "4C2I": {
+  "title": "Cryo-EM structure of Dengue virus serotype 1 complexed with Fab fragments of human antibody 1F4",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 2,
+    "name": "LIGHT CHAIN FAB FRAGMENT OF ANTIBODY 1F4",
+    "length": 239,
+    "uniprot": [],
+    "organism": "HOMO SAPIENS",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "HEAVY CHAIN FAB FRAGMENT OF ANTIBODY 1F4",
+    "length": 232,
+    "uniprot": [],
+    "organism": "HOMO SAPIENS",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "POLYPROTEIN",
+    "length": 75,
+    "uniprot": [
+     "G3F5K5"
+    ],
+    "organism": "DENGUE VIRUS 1",
+    "taxid": 11053
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "ENVELOPE PROTEIN",
+    "length": 495,
+    "uniprot": [
+     "Q7TGE4"
+    ],
+    "organism": "DENGUE VIRUS 1",
+    "taxid": 11053
+   }
+  ]
+ },
+ "4B03": {
+  "title": "6A Electron cryomicroscopy structure of immature Dengue virus serotype 1",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "DENGUE VIRUS 1 PRM PROTEIN",
+    "length": 166,
+    "uniprot": [
+     "G3F5K5"
+    ],
+    "organism": "DENGUE VIRUS 1",
+    "taxid": 11053
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "DENGUE VIRUS 1 E PROTEIN",
+    "length": 495,
+    "uniprot": [
+     "G3F5K5"
+    ],
+    "organism": "DENGUE VIRUS 1",
+    "taxid": 11053
+   }
+  ]
+ },
+ "3S6P": {
+  "title": "Crystal Structure of Helicoverpa Armigera Stunt Virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 72,
+    "uniprot": [
+     "Q82462"
+    ],
+    "organism": "Helicoverpa armigera stunt virus",
+    "taxid": 37206
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 575,
+    "uniprot": [
+     "Q82462"
+    ],
+    "organism": "Helicoverpa armigera stunt virus",
+    "taxid": 37206
+   }
+  ]
+ },
+ "3QPR": {
+  "title": "HK97 Prohead I encapsidating inactive virally encoded protease",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 385,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "Enterobacteria phage HK97",
+    "taxid": 37554
+   }
+  ]
+ },
+ "3JBM": {
+  "title": "Electron cryo-microscopy of a virus-like particle of orange-spotted grouper nervous necrosis virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "virus-like particle of orange-spotted grouper nervous necrosis virus",
+    "length": 338,
+    "uniprot": [
+     "A0A1L1QJU5"
+    ],
+    "organism": "Orange-spotted grouper nervous necrosis virus",
+    "taxid": 421750
+   }
+  ]
+ },
+ "3JB5": {
+  "title": "Capsid Structure of the Propionibacterium acnes Bacteriophage ATCC_Clear",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "major capsid protein",
+    "length": 315,
+    "uniprot": [
+     "A4K473"
+    ],
+    "organism": "Propionibacterium phage PA6",
+    "taxid": 376758
+   }
+  ]
+ },
+ "3J4U": {
+  "title": "A new topology of the HK97-like fold revealed in Bordetella bacteriophage: non-covalent chainmail secured by jellyrolls",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "cementing protein",
+    "length": 140,
+    "uniprot": [
+     "Q775C8"
+    ],
+    "organism": "Bordetella phage BPP-1",
+    "taxid": 194699
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "major capsid protein",
+    "length": 331,
+    "uniprot": [
+     "Q775C7"
+    ],
+    "organism": "Bordetella phage BPP-1",
+    "taxid": 194699
+   }
+  ]
+ },
+ "7ANM": {
+  "title": "Nudaurelia capensis omega virus capsid: virus-like particles expressed in Nicotiana benthamiana",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 74,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 570,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "7BJP": {
+  "title": "The cryo-EM structure of vesivirus 2117, an adventitious agent and possible cause of haemorrhagic gastroenteritis in dogs.",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 533,
+    "uniprot": [
+     "Q6VCZ3"
+    ],
+    "organism": "Calicivirus isolate 2117",
+    "taxid": 241631
+   }
+  ]
+ },
+ "7V4T": {
+  "title": "Cryo-EM structure of Alphavirus M1",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 267,
+    "uniprot": [
+     "Q5Y388"
+    ],
+    "organism": "Alphavirus M1",
+    "taxid": 97469
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "E2 glycoprotein",
+    "length": 422,
+    "uniprot": [
+     "Q5Y388"
+    ],
+    "organism": "Alphavirus M1",
+    "taxid": 97469
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "E1 glycoprotein",
+    "length": 438,
+    "uniprot": [
+     "Q5Y388"
+    ],
+    "organism": "Alphavirus M1",
+    "taxid": 97469
+   }
+  ]
+ },
+ "7V3F": {
+  "title": "DENV2_NGC_Fab_C10 28degree (1Fab:3E)",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Small envelope protein M",
+    "length": 72,
+    "uniprot": [
+     "P14340"
+    ],
+    "organism": "Dengue virus type 2 (strain Thailand/NGS-C/1944)",
+    "taxid": 11065
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 495,
+    "uniprot": [
+     "P14340"
+    ],
+    "organism": "Dengue virus type 2 (strain Thailand/NGS-C/1944)",
+    "taxid": 11065
+   }
+  ]
+ },
+ "7SQZ": {
+  "title": "CSDaV wild-type",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Citrus Sudden Death-associated Virus Capsid Protein",
+    "length": 197,
+    "uniprot": [
+     "Q5EGG4"
+    ],
+    "organism": "Citrus sudden death-associated virus",
+    "taxid": 312008
+   }
+  ]
+ },
+ "7SFV": {
+  "title": "CryoEM structure of Venezuelan Equine Encephalitis virus (VEEV) TC-83 strain VLP in complex with Fab hVEEV-63",
+  "entities": [
+   {
+    "entity_id": "5",
+    "n_chains": 4,
+    "name": "hVEEV-63 Fab light chain",
+    "length": 209,
+    "uniprot": [],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 4,
+    "name": "hVEEV-63 Fab heavy chain",
+    "length": 218,
+    "uniprot": [],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 159,
+    "uniprot": [
+     "P05674"
+    ],
+    "organism": "Venezuelan equine encephalitis virus (strain TC-83)",
+    "taxid": 11037
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E2",
+    "length": 418,
+    "uniprot": [
+     "P05674"
+    ],
+    "organism": "Venezuelan equine encephalitis virus (strain TC-83)",
+    "taxid": 11037
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E1",
+    "length": 440,
+    "uniprot": [
+     "P05674"
+    ],
+    "organism": "Venezuelan equine encephalitis virus (strain TC-83)",
+    "taxid": 11037
+   }
+  ]
+ },
+ "7QOF": {
+  "title": "Icosahedral capsid of the phicrAss001 virion",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "Head fiber dimer protein gp29",
+    "length": 97,
+    "uniprot": [
+     "A0A385DTC5"
+    ],
+    "organism": "Bacteroides phage crAss001",
+    "taxid": 2301731
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "Head fiber trimer protein gp21",
+    "length": 122,
+    "uniprot": [
+     "A0A385DVL5"
+    ],
+    "organism": "Bacteroides phage crAss001",
+    "taxid": 2301731
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 9,
+    "name": "Auxiliary capsid protein gp36",
+    "length": 333,
+    "uniprot": [
+     "A0A385DVS7"
+    ],
+    "organism": "Bacteroides phage crAss001",
+    "taxid": 2301731
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein gp32",
+    "length": 504,
+    "uniprot": [
+     "A0A385DVU6"
+    ],
+    "organism": "Bacteroides phage crAss001",
+    "taxid": 2301731
+   }
+  ]
+ },
+ "7OD7": {
+  "title": "Hepatitis B core protein + SLLGRM",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "SLLRGM",
+    "length": 12,
+    "uniprot": [],
+    "organism": "synthetic construct",
+    "taxid": 32630
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 183,
+    "uniprot": [
+     "P03146"
+    ],
+    "organism": "Hepatitis B virus genotype D subtype ayw (isolate France/Tiollais/1979)",
+    "taxid": 490133
+   }
+  ]
+ },
+ "7NS0": {
+  "title": "Bacilladnavirus capsid structure",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein VP2",
+    "length": 390,
+    "uniprot": [
+     "A0A0B6VL42"
+    ],
+    "organism": "Chaetoceros tenuissimus DNA virus type-II",
+    "taxid": 1516127
+   }
+  ]
+ },
+ "7N7F": {
+  "title": "Mouse norovirus (MNV-1) capsid at pH 7.5",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 541,
+    "uniprot": [
+     "Q80J94"
+    ],
+    "organism": "Murine norovirus 1",
+    "taxid": 223997
+   }
+  ]
+ },
+ "7N1I": {
+  "title": "CryoEM structure of Venezuelan equine encephalitis virus VLP",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "Capsid",
+    "length": 162,
+    "uniprot": [
+     "A0A0C4MX98"
+    ],
+    "organism": "Venezuelan equine encephalitis virus",
+    "taxid": 11036
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "E2 envelope glycoprotein",
+    "length": 423,
+    "uniprot": [
+     "A0A0C4MX98"
+    ],
+    "organism": "Venezuelan equine encephalitis virus",
+    "taxid": 11036
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "E1 envelope glycoprotein",
+    "length": 442,
+    "uniprot": [
+     "A0A0C4MX98"
+    ],
+    "organism": "Venezuelan equine encephalitis virus",
+    "taxid": 11036
+   }
+  ]
+ },
+ "7MRY": {
+  "title": "Norovirus T=3 GII.4 HOV VLP",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "VP1",
+    "length": 540,
+    "uniprot": [
+     "A9YYE4"
+    ],
+    "organism": "Norovirus GII.4",
+    "taxid": 489821
+   }
+  ]
+ },
+ "7LCH": {
+  "title": "The mature Usutu SAAR-1776, Model B",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Membrane protein M",
+    "length": 75,
+    "uniprot": [
+     "Q5WPU5"
+    ],
+    "organism": "Usutu virus",
+    "taxid": 64286
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 500,
+    "uniprot": [
+     "Q5WPU5"
+    ],
+    "organism": "Usutu virus",
+    "taxid": 64286
+   }
+  ]
+ },
+ "7L30": {
+  "title": "Binjari virus (BinJV)",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "prM protein",
+    "length": 169,
+    "uniprot": [
+     "A0A5K6VMX2"
+    ],
+    "organism": "Binjari virus",
+    "taxid": 2305258
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 497,
+    "uniprot": [
+     "A0A5K6VMX2"
+    ],
+    "organism": "Binjari virus",
+    "taxid": 2305258
+   }
+  ]
+ },
+ "7KVB": {
+  "title": "Chimeric flavivirus between Binjari virus and Murray Valley encephalitis virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Matrix protein M",
+    "length": 75,
+    "uniprot": [
+     "P05769"
+    ],
+    "organism": "Murray Valley encephalitis virus",
+    "taxid": 11079
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 501,
+    "uniprot": [
+     "P05769"
+    ],
+    "organism": "Murray Valley encephalitis virus",
+    "taxid": 11079
+   }
+  ]
+ },
+ "7KV9": {
+  "title": "Chimeric flavivirus between Binjari virus and West Nile (Kunjin) virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Matrix protein M",
+    "length": 75,
+    "uniprot": [
+     "P14335"
+    ],
+    "organism": "Kunjin virus",
+    "taxid": 11077
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "envelope protein E",
+    "length": 501,
+    "uniprot": [
+     "P14335"
+    ],
+    "organism": "Kunjin virus",
+    "taxid": 11077
+   }
+  ]
+ },
+ "7KV8": {
+  "title": "Chimeric flavivirus between Binjari virus and Dengue virus serotype-2",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Matrix protein M",
+    "length": 75,
+    "uniprot": [
+     "A0A346TIJ9"
+    ],
+    "organism": "Dengue virus 2",
+    "taxid": 11060
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 495,
+    "uniprot": [
+     "P18356"
+    ],
+    "organism": "Dengue virus 2",
+    "taxid": 11060
+   }
+  ]
+ },
+ "7KO8": {
+  "title": "Cryo-EM structure of the mature and infective Mayaro virus",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "E2 glycoprotein",
+    "length": 422,
+    "uniprot": [
+     "A0A2I4SMH8"
+    ],
+    "organism": "Mayaro virus",
+    "taxid": 59301
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "E1 glycoprotein",
+    "length": 436,
+    "uniprot": [
+     "A0A0P0CH64"
+    ],
+    "organism": "Mayaro virus",
+    "taxid": 59301
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 258,
+    "uniprot": [
+     "A0A0P0BSS5"
+    ],
+    "organism": "Mayaro virus",
+    "taxid": 59301
+   }
+  ]
+ },
+ "7KMX": {
+  "title": "The capsid of Myoviridae Phage XM1",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 324,
+    "uniprot": [],
+    "organism": "Vibrio phage XM1",
+    "taxid": 2748688
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Minor capsid protein",
+    "length": 160,
+    "uniprot": [],
+    "organism": "Vibrio phage XM1",
+    "taxid": 2748688
+   }
+  ]
+ },
+ "7KJP": {
+  "title": "Disulfide Stabilized Norovirus GI.1 VLP Shell Region",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein VP1",
+    "length": 530,
+    "uniprot": [
+     "Q83884"
+    ],
+    "organism": "Norwalk virus (strain GI/Human/United States/Norwalk/1968)",
+    "taxid": 524364
+   }
+  ]
+ },
+ "7FD2": {
+  "title": "Cryo-EM structure of an alphavirus, Getah virus",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "capsid protein",
+    "length": 268,
+    "uniprot": [
+     "Q5Y388"
+    ],
+    "organism": "Getah virus",
+    "taxid": 59300
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Envelope glycoprotein 2",
+    "length": 419,
+    "uniprot": [
+     "Q5Y388"
+    ],
+    "organism": "Getah virus",
+    "taxid": 59300
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Envelope glycoprotein 1",
+    "length": 438,
+    "uniprot": [
+     "Q5Y388"
+    ],
+    "organism": "Getah virus",
+    "taxid": 59300
+   }
+  ]
+ },
+ "7F38": {
+  "title": "Cyanophage A-1(L) capsid asymmetric unit",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Putative major capsid protein",
+    "length": 365,
+    "uniprot": [
+     "Q1A5N9"
+    ],
+    "organism": "Nostoc phage A1",
+    "taxid": 1775256
+   }
+  ]
+ },
+ "7F2P": {
+  "title": "The head structure of Helicobacter pylori bacteriophage KHP40",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 9,
+    "name": "KHP40 MCP",
+    "length": 386,
+    "uniprot": [
+     "I7HFY0"
+    ],
+    "organism": "Helicobacter phage KHP40",
+    "taxid": 1204178
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Cement protein gp16",
+    "length": 124,
+    "uniprot": [
+     "I7GUT5"
+    ],
+    "organism": "Helicobacter phage KHP40",
+    "taxid": 1204178
+   }
+  ]
+ },
+ "7ESD": {
+  "title": "Mature Donggang virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Genome polyprotein",
+    "length": 75,
+    "uniprot": [
+     "H9BYJ9"
+    ],
+    "organism": "Donggang virus",
+    "taxid": 985683
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Genome polyprotein",
+    "length": 501,
+    "uniprot": [
+     "H9BYJ9"
+    ],
+    "organism": "Donggang virus",
+    "taxid": 985683
+   }
+  ]
+ },
+ "7EOY": {
+  "title": "Engineered Hepatitis B virus core antigen T=3",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein,Immunoglobulin G-binding protein A",
+    "length": 337,
+    "uniprot": [
+     "P69706"
+    ],
+    "organism": "Hepatitis B virus genotype C subtype adr (strain Japan/adr4/1983)",
+    "taxid": 10409
+   }
+  ]
+ },
+ "7DOD": {
+  "title": "Capsid structure of human sapovirus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Calicivirin",
+    "length": 565,
+    "uniprot": [
+     "A0ABF7PGU0"
+    ],
+    "organism": "Sapovirus Hu/GI.6/Nichinan/FP05284/2005/JPN",
+    "taxid": 2169442
+   }
+  ]
+ },
+ "7DN2": {
+  "title": "Acidic stable capsid structure of Helicobacter pylori bacteriophage KHP30",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 9,
+    "name": "Cement protein gp15",
+    "length": 126,
+    "uniprot": [
+     "I7HFW5"
+    ],
+    "organism": "Helicobacter pylori bacteriophage KHP30",
+    "taxid": 1208236
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major structural protein ORF14",
+    "length": 381,
+    "uniprot": [
+     "I7H0H9"
+    ],
+    "organism": "Helicobacter pylori bacteriophage KHP30",
+    "taxid": 1208236
+   }
+  ]
+ },
+ "7CVZ": {
+  "title": "Cryo-EM structure of Chikungunya virus in complex with Fab fragments of mAb CHK-263",
+  "entities": [
+   {
+    "entity_id": "5",
+    "n_chains": 2,
+    "name": "Fab light chain",
+    "length": 213,
+    "uniprot": [],
+    "organism": "Mus musculus",
+    "taxid": 10090
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 2,
+    "name": "Fab heavy chain",
+    "length": 216,
+    "uniprot": [],
+    "organism": "Mus musculus",
+    "taxid": 10090
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 151,
+    "uniprot": [
+     "Q8JUX5"
+    ],
+    "organism": "Chikungunya virus",
+    "taxid": 37124
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "E2 glycoprotein",
+    "length": 419,
+    "uniprot": [
+     "Q8JUX5"
+    ],
+    "organism": "Chikungunya virus",
+    "taxid": 37124
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "E1 glycoprotein",
+    "length": 439,
+    "uniprot": [
+     "Q8JUX5"
+    ],
+    "organism": "Chikungunya virus",
+    "taxid": 37124
+   }
+  ]
+ },
+ "7BW6": {
+  "title": "Varicella-zoster virus capsid",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 5,
+    "name": "Triplex capsid protein 1",
+    "length": 483,
+    "uniprot": [
+     "Q6QCN5"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 10,
+    "name": "Triplex capsid protein 2",
+    "length": 316,
+    "uniprot": [
+     "Q6QCL4"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 15,
+    "name": "Small capsomere-interacting protein",
+    "length": 235,
+    "uniprot": [
+     "Q6QCN2"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1396,
+    "uniprot": [
+     "Q6QCL5"
+    ],
+    "organism": "Human herpesvirus 3",
+    "taxid": 10335
+   }
+  ]
+ },
+ "6ZQV": {
+  "title": "Cryo-EM structure of mature Spondweni virus",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Genome polyprotein",
+    "length": 75,
+    "uniprot": [
+     "A0A2L1GGB4"
+    ],
+    "organism": "Spondweni virus",
+    "taxid": 64318
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Genome polyprotein",
+    "length": 505,
+    "uniprot": [
+     "C8XPB6"
+    ],
+    "organism": "Spondweni virus",
+    "taxid": 64318
+   }
+  ]
+ },
+ "6XO4": {
+  "title": "CryoEM structure of Eastern Equine Encephalitis (EEEV) VLP",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "Togavirin",
+    "length": 261,
+    "uniprot": [
+     "Q4QXJ7"
+    ],
+    "organism": "Eastern equine encephalitis virus",
+    "taxid": 11021
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Togavirin",
+    "length": 420,
+    "uniprot": [
+     "Q4QXJ7"
+    ],
+    "organism": "Eastern equine encephalitis virus",
+    "taxid": 11021
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Togavirin",
+    "length": 441,
+    "uniprot": [
+     "P08768"
+    ],
+    "organism": "Eastern equine encephalitis virus",
+    "taxid": 11021
+   }
+  ]
+ },
+ "6W2U": {
+  "title": "Mayaro Virus glycoprotein E1 ectodomain and glycoportien E2 ectodomain asymmetric unit",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E2",
+    "length": 340,
+    "uniprot": [
+     "Q8QZ72"
+    ],
+    "organism": "Mayaro virus (strain Brazil)",
+    "taxid": 374990
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E1",
+    "length": 380,
+    "uniprot": [
+     "Q8QZ72"
+    ],
+    "organism": "Mayaro virus (strain Brazil)",
+    "taxid": 374990
+   }
+  ]
+ },
+ "6W19": {
+  "title": "Structures of Capsid and Capsid-Associated Tegument Complex inside the Epstein-Barr Virus",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 12,
+    "name": "Triplex capsid protein 2",
+    "length": 301,
+    "uniprot": [
+     "P25214"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 6,
+    "name": "Triplex capsid protein 1",
+    "length": 364,
+    "uniprot": [
+     "P03187"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 16,
+    "name": "Small capsomere-interacting protein",
+    "length": 176,
+    "uniprot": [
+     "P14348"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 1381,
+    "uniprot": [
+     "P03226"
+    ],
+    "organism": "Epstein-Barr virus (strain B95-8)",
+    "taxid": 10377
+   }
+  ]
+ },
+ "6VZP": {
+  "title": "HBV wild type capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 149,
+    "uniprot": [
+     "P03147"
+    ],
+    "organism": "Hepatitis B virus genotype D subtype adw (isolate United Kingdom/adyw/1979)",
+    "taxid": 10419
+   }
+  ]
+ },
+ "6SCL": {
+  "title": "Cryo-EM Structure of Barley Yellow Dwarf Virus VLP",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Coat protein",
+    "length": 200,
+    "uniprot": [
+     "O56812"
+    ],
+    "organism": "Barley yellow dwarf virus",
+    "taxid": 12037
+   }
+  ]
+ },
+ "6RTL": {
+  "title": "BACTERIOPHAGE SPP1 PROCAPSID-II PROTEIN",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 323,
+    "uniprot": [
+     "Q38582"
+    ],
+    "organism": "Bacillus phage SPP1",
+    "taxid": 10724
+   }
+  ]
+ },
+ "6RJ0": {
+  "title": "Atlantic Cod Nervous Necrosis Virus-Like Particle produced in Nicotiana benthamiana",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Coat protein",
+    "length": 337,
+    "uniprot": [
+     "Q91D83"
+    ],
+    "organism": "Betanodavirus sp.",
+    "taxid": 1906674
+   }
+  ]
+ },
+ "6R3B": {
+  "title": "BACTERIOPHAGE SPP1 PROCAPSID-I PROTEIN",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 323,
+    "uniprot": [
+     "Q38582"
+    ],
+    "organism": "Bacillus phage SPP1",
+    "taxid": 10724
+   }
+  ]
+ },
+ "6R3A": {
+  "title": "BACTERIOPHAGE SPP1 MATURE CAPSID PROTEIN",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 323,
+    "uniprot": [
+     "Q38582"
+    ],
+    "organism": "Bacillus phage SPP1",
+    "taxid": 10724
+   }
+  ]
+ },
+ "6OTF": {
+  "title": "Symmetric reconstruction of human norovirus GII.2 Snow Mountain Virus Strain VLP in T=3 symmetry",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Viral protein 1",
+    "length": 542,
+    "uniprot": [
+     "Q80RD6"
+    ],
+    "organism": "Snow Mountain virus",
+    "taxid": 52276
+   }
+  ]
+ },
+ "7VRN": {
+  "title": "Structure of infectious bursal disease virus Gt strain",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 13,
+    "name": "Structural polyprotein",
+    "length": 441,
+    "uniprot": [
+     "Q9WI42"
+    ],
+    "organism": "Avian infectious bursal disease virus",
+    "taxid": 10995
+   }
+  ]
+ },
+ "8AC6": {
+  "title": "Nudaurelia capensis omega virus maturation intermediate captured at pH5.6 (insect cell expressed VLPs): medium class from symmetry expansion",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 644,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "8E16": {
+  "title": "Mycobacterium phage Che8",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein, gp6",
+    "length": 273,
+    "uniprot": [
+     "Q855K4"
+    ],
+    "organism": "Mycobacterium virus Che8",
+    "taxid": 205868
+   }
+  ]
+ },
+ "8EB4": {
+  "title": "Gordonia phage Ziko",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 324,
+    "uniprot": [
+     "A0A514A559"
+    ],
+    "organism": "Gordonia phage Ziko",
+    "taxid": 2591193
+   }
+  ]
+ },
+ "8ECN": {
+  "title": "Mycobacterium phage Ogopogo",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 312,
+    "uniprot": [
+     "A0A5C5RYG8"
+    ],
+    "organism": "Mycobacterium phage Ogopogo",
+    "taxid": 2099640
+   }
+  ]
+ },
+ "8RKO": {
+  "title": "Bacteriophage JBD30 empty particle capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Bacteriophage Mu GpT domain-containing protein",
+    "length": 304,
+    "uniprot": [
+     "L7P7W9"
+    ],
+    "organism": "Pseudomonas phage JBD30",
+    "taxid": 1223260
+   }
+  ]
+ },
+ "8RKN": {
+  "title": "Bacteriophage JBD30 capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Bacteriophage Mu GpT domain-containing protein",
+    "length": 304,
+    "uniprot": [
+     "L7P7W9"
+    ],
+    "organism": "Pseudomonas phage JBD30",
+    "taxid": 1223260
+   }
+  ]
+ },
+ "8RKC": {
+  "title": "Capsid of bacteriophage JBD30 decorated with minor capsid protein trimers computed in I4 symmetry",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Bacteriophage Mu GpT domain-containing protein",
+    "length": 304,
+    "uniprot": [
+     "L7P7W9"
+    ],
+    "organism": "Pseudomonas phage JBD30",
+    "taxid": 1223260
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Mu-like prophage FluMu N-terminal domain-containing protein",
+    "length": 113,
+    "uniprot": [
+     "L7P800"
+    ],
+    "organism": "Pseudomonas phage JBD30",
+    "taxid": 1223260
+   }
+  ]
+ },
+ "8R8L": {
+  "title": "The structure of inactivated mature tick-borne encephalitis virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Peptide 2k",
+    "length": 396,
+    "uniprot": [
+     "P07720"
+    ],
+    "organism": "Tick-borne encephalitis virus (STRAIN SOFJIN)",
+    "taxid": 11087
+   }
+  ]
+ },
+ "8R5Z": {
+  "title": "Structure of coxsackievirus B5 capsid (mutant CVB5F.cas.genogroupB) - E particle",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Genome polyprotein",
+    "length": 851,
+    "uniprot": [
+     "Q9PYF2"
+    ],
+    "organism": "Coxsackievirus B5",
+    "taxid": 12074
+   }
+  ]
+ },
+ "8PX6": {
+  "title": "Hepatitis B core protein with bound SLLGRM-dimer",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "SLLGRM-dimer",
+    "length": 6,
+    "uniprot": [],
+    "organism": "synthetic construct",
+    "taxid": 32630
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "External core antigen",
+    "length": 183,
+    "uniprot": [
+     "P0C573"
+    ],
+    "organism": "Hepatitis B virus",
+    "taxid": 10407
+   }
+  ]
+ },
+ "8OZK": {
+  "title": "In situ cryoEM structure of the Prototype Foamy Virus capsid, icosahedral map",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 13,
+    "name": "Gag polyprotein",
+    "length": 648,
+    "uniprot": [
+     "A0A1Q1N9V7"
+    ],
+    "organism": "Eastern chimpanzee simian foamy virus",
+    "taxid": 2170195
+   }
+  ]
+ },
+ "8JG5": {
+  "title": "Cryo-EM structure of the GI.4 Chiba VLP complexed with the CV-1A1 Fv-clasp",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "VL,SARAH",
+    "length": 169,
+    "uniprot": [
+     "Q13043"
+    ],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "VH,SARAH",
+    "length": 178,
+    "uniprot": [
+     "Q13043"
+    ],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "VP1",
+    "length": 542,
+    "uniprot": [
+     "Q9DU46"
+    ],
+    "organism": "Chiba virus",
+    "taxid": 99565
+   }
+  ]
+ },
+ "8HO3": {
+  "title": "Capsid of DT57C bacteriophage in the full state",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 13,
+    "name": "Major head protein",
+    "length": 458,
+    "uniprot": [
+     "A0A0A7RSM1"
+    ],
+    "organism": "Escherichia phage DT57C",
+    "taxid": 2681606
+   }
+  ]
+ },
+ "8H89": {
+  "title": "Capsid of Ralstonia phage GP4",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 9,
+    "name": "Virion associated protein",
+    "length": 157,
+    "uniprot": [
+     "A0A345GTT2"
+    ],
+    "organism": "Ralstonia phage GP4",
+    "taxid": 2282904
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 369,
+    "uniprot": [
+     "A0A345GTT3"
+    ],
+    "organism": "Ralstonia phage GP4",
+    "taxid": 2282904
+   }
+  ]
+ },
+ "8GTA": {
+  "title": "Cryo-EM structure of the marine siphophage vB_Dshs-R4C capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 268,
+    "uniprot": [
+     "A0A4Y6E923"
+    ],
+    "organism": "Dinoroseobacter phage vB_DshS-R4C",
+    "taxid": 2590919
+   }
+  ]
+ },
+ "8GIU": {
+  "title": "Mycobacterium phage Patience",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 7,
+    "name": "gp_22 (Minor Capsid Protein)",
+    "length": 232,
+    "uniprot": [
+     "G1JWD3"
+    ],
+    "organism": "Mycobacterium phage Patience",
+    "taxid": 1074308
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Capsid protein",
+    "length": 400,
+    "uniprot": [
+     "G1JWD4"
+    ],
+    "organism": "Mycobacterium phage Patience",
+    "taxid": 1074308
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "gp_4 (capsid accessory protein)",
+    "length": 102,
+    "uniprot": [
+     "G1JWB5"
+    ],
+    "organism": "Mycobacterium phage Patience",
+    "taxid": 1074308
+   }
+  ]
+ },
+ "8G1R": {
+  "title": "A Vibrio cholerae viral satellite enables efficient horizontal transfer by using an external scaffold to assemble hijacked coat proteins into small capsids",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "Serine protease",
+    "length": 298,
+    "uniprot": [
+     "M1R2Y9"
+    ],
+    "organism": "Vibrio cholerae",
+    "taxid": 666
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "major head protein",
+    "length": 345,
+    "uniprot": [
+     "F1D1E5"
+    ],
+    "organism": "Vibrio phage ICP1_2011_A",
+    "taxid": 1296592
+   }
+  ]
+ },
+ "8EM6": {
+  "title": "Bacteriophage HRP29 Procapsid Icosohedral Reconstruction",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Gp37",
+    "length": 331,
+    "uniprot": [
+     "A0A482JKU4"
+    ],
+    "organism": "Shigella phage Buco",
+    "taxid": 2530183
+   }
+  ]
+ },
+ "8EGT": {
+  "title": "Capsid structure of Staphylococcus phage Andhra",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Major capsid protein",
+    "length": 405,
+    "uniprot": [
+     "A0A1S6L1I0"
+    ],
+    "organism": "Staphylococcus phage Andhra",
+    "taxid": 1958907
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "gp19, capsid lining protein",
+    "length": 63,
+    "uniprot": [
+     "A0A1S6L1I6"
+    ],
+    "organism": "Staphylococcus phage Andhra",
+    "taxid": 1958907
+   }
+  ]
+ },
+ "8EDU": {
+  "title": "Mycobacteriophage Muddy capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Capsid",
+    "length": 328,
+    "uniprot": [
+     "S5Y5B1"
+    ],
+    "organism": "Mycobacterium phage Muddy",
+    "taxid": 1340829
+   }
+  ]
+ },
+ "8ECO": {
+  "title": "Microbacterium phage Oxtober96",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 308,
+    "uniprot": [
+     "A0A6G8R1V0"
+    ],
+    "organism": "Microbacterium phage Oxtober96",
+    "taxid": 2713266
+   }
+  ]
+ },
+ "8ECK": {
+  "title": "Gordonia phage Cozz",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 323,
+    "uniprot": [
+     "A0A160DFS7"
+    ],
+    "organism": "Gordonia phage Cozz",
+    "taxid": 1838066
+   }
+  ]
+ },
+ "8ECJ": {
+  "title": "Mycobacterium phage Cain",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 307,
+    "uniprot": [
+     "A0A5Q2WR20"
+    ],
+    "organism": "Mycobacterium phage Cain",
+    "taxid": 2015818
+   }
+  ]
+ },
+ "8ECI": {
+  "title": "Arthrobacter phage Bridgette",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 327,
+    "uniprot": [
+     "A0A3G2KE56"
+    ],
+    "organism": "Arthrobacter phage Bridgette",
+    "taxid": 2419949
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "Decoration protein",
+    "length": 126,
+    "uniprot": [
+     "A0A3G2KE53"
+    ],
+    "organism": "Arthrobacter phage Bridgette",
+    "taxid": 2419949
+   }
+  ]
+ },
+ "8EC8": {
+  "title": "Mycobacterium phage Bobi",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 302,
+    "uniprot": [
+     "B5A6L4"
+    ],
+    "organism": "Mycobacterium phage Bobi",
+    "taxid": 1340708
+   }
+  ]
+ },
+ "8EC2": {
+  "title": "Mycobacterium phage Adephagia",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 312,
+    "uniprot": [
+     "G1BPL7"
+    ],
+    "organism": "Mycobacterium phage Adephagia",
+    "taxid": 1034127
+   }
+  ]
+ },
+ "8DEC": {
+  "title": "Cryo-EM Structure of Western Equine Encephalitis Virus",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 259,
+    "uniprot": [
+     "P13897"
+    ],
+    "organism": "Western equine encephalitis virus",
+    "taxid": 11039
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E2",
+    "length": 418,
+    "uniprot": [
+     "P13897"
+    ],
+    "organism": "Western equine encephalitis virus",
+    "taxid": 11039
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Spike glycoprotein E1",
+    "length": 439,
+    "uniprot": [
+     "P13897"
+    ],
+    "organism": "Western equine encephalitis virus",
+    "taxid": 11039
+   }
+  ]
+ },
+ "8CFA": {
+  "title": "HK97 Prohead II as part of a DNA packaging complex",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid subunit",
+    "length": 385,
+    "uniprot": [
+     "P49861"
+    ],
+    "organism": "Hendrixvirus",
+    "taxid": 2842527
+   }
+  ]
+ },
+ "8C38": {
+  "title": "Contracted cowpea chlorotic mottle virus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 190,
+    "uniprot": [
+     "P03601"
+    ],
+    "organism": "Cowpea chlorotic mottle virus",
+    "taxid": 12303
+   }
+  ]
+ },
+ "8ACH": {
+  "title": "Nudaurelia capensis omega virus maturation intermediate captured at pH5.6 (insect cell expressed VLPs): large class from symmetry expansion",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 644,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "8AAY": {
+  "title": "Nudaurelia capensis omega virus maturation intermediate captured at pH5.6 (insect cell expressed VLPs): small class from symmetry expansion",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 644,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "8A6J": {
+  "title": "Nudaurelia capensis omega virus maturation intermediate captured at pH6.25 (insect cell expressed VLPs)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 644,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "8A41": {
+  "title": "Nudaurelia capensis omega virus procapsid at pH7.6 (insect cell expressed VLPs)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 644,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "8A3C": {
+  "title": "Nudaurelia capensis omega virus maturation intermediate captured at pH5.9 (insect cell expressed VLPs)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "p70",
+    "length": 644,
+    "uniprot": [
+     "Q4TVS9"
+    ],
+    "organism": "Nudaurelia capensis omega virus",
+    "taxid": 12541
+   }
+  ]
+ },
+ "7Z51": {
+  "title": "Tick-borne encephalitis virus Kuutsalo-14",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Small envelope protein M",
+    "length": 75,
+    "uniprot": [
+     "P14336"
+    ],
+    "organism": "Tick-borne encephalitis virus (WESTERN SUBTYPE)",
+    "taxid": 11088
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 496,
+    "uniprot": [
+     "P14336"
+    ],
+    "organism": "Tick-borne encephalitis virus (WESTERN SUBTYPE)",
+    "taxid": 11088
+   }
+  ]
+ },
+ "7XR2": {
+  "title": "3.1 Angstrom cryoEM icosahedral reconstruction of mud crab reovirus",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 13,
+    "name": "VP12",
+    "length": 274,
+    "uniprot": [
+     "G9BDA8"
+    ],
+    "organism": "Scylla serrata reovirus SZ-2007",
+    "taxid": 458682
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "VP11",
+    "length": 203,
+    "uniprot": [
+     "G9BDA7"
+    ],
+    "organism": "Scylla serrata reovirus SZ-2007",
+    "taxid": 458682
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "VP3",
+    "length": 854,
+    "uniprot": [
+     "E9LEU6"
+    ],
+    "organism": "Scylla serrata reovirus SZ-2007",
+    "taxid": 458682
+   }
+  ]
+ },
+ "7XPG": {
+  "title": "Cryo-EM structure of the T=3 lake sinai virus 1 (delta-N48) virus-like capsid at pH 6.5",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "RNA (5'-R(P*UP*G)-3')",
+    "length": 2,
+    "uniprot": [],
+    "organism": "Escherichia coli",
+    "taxid": 562
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein alpha",
+    "length": 565,
+    "uniprot": [
+     "A0A223DNC8"
+    ],
+    "organism": "Lake Sinai virus 1",
+    "taxid": 1041806
+   }
+  ]
+ },
+ "7XPF": {
+  "title": "Cryo-EM structure of the T=3 lake sinai virus 2 virus-like capsid at pH 8.5",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein alpha",
+    "length": 520,
+    "uniprot": [
+     "F8TEV4"
+    ],
+    "organism": "Lake Sinai virus 2",
+    "taxid": 1041831
+   }
+  ]
+ },
+ "7X30": {
+  "title": "Capsid structure of Staphylococcus jumbo bacteriophage S6",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Hoc-like protein ORF90",
+    "length": 476,
+    "uniprot": [],
+    "organism": "Staphylococcus phage S6",
+    "taxid": 2913378
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 27,
+    "name": "Major structural protein ORF12",
+    "length": 534,
+    "uniprot": [],
+    "organism": "Staphylococcus phage S6",
+    "taxid": 2913378
+   }
+  ]
+ },
+ "8SAJ": {
+  "title": "Mycobacterium phage Adjutor",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "HNH endonuclease",
+    "length": 54,
+    "uniprot": [
+     "B2ZNQ1"
+    ],
+    "organism": "Mycobacterium phage Adjutor",
+    "taxid": 528321
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "gp_16 (Minor Capsid Protein)",
+    "length": 139,
+    "uniprot": [
+     "B2ZNR3"
+    ],
+    "organism": "Mycobacterium phage Adjutor",
+    "taxid": 528321
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 403,
+    "uniprot": [
+     "B2ZNR4"
+    ],
+    "organism": "Mycobacterium phage Adjutor",
+    "taxid": 528321
+   }
+  ]
+ },
+ "8VD4": {
+  "title": "SaPI1 mature capsid structure containing DNA",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Major head protein",
+    "length": 324,
+    "uniprot": [
+     "A4ZFB3"
+    ],
+    "organism": "Dubowvirus dv80alpha",
+    "taxid": 53369
+   }
+  ]
+ },
+ "8W5H": {
+  "title": "Cryo-EM structure of Qb-Ab10",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Light chain of Ab10",
+    "length": 110,
+    "uniprot": [],
+    "organism": "Mus musculus",
+    "taxid": 10090
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "Heavy chain of Ab10",
+    "length": 127,
+    "uniprot": [],
+    "organism": "Mus musculus",
+    "taxid": 10090
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Minor capsid protein A1",
+    "length": 133,
+    "uniprot": [
+     "P03615"
+    ],
+    "organism": "Escherichia phage Qbeta",
+    "taxid": 2789016
+   }
+  ]
+ },
+ "8W9R": {
+  "title": "Structure of Banna virus core",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "VP10",
+    "length": 249,
+    "uniprot": [
+     "A0A2H4QDD3"
+    ],
+    "organism": "Banna virus",
+    "taxid": 77763
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 13,
+    "name": "VP8",
+    "length": 302,
+    "uniprot": [
+     "W0G587"
+    ],
+    "organism": "Banna virus",
+    "taxid": 77763
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 2,
+    "name": "Vp2",
+    "length": 955,
+    "uniprot": [
+     "Q9INH3"
+    ],
+    "organism": "Banna virus",
+    "taxid": 77763
+   }
+  ]
+ },
+ "8Y3G": {
+  "title": "Cryo-EM structure of dengue virus serotype 2 strain D2Y98P-PP1 N153Q mutant at 4 deg C",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Membrane polyprotein",
+    "length": 75,
+    "uniprot": [
+     "A0A482JI47"
+    ],
+    "organism": "dengue virus type 2",
+    "taxid": 11060
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein",
+    "length": 495,
+    "uniprot": [
+     "A0A0S2PZC9"
+    ],
+    "organism": "dengue virus type 2",
+    "taxid": 11060
+   }
+  ]
+ },
+ "8Y6V": {
+  "title": "Near-atomic structure of icosahedrally averaged jumbo bacteriophage PhiKZ capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 1,
+    "name": "gp28",
+    "length": 320,
+    "uniprot": [
+     "Q8SDD4"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "gp35",
+    "length": 271,
+    "uniprot": [
+     "Q8SDC7"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "gp85",
+    "length": 149,
+    "uniprot": [
+     "Q8SD77"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "5",
+    "n_chains": 1,
+    "name": "gp91",
+    "length": 181,
+    "uniprot": [
+     "Q8SD71"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "6",
+    "n_chains": 3,
+    "name": "gp93",
+    "length": 435,
+    "uniprot": [
+     "Q8SD69"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "7",
+    "n_chains": 1,
+    "name": "gp119",
+    "length": 177,
+    "uniprot": [
+     "Q8SD43"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "8",
+    "n_chains": 27,
+    "name": "gp120",
+    "length": 747,
+    "uniprot": [
+     "Q8SD42"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "9",
+    "n_chains": 3,
+    "name": "gp162",
+    "length": 522,
+    "uniprot": [
+     "Q8SD00"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "11",
+    "n_chains": 1,
+    "name": "gp244",
+    "length": 118,
+    "uniprot": [
+     "Q8SCR8"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "gp86",
+    "length": 428,
+    "uniprot": [
+     "Q8SD76"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   },
+   {
+    "entity_id": "10",
+    "n_chains": 1,
+    "name": "gp184",
+    "length": 230,
+    "uniprot": [
+     "Q8SCX8"
+    ],
+    "organism": "Phikzvirus phiKZ",
+    "taxid": 169683
+   }
+  ]
+ },
+ "8YF7": {
+  "title": "Cryo-EM structure of Dragon Grouper nervous necrosis virus-like particle at pH6.5 (2.82A)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein alpha",
+    "length": 338,
+    "uniprot": [
+     "Q9E6H7"
+    ],
+    "organism": "Dragon grouper nervous necrosis virus",
+    "taxid": 292633
+   }
+  ]
+ },
+ "8ZRE": {
+  "title": "HBcAg-D4 Fab complex",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "Heavy chains of D4 Fab",
+    "length": 121,
+    "uniprot": [],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "Light chains of D4 Fab",
+    "length": 114,
+    "uniprot": [],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 4,
+    "name": "Capsid protein",
+    "length": 142,
+    "uniprot": [
+     "A0A0D4D698"
+    ],
+    "organism": "hepatitis B virus genotype C",
+    "taxid": 2764122
+   }
+  ]
+ },
+ "9CUL": {
+  "title": "Bacteriophage PhiTE mature capsid",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 13,
+    "name": "Head stabilization/decoration protein",
+    "length": 149,
+    "uniprot": [
+     "K9L4E7"
+    ],
+    "organism": "Pectobacterium phage phiTE",
+    "taxid": 1116482
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 13,
+    "name": "Major capsid protein",
+    "length": 332,
+    "uniprot": [
+     "K9L3X8"
+    ],
+    "organism": "Pectobacterium phage phiTE",
+    "taxid": 1116482
+   }
+  ]
+ },
+ "9CVG": {
+  "title": "Cryo-EM structure of Tulane virus 9-6-17 variant capsid protein VP1 9-14-18, DTT-treated",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 534,
+    "uniprot": [
+     "B2Y6D0"
+    ],
+    "organism": "Tulane virus",
+    "taxid": 512169
+   }
+  ]
+ },
+ "9D7Z": {
+  "title": "Shigella flexneri bacteriophage Moo19 Icosahedral Reconstruction",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Ig-like domain-containing protein",
+    "length": 273,
+    "uniprot": [
+     "A0AAE8YCJ7"
+    ],
+    "organism": "Shigella virus Moo19",
+    "taxid": 2886042
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 401,
+    "uniprot": [
+     "A0AAE8YCM0"
+    ],
+    "organism": "Shigella virus Moo19",
+    "taxid": 2886042
+   }
+  ]
+ },
+ "9D82": {
+  "title": "Shigella flexneri bacteriophage B2 Icosahedral Reconstruction",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "B2 Capsid",
+    "length": 389,
+    "uniprot": [
+     "S4TNV6"
+    ],
+    "organism": "Shigella phage B2",
+    "taxid": 2968270
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 9,
+    "name": "B2 Dec Gp45",
+    "length": 99,
+    "uniprot": [
+     "S4TNJ2"
+    ],
+    "organism": "Shigella phage B2",
+    "taxid": 2968270
+   }
+  ]
+ },
+ "9FK0": {
+  "title": "LGTV with TBEV prME",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Small envelope protein M",
+    "length": 75,
+    "uniprot": [
+     "P14336"
+    ],
+    "organism": "tick-borne encephalitis virus-European subtype",
+    "taxid": 2848310
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 496,
+    "uniprot": [
+     "P14336",
+     "P29837"
+    ],
+    "organism": "tick-borne encephalitis virus-European subtype",
+    "taxid": 2848310
+   }
+  ]
+ },
+ "9FOJ": {
+  "title": "LGTV TP21. Langat virus, strain TP21",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "Small envelope protein M",
+    "length": 74,
+    "uniprot": [
+     "P29837"
+    ],
+    "organism": "Langat virus (strain TP21)",
+    "taxid": 31638
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 496,
+    "uniprot": [
+     "P29837"
+    ],
+    "organism": "Langat virus (strain TP21)",
+    "taxid": 31638
+   }
+  ]
+ },
+ "9I90": {
+  "title": "CP of empty RHDV virion",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein VP60",
+    "length": 577,
+    "uniprot": [
+     "Q86119"
+    ],
+    "organism": "Rabbit hemorrhagic disease virus",
+    "taxid": 11976
+   }
+  ]
+ },
+ "9JJJ": {
+  "title": "Cryo-EM structure of a T=3 VLP of RHDV GI.2",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 579,
+    "uniprot": [
+     "A0A7M4BDB7"
+    ],
+    "organism": "Rabbit hemorrhagic disease virus 2",
+    "taxid": 1930083
+   }
+  ]
+ },
+ "9JS7": {
+  "title": "cryoEM of antibody complexed with mature Zika virus",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "antibody light chain",
+    "length": 110,
+    "uniprot": [],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 2,
+    "name": "antibody heavy chain",
+    "length": 121,
+    "uniprot": [],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Genome polyprotein",
+    "length": 504,
+    "uniprot": [
+     "A0A024B7W1"
+    ],
+    "organism": "Zika virus ZIKV/H. sapiens/FrenchPolynesia/10087PF/2013",
+    "taxid": 2043570
+   }
+  ]
+ },
+ "9LD7": {
+  "title": "The capsid of mature phage N4",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "32 kDa protein",
+    "length": 279,
+    "uniprot": [
+     "A0MZA7"
+    ],
+    "organism": "Enterobacteria phage N4",
+    "taxid": 2886925
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 401,
+    "uniprot": [
+     "Q859Q5"
+    ],
+    "organism": "Enterobacteria phage N4",
+    "taxid": 2886925
+   }
+  ]
+ },
+ "9MVE": {
+  "title": "Dengue virus serotype-3 (DENV3) complex with DC-SIGN CRD at 4C",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 3,
+    "name": "DC-SIGN CRD",
+    "length": 192,
+    "uniprot": [
+     "Q9NNX6"
+    ],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "M protein",
+    "length": 75,
+    "uniprot": [
+     "Q6DRA0"
+    ],
+    "organism": "dengue virus type 3",
+    "taxid": 11069
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Envelope protein E",
+    "length": 493,
+    "uniprot": [
+     "Q6DRA0"
+    ],
+    "organism": "dengue virus type 3",
+    "taxid": 11069
+   }
+  ]
+ },
+ "9MVF": {
+  "title": "Dengue virus serotype-4 (DENV4) complex with DCSIGN CRD at 4C",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 3,
+    "name": "DC-SIGN CRD",
+    "length": 192,
+    "uniprot": [
+     "Q9NNX6"
+    ],
+    "organism": "Homo sapiens",
+    "taxid": 9606
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 3,
+    "name": "M protein",
+    "length": 74,
+    "uniprot": [
+     "P09866"
+    ],
+    "organism": "Dengue virus 4 Dominica/814669/1981",
+    "taxid": 408871
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "envelope protein E",
+    "length": 495,
+    "uniprot": [
+     "P09866"
+    ],
+    "organism": "Dengue virus 4 Dominica/814669/1981",
+    "taxid": 408871
+   }
+  ]
+ },
+ "9NAU": {
+  "title": "CryoEM structure of capsid from human astrovirus 1 in complex with human neonatal Fc receptor",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid polyprotein VP70",
+    "length": 418,
+    "uniprot": [
+     "O12792"
+    ],
+    "organism": "Human astrovirus 1",
+    "taxid": 12456
+   }
+  ]
+ },
+ "9NCF": {
+  "title": "Icosahedral capsid assembly of phage JohannRWettstein (Bas63)",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 9,
+    "name": "Head stabilization/decoration protein",
+    "length": 125,
+    "uniprot": [
+     "A0AAE8B0J2"
+    ],
+    "organism": "Escherichia phage JohannRWettstein",
+    "taxid": 2852035
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Immunoglobulin-like domain protein",
+    "length": 460,
+    "uniprot": [
+     "A0AAE7VUZ0"
+    ],
+    "organism": "Escherichia phage JohannRWettstein",
+    "taxid": 2852035
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 368,
+    "uniprot": [
+     "A0AAE8B2A4"
+    ],
+    "organism": "Escherichia phage JohannRWettstein",
+    "taxid": 2852035
+   }
+  ]
+ },
+ "9OCB": {
+  "title": "Sf11 capsid Icosahedral Reconstruction",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Putative capsid decoration protein gp40",
+    "length": 155,
+    "uniprot": [
+     "A0A291AXD6"
+    ],
+    "organism": "Shigella phage Sf11 SMD-2017",
+    "taxid": 2282196
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein gp39",
+    "length": 356,
+    "uniprot": [
+     "A0A291AXD4"
+    ],
+    "organism": "Shigella phage Sf11 SMD-2017",
+    "taxid": 2282196
+   }
+  ]
+ },
+ "9Q1B": {
+  "title": "MS2 bacteriophage coat protein after reassembly as a nanocrate (MS2nc) with no cargo and with waters modeled",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 129,
+    "uniprot": [
+     "P03612"
+    ],
+    "organism": "Escherichia phage MS2",
+    "taxid": 12022
+   }
+  ]
+ },
+ "9Q8J": {
+  "title": "CryoEM structure of modified Turnip Yellows Virus devoid of minor capsid protein readthrough domain",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Minor capsid readthrough protein",
+    "length": 202,
+    "uniprot": [
+     "P09514"
+    ],
+    "organism": "Turnip yellows virus",
+    "taxid": 131083
+   }
+  ]
+ },
+ "9ROW": {
+  "title": "Asymmetric unit of bacteriophage 812 prohead II without minor capsid proteins",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Major capsid protein",
+    "length": 439,
+    "uniprot": [
+     "A1YTN4"
+    ],
+    "organism": "Staphylococcus phage 812K1/420",
+    "taxid": 3434241
+   }
+  ]
+ },
+ "9S3S": {
+  "title": "Capsid structure of Chaetoceros lorenzianus DNA virus (ClorDNAV), a CRESS-DNA bacilladnavirus",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Hypothetical protein protein",
+    "length": 390,
+    "uniprot": [
+     "E9RFF1"
+    ],
+    "organism": "Chaetoceros lorenzianus DNA virus",
+    "taxid": 754441
+   }
+  ]
+ },
+ "9S9B": {
+  "title": "asymmetric unit of bacteriophage LUZ19 head computed in I4 symmetry",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 2,
+    "name": "Minor structural protein",
+    "length": 104,
+    "uniprot": [
+     "A0AAE9YJJ1"
+    ],
+    "organism": "Pseudomonas phage LUZ19",
+    "taxid": 484896
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Particle protein",
+    "length": 81,
+    "uniprot": [
+     "A0A6C0R2K8"
+    ],
+    "organism": "Pseudomonas phage LUZ19",
+    "taxid": 484896
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 335,
+    "uniprot": [
+     "A9J7B7"
+    ],
+    "organism": "Pseudomonas phage LUZ19",
+    "taxid": 484896
+   }
+  ]
+ },
+ "9VEL": {
+  "title": "The composite cryo-EM structure of bacteriophage SPO1 capsid",
+  "entities": [
+   {
+    "entity_id": "4",
+    "n_chains": 1,
+    "name": "Gp36.3",
+    "length": 96,
+    "uniprot": [
+     "B6V2H5"
+    ],
+    "organism": "Bacillus phage SPO1",
+    "taxid": 2884427
+   },
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Gp2.7",
+    "length": 57,
+    "uniprot": [
+     "B6V2M7"
+    ],
+    "organism": "Bacillus phage SPO1",
+    "taxid": 2884427
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 4,
+    "name": "Gp29.2",
+    "length": 171,
+    "uniprot": [
+     "B6V2J1"
+    ],
+    "organism": "Bacillus phage SPO1",
+    "taxid": 2884427
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 16,
+    "name": "Gp6.1",
+    "length": 468,
+    "uniprot": [
+     "B6V2N7"
+    ],
+    "organism": "Bacillus phage SPO1",
+    "taxid": 2884427
+   }
+  ]
+ },
+ "9VVQ": {
+  "title": "Structure of the bacteriophage E1004 capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Minor capsid protein",
+    "length": 347,
+    "uniprot": [],
+    "organism": "Escherichia phage",
+    "taxid": 3102713
+   }
+  ]
+ },
+ "9Y2Z": {
+  "title": "Icosahedral symmetric structure of an expansion intermediate of Turnip Crinkle Virus (Asymmetric Trimer Unit)",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 3,
+    "name": "Capsid protein",
+    "length": 351,
+    "uniprot": [
+     "P06663"
+    ],
+    "organism": "Turnip crinkle virus",
+    "taxid": 11988
+   }
+  ]
+ },
+ "9OSB": {
+  "title": "D3 prohead 1",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 395,
+    "uniprot": [
+     "Q9XJT3"
+    ],
+    "organism": "Pseudomonas phage D3",
+    "taxid": 2932880
+   }
+  ]
+ },
+ "9LBM": {
+  "title": "Cryo-EM structure of bacteriophage phiXacJX1 capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "major capsid protein gp3",
+    "length": 394,
+    "uniprot": [],
+    "organism": "Xanthomonas phage phiXacJX1",
+    "taxid": 3374911
+   }
+  ]
+ },
+ "9KMG": {
+  "title": "Cryo-EM Structure of Bacteriophage FCWL1 Capsid",
+  "entities": [
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Decoration protein",
+    "length": 158,
+    "uniprot": [
+     "Q6XQD5"
+    ],
+    "organism": "Escherichia phage FCWL1",
+    "taxid": 3136680
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 319,
+    "uniprot": [
+     "A0A1Z1LX39"
+    ],
+    "organism": "Escherichia phage FCWL1",
+    "taxid": 3136680
+   }
+  ]
+ },
+ "9JWB": {
+  "title": "Cyanophage A4 capsid asymmetric unit",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 7,
+    "name": "Major cement",
+    "length": 89,
+    "uniprot": [
+     "A0A059PY26"
+    ],
+    "organism": "Anabaena phage A-4L",
+    "taxid": 1357732
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 1,
+    "name": "Plastocyanin-like domain-containing protein",
+    "length": 202,
+    "uniprot": [
+     "A0A059PYA7"
+    ],
+    "organism": "Anabaena phage A-4L",
+    "taxid": 1357732
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Major capsid protein",
+    "length": 354,
+    "uniprot": [
+     "A0A059PY92"
+    ],
+    "organism": "Anabaena phage A-4L",
+    "taxid": 1357732
+   }
+  ]
+ },
+ "9GS0": {
+  "title": "Capsid of full Haloferax tailed virus 1 without turret head protein gp31.",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 6,
+    "name": "Gp30",
+    "length": 115,
+    "uniprot": [
+     "A0A410N6V5"
+    ],
+    "organism": "Haloferax tailed virus 1",
+    "taxid": 2507575
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 7,
+    "name": "Capsid stabilization protein",
+    "length": 137,
+    "uniprot": [
+     "A0A410N6Q7"
+    ],
+    "organism": "Haloferax tailed virus 1",
+    "taxid": 2507575
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "HK97 gp5-like major capsid protein",
+    "length": 396,
+    "uniprot": [
+     "A0A410N6T9"
+    ],
+    "organism": "Haloferax tailed virus 1",
+    "taxid": 2507575
+   }
+  ]
+ },
+ "9GG2": {
+  "title": "Structure of IPNV L5 capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 13,
+    "name": "Structural polyprotein",
+    "length": 508,
+    "uniprot": [
+     "A0A346FTX9"
+    ],
+    "organism": "Infectious pancreatic necrosis virus",
+    "taxid": 11002
+   }
+  ]
+ },
+ "9C3A": {
+  "title": "Bacteriophage Sf14 Capsid Empty Icosahedral reconstruction",
+  "entities": [
+   {
+    "entity_id": "3",
+    "n_chains": 1,
+    "name": "Putative tail protein",
+    "length": 372,
+    "uniprot": [
+     "A0A2K9VK81"
+    ],
+    "organism": "Shigella phage Sf14",
+    "taxid": 2024304
+   },
+   {
+    "entity_id": "2",
+    "n_chains": 9,
+    "name": "Putative structural protein",
+    "length": 125,
+    "uniprot": [
+     "A0A2K9VKC2"
+    ],
+    "organism": "Shigella phage Sf14",
+    "taxid": 2024304
+   },
+   {
+    "entity_id": "1",
+    "n_chains": 9,
+    "name": "Major capsid protein",
+    "length": 367,
+    "uniprot": [
+     "A0A2K9VK95"
+    ],
+    "organism": "Shigella phage Sf14",
+    "taxid": 2024304
+   }
+  ]
+ },
+ "8SKG": {
+  "title": "CUS-3 Mature Virus Capsid",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Putative coat protein",
+    "length": 416,
+    "uniprot": [
+     "B7MGY1"
+    ],
+    "organism": "Enterobacteria phage CUS-3",
+    "taxid": 539221
+   }
+  ]
+ },
+ "8RKX": {
+  "title": "Procapsid of bacteriophage JBD30 computed in I4 symmetry",
+  "entities": [
+   {
+    "entity_id": "1",
+    "n_chains": 7,
+    "name": "Bacteriophage Mu GpT domain-containing protein",
+    "length": 302,
+    "uniprot": [
+     "L7P7W9"
+    ],
+    "organism": "Pseudomonas phage JBD30",
+    "taxid": 1223260
+   }
+  ]
+ }
+}

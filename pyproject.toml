@@ -1,0 +1,47 @@
+[project]
+name = "disclina"
+version = "0.1.0"
+description = "Capsid mechanics from structure: elastic-shell model of icosahedral viral capsids"
+readme = "README.md"
+authors = [{ name = "Christoph Deuel" }]
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE.md", "NOTICE.txt", "ADDITIONAL_TERMS.md"]
+requires-python = ">=3.11"
+dependencies = [
+    "gemmi>=0.7.5",
+    "jax[cpu]>=0.10.2",
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "meshio>=5.3.5",
+    "numpy>=2.4.6",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+    "pyvista>=0.49.2",
+    "scipy>=1.17.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.170.15",
+    "pytest>=9.2.0",
+    "ruff>=0.17.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running validation tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "NPY"]
+ignore = ["E741"]
+
+[tool.ruff.lint.per-file-ignores]
+# example scripts set thread env vars before importing numerical libraries
+"examples/*" = ["E402", "E501", "B007"]
