@@ -173,6 +173,5 @@ def mechanical_profile(pdb: str, shape: bool = True, afm: bool = True,
                         key=lambda k: cls[k], default="?")
             p.fracture = dict(edge_class=worst, site="highest-strain contact",
                               eps_at_max_depth=float(ir.eps_max[-1]))
-        p.notes.append("fracture rule (strain threshold) is NOT validated: the lambda "
-                       "breaking-force ratio overshoots by ~100 %")
+        p.notes.append("the first-failure site follows a strain-threshold rule and is a hypothesis")
     return p

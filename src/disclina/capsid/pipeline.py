@@ -22,6 +22,8 @@ from __future__ import annotations
 import gzip
 import itertools
 import json
+import os
+import re
 import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -33,7 +35,12 @@ from scipy.spatial import cKDTree
 from ..analysis.observables import _frame_from_axes, faceting
 from ..geometry.icosa import PHI, fold, icosahedral_rotations
 
-CACHE = Path(__file__).resolve().parents[3] / "data" / "structures"
+_ROOT = Path(__file__).resolve().parents[3]
+# a source checkout keeps downloaded structures in its own data/ folder; an installed copy uses
+# the user's home directory (or DISCLINA_CACHE)
+CACHE = Path(os.environ["DISCLINA_CACHE"]) if os.environ.get("DISCLINA_CACHE") else (
+    _ROOT / "data" / "structures" if (_ROOT / "pyproject.toml").exists()
+    else Path.home() / ".disclina" / "structures")
 ALLOWED_T = sorted({h * h + h * k + k * k for h in range(0, 10) for k in range(0, 10)} - {0})
 
 
@@ -48,6 +55,40 @@ def fetch(pdb: str) -> Path:
     if not p.exists():
         urllib.request.urlretrieve(f"https://files.rcsb.org/download/{pdb.upper()}.cif.gz", p)
     return p
+
+
+def register_local(path) -> str:
+    """Make a structure file (mmCIF, optionally gzipped, or PDB format) available to `load` under
+    an id of the form FILE-<name>. The file needs the 60 icosahedral assembly operators."""
+    p = Path(path)
+    ident = "FILE-" + re.sub(r"[^A-Za-z0-9]+", "-", p.name.split(".")[0]).strip("-").upper()
+    CACHE.mkdir(parents=True, exist_ok=True)
+    if p.suffix.lower() in (".pdb", ".ent"):
+        st = gemmi.read_structure(str(p))
+        st.setup_entities()
+        doc = st.make_mmcif_document()
+        block = doc.sole_block()
+        refs = block.find("_struct_ref.", ["entity_id", "db_code"])
+        ref = {r[0]: gemmi.cif.as_string(r[1]) for r in refs}
+        if not block.find_value("_struct.title"):
+            block.set_pair("_struct.title", gemmi.cif.quote(st.info.get("_struct.title") or p.stem))
+        text = doc.as_string()
+        # PDB format carries no entity names: give each polymer entity one (the sequence
+        # reference name when the file has it)
+        nl = chr(10)
+        rows = "".join(f"{e.name} polymer {gemmi.cif.quote(ref.get(e.name, 'protein ' + e.name))}"
+                       f"{nl}"
+                       for e in st.entities if e.entity_type.name == "Polymer")
+        text = re.sub(r"loop_\n_entity\.id\n_entity\.type\n(?:[^\n]*\n)*?\n",
+                      lambda m: (f"loop_{nl}_entity.id{nl}_entity.type{nl}"
+                                 f"_entity.pdbx_description{nl}{rows}{nl}"),
+                      text, count=1).encode()
+    else:
+        text = p.read_bytes()
+        if text[:2] == b"\x1f\x8b":
+            text = gzip.decompress(text)
+    (CACHE / f"{ident}.cif.gz").write_bytes(gzip.compress(text))
+    return ident
 
 
 def _json(url: str):

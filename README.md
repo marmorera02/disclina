@@ -4,21 +4,63 @@ Disclina turns a deposited icosahedral capsid structure into an elastic-shell mo
 proteins occupy, and predicts how faceted the capsid is, how much a minor protein stiffens it, and where
 the load goes. It reads the PDB entry, rebuilds the 60-fold shell, finds the Caspar–Klug or Archimedean
 (kagome) lattice and its handedness, measures each protein's stiffness from the coordinates, and relaxes
-the shell. Everything runs on an ordinary multi-core CPU without a GPU: about three minutes per capsid
-from PDB id to prediction. It describes the mechanics of the protein shell only and makes no statement
+the shell. Everything runs on an ordinary multi-core CPU without a GPU: about four minutes per capsid
+from PDB id to prediction, including the simulated indentation. It describes the mechanics of the protein shell only and makes no statement
 about infectivity or host range.
 
-    uv sync
-    uv run python examples/profile_demo.py 7VIK      # phage lambda: lattice, gamma, faceting, AFM stiffness
+## Getting started
+
+    git clone https://github.com/marmorera02/disclina
+    cd disclina
+    uv sync                      # Python 3.11 or newer; uv from https://docs.astral.sh/uv/
+    uv run disclina gui          # opens the interface in your browser
+
+The interface takes whatever you have and returns the results an experiment would show:
+
+| You have | What to do | Time |
+|---|---|---|
+| A known capsid or virus | Type a virus or protein name, UniProt accession or PDB id and pick the entry | about 4 min |
+| Your own cryo-EM model | Upload the mmCIF or PDB file with the 60 icosahedral copies (the biological assembly) | about 4 min |
+| Only size and stiffness | "Describe a capsid": lattice and T, radius, wall thickness, and a Young's modulus or a measured spring constant | about 1 min |
+
+You get the faceting ζ, the AFM spring constant in N/m, the stiffening by the minor protein with its
+range, the expected force curve in nN against nm, and a rotatable 3D view (deposited structure,
+predicted shape, protein lattice, load under the tip). The result page can be saved as one `.html` file
+that works offline, so it can be sent to a colleague. Everything runs on your own computer.
+
+The same from the command line:
+
+    uv run disclina search lambda
+    uv run disclina predict 7VIK --html lambda.html --json lambda.json
+    uv run disclina predict --lattice kagome --T 7 --R 30 --h 2 --rho 0.9 --E 0.9
+
+```
+7VIK: Asymmetric unit of cryoEM structure of bacteriophage lambda capsid at 3.76 Angstrom
+  lattice kagome (h,k)=(2, 1)  T=7  radius 29.7 nm  wall 2.03 nm  gamma 2287
+  Faceting zeta: 0.139 [0.139 - 0.139]  (deposited structure: 0.104)
+  AFM spring constant (3-fold axis): 0.104 N/m  [E = 0.88 GPa: measured E of lambda (same entry); ...]
+  without the minor protein: 0.0669 N/m  -> stiffening x1.63 (range 1.39 - 2.21)
+```
+
+and from Python:
 
 ```python
-from disclina.capsid.profile import mechanical_profile
-print(mechanical_profile("7VIK").summary())
+from disclina.predict import predict
+
+rep = predict("7VIK")                      # a PDB id or a path to your own .cif / .pdb
+print(rep.summary())
+rep.save_html("lambda.html")               # report page with the 3D view
+
+rep = predict(design=dict(lattice="kagome", T=7, R_nm=30, h_nm=2.0, rho=0.9, E_GPa=0.9))
+rep["stiffness"]["ratio"]                  # stiffening by the minor protein, with its range
 
 from disclina import refdata
-db = refdata.load()
-db.suggest("6CGR", blind=True)        # constants for a capsid, with their source and tier
+refdata.load().suggest("6CGR", blind=True) # constants for a capsid, with their source and tier
 ```
+
+When a measurement of the capsid's stiffness exists (in the reference database, or entered as `--k` in
+N/m), the absolute spring constant follows it; otherwise a typical capsid modulus is used and the range
+of possible values is shown. The stiffening ratio does not depend on that choice.
 
 ## Method
 
@@ -74,8 +116,9 @@ others, the stretching and bending constants of the HSV-1 shell, and the simulat
 capsids. Capsids that share a protein share its entries, and `suggest(..., blind=True)` keeps the
 evidence for a capsid out of its own prediction.
 
-**Compute cost.** About three minutes per capsid end to end, most of it lattice detection; relaxing a
-shell takes seconds. 180 fast tests run in under a minute.
+**Compute cost.** About four minutes per capsid end to end on 8 cores, of which two are lattice
+detection and the rest the indentation runs; a capsid described by its size takes about a minute.
+Relaxing a shell for its shape takes seconds. 186 fast tests run in under a minute.
 
 ## What it is good for
 
@@ -93,7 +136,10 @@ shell takes seconds. 180 fast tests run in under a minute.
 
 | Command | Purpose |
 |---|---|
-| `uv run python examples/profile_demo.py PDB [PDB ...]` | Full profile of one or more capsids |
+| `uv run disclina gui` | Browser interface: search, upload or describe a capsid, view results |
+| `uv run disclina predict PDB [--html f.html]` | Prediction for one capsid from the command line |
+| `uv run disclina search TEXT` | Find capsid entries by virus, protein, accession or PDB id |
+| `uv run python examples/profile_demo.py PDB [PDB ...]` | Raw profile of one or more capsids in model units |
 | `uv run python examples/lambda_afm.py` | Simulated AFM indentation of phage λ with and without gpD |
 | `uv run python examples/hsv1_penton_removal.py` | HSV-1 indentation with the pentons removed |
 | `uv run python examples/interfaces.py [--tiles] PDB ...` | Buried interface areas between proteins |
