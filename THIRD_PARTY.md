@@ -12,12 +12,13 @@ when you publish results that use them.
 | `src/disclina/refdata/data/cieplak2013_rows.json` | Tables 1 and 2 of Cieplak & Robbins, PLoS ONE 8, e63640 (2013) | Published results; cite the paper |
 | Protein names, organisms and families in `proteins.json` | [UniProt](https://www.uniprot.org/) | CC BY 4.0 |
 | Entity and entry information in `pdb_index.json` | [RCSB Protein Data Bank](https://www.rcsb.org/) | CC0 |
+| Unit-spring calibration in `constants.json` (`enm_unit_spring_*`) | Computed here from the B-factors of 40 X-ray structures of the [RCSB Protein Data Bank](https://www.rcsb.org/) (high-resolution, single chain, 288 to 300 K) | CC0 (inputs); computed values are ours |
 
 ## Data downloaded when needed (not included)
 
 | What | Source |
 |---|---|
-| Atomic structures of capsids (`capsid/pipeline.py`, cached in `data/structures/`) | RCSB PDB (CC0) |
+| Atomic structures of capsids and helical filaments (`capsid/pipeline.py`, `helix.py`, cached in `data/structures/`), and EMDB helical parameters of the filament entries | RCSB PDB (CC0), [EMDB](https://www.ebi.ac.uk/emdb/) (CC0) |
 
 ## Methods and reference values used in the code
 
