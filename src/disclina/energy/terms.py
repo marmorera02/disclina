@@ -48,3 +48,17 @@ def volume(X, tris):
     """Enclosed volume by the divergence theorem; positive for outward orientation."""
     a, b, c = X[tris[:, 0]], X[tris[:, 1]], X[tris[:, 2]]
     return jnp.sum(jnp.einsum("ij,ij->i", a, jnp.cross(b, c))) / 6.0
+
+
+def capped_volume(X, tris, rim_from, rim_to, rim_loop, n_loops):
+    """Volume enclosed by an open surface closed with a flat fan over each free rim.
+
+    Every rim loop is closed by triangles (c, x_j, x_i), one per rim half-edge i -> j, with c the
+    loop centroid. The result is translation invariant and positive for an outward-oriented tube,
+    so -p V is the load of a sealed tube (pressure also acts on the end caps). rim_loop gives the
+    loop index of each rim half-edge."""
+    v = volume(X, tris)
+    xi, xj = X[rim_from], X[rim_to]
+    count = jnp.zeros(n_loops).at[rim_loop].add(1.0)
+    c = jnp.zeros((n_loops, 3)).at[rim_loop].add(xi) / count[:, None]
+    return v + jnp.sum(jnp.einsum("ij,ij->i", c[rim_loop], jnp.cross(xj, xi))) / 6.0

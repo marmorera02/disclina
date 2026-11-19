@@ -275,3 +275,32 @@ def effective_moduli(lattice: str, params: Params, species_map=None) -> dict:
     b = bending_modulus(net, params)
     return dict(lattice=lattice, Y=ip["Y"], nu=ip["nu"], mu=ip["mu"], lam=ip["lam"],
                 kappa=b["kappa"], anisotropy=ip["anisotropy"])
+
+
+def triangular_network_tensor(a1, a2, k=1.0, frame_x=None) -> dict:
+    """Cauchy-Born elastic tensor of a central-force triangular network on the (possibly strained)
+    lattice a1, a2, rest lengths equal to the bond lengths (no pre-stress), spring constant k (a
+    number, or one value per bond a1, a2, a2 - a1).
+
+    One node per cell and no hinge term, so there is no internal relaxation: the tensor follows from
+    the three bond vectors alone, C_abcd = (k / A) sum_b l_b^2 n_a n_b n_c n_d. Returned in
+    engineering Voigt form (xx, yy, xy) in the frame whose x axis is `frame_x` (default: a1). For a
+    cylinder, take x along the circumference. `Yy` is the modulus along y with zero stress along x,
+    1 / S_yy of the 2D compliance; `Gxy` is C66 (valid when C16 = C26 = 0)."""
+    a1, a2 = np.asarray(a1, float), np.asarray(a2, float)
+    ex = a1 / np.linalg.norm(a1) if frame_x is None else np.asarray(frame_x, float)
+    ex = ex / np.linalg.norm(ex)
+    ey = np.array([-ex[1], ex[0]])
+    A = abs(a1[0] * a2[1] - a1[1] * a2[0])
+    C = np.zeros((3, 3))
+    ks = np.broadcast_to(np.asarray(k, float), (3,))
+    for kb, b in zip(ks, (a1, a2, a2 - a1), strict=True):
+        l2 = b @ b
+        nx, ny = (b @ ex) / np.sqrt(l2), (b @ ey) / np.sqrt(l2)
+        w = kb * l2 / A
+        q = np.array([nx * nx, ny * ny, nx * ny])
+        C += w * np.outer(q, q)
+    S = np.linalg.inv(C)
+    return dict(C=C, S=S, C11=C[0, 0], C22=C[1, 1], C12=C[0, 1], C66=C[2, 2], C16=C[0, 2],
+                C26=C[1, 2], Yy=float(1.0 / S[1, 1]), Yx=float(1.0 / S[0, 0]), Gxy=float(C[2, 2]),
+                A=float(A))

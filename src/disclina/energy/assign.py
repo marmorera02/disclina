@@ -27,6 +27,9 @@ class Params:
     k_large: float = 1.0
     kappa_void_reg: float = 1e-8
     c0: float = 0.0  # spontaneous curvature: 0 = flat-preferring hinges, 1 = sphere-preferring
+    # relative stretching stiffness of the three bond direction classes of a triangular tube
+    # (a1, a2, a2 - a1); from structure contacts (`helix.py`), mean 1. None = all equal.
+    k_class: tuple | None = None
 
     @property
     def rho_bend_eff(self) -> float:
@@ -69,10 +72,19 @@ def species_stiffness(shell: Shell, params: Params) -> tuple[np.ndarray, np.ndar
 
 
 def edge_stiffness(shell: Shell, params: Params) -> np.ndarray:
-    """Spokes take the stiffness of their polygon; tiling edges average the two sides."""
+    """Spokes take the stiffness of their polygon; tiling edges average the two sides. A free rim
+    edge of an open shell has a polygon on one side only and takes half its stiffness (the other
+    side is empty), the same rule that gives every polygon an equal share of its edges."""
     k_s, _ = species_stiffness(shell, params)
     ks = k_s[shell.edge_species]
-    return np.where(shell.edge_kind == SPOKE_EDGE, ks[:, 0], 0.5 * (ks[:, 0] + ks[:, 1]))
+    k = np.where(shell.edge_kind == SPOKE_EDGE, ks[:, 0], 0.5 * (ks[:, 0] + ks[:, 1]))
+    k = np.where(shell.edge_is_boundary, 0.5 * ks[:, 0], k)
+    if params.k_class is not None:
+        if shell.edge_class is None:
+            raise ValueError("k_class needs a triangular tube (bond direction classes)")
+        rel = np.asarray(params.k_class, float)
+        k = np.where(shell.edge_class >= 0, k * rel[np.maximum(shell.edge_class, 0)], k)
+    return k
 
 
 def dihedral_stiffness(shell: Shell, params: Params) -> np.ndarray:

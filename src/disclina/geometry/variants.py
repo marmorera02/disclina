@@ -58,4 +58,5 @@ def remove_faces(shell: Shell, face_ids) -> Shell:
         edge_kind=shell.edge_kind[ekeep], edge_faces=shell.edge_faces[ekeep],
         edge_l0=shell.edge_l0[ekeep], tris=nmap[shell.tris[tkeep]], tri_face=shell.tri_face[tkeep],
         dihedrals=nmap[shell.dihedrals[dkeep]], dihedral_edge=emap[shell.dihedral_edge[dkeep]],
-        faces=faces, face_center=fc, meta=dict(shell.meta, removed=int(rem.sum())))
+        faces=faces, face_center=fc, meta=dict(shell.meta, removed=int(rem.sum())),
+        edge_class=None if shell.edge_class is None else shell.edge_class[ekeep])

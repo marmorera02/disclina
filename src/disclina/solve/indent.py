@@ -21,7 +21,14 @@ from ..energy.model import EnergyModel, Stiffness
 from ..geometry.icosa import icosahedron
 
 
-def symmetry_axis(kind: str) -> np.ndarray:
+def symmetry_axis(kind) -> np.ndarray:
+    """Unit vector of an icosahedral symmetry axis ("5", "3", "2"), or any direction given as a
+    3-vector (for a tube lying along z, a vector in the xy plane presses on its side)."""
+    if not isinstance(kind, str):
+        a = np.asarray(kind, float)
+        if a.shape != (3,) or np.linalg.norm(a) == 0:
+            raise ValueError("an indentation direction needs a nonzero 3-vector")
+        return a / np.linalg.norm(a)
     if kind == "5":
         a = fivefold_axes()[0]
     elif kind == "3":
@@ -51,7 +58,7 @@ class IndentResult:
     eps_max: np.ndarray  # max edge tensile strain per step
     eps_max_by_class: list  # dicts per step
     X: list  # configurations (subsampled)
-    axis: str
+    axis: str | np.ndarray
     R0: float
 
     def spring_constant(self, max_depth_frac: float = 0.1) -> float:
@@ -88,7 +95,7 @@ def indent(
     model: EnergyModel,
     params: Params,
     X_rest: np.ndarray,
-    axis: str = "5",
+    axis: str | np.ndarray = "5",
     depth_max_frac: float = 0.3,
     n_steps: int = 30,
     tip_radius: float | None = None,
