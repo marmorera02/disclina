@@ -107,3 +107,85 @@ def tile_moduli(X: np.ndarray, delta: float = 0.01, cutoff: float = 8.0) -> dict
         out[name] = 2.0 * E / (delta**2 * A)
     out["Y_mean"] = float(np.mean([out["xx"], out["yy"], out["xy"]]))
     return out
+
+
+def pair_stiffness(A: np.ndarray, B: np.ndarray, cutoff: float = 8.0, anchor: float = 12.0,
+                   ridge: float = 1e-6, min_anchor: int = 6):
+    """Effective 3x3 stiffness between two subunits, from an elastic network of their atoms.
+
+    All C-alpha pairs closer than `cutoff` (inside and between the two chains) are unit springs
+    (Angstrom units, as `enm_hessian`). Atoms of A farther than `anchor` from B (the bulk of the
+    subunit) are translated rigidly by -d/2, those of B by +d/2, and the atoms near the interface
+    relax; the energy is E = 1/2 d.K.d. This is the clamped-boundary probe of `tile_moduli`: without
+    the anchors an elastic network of a long, helical subunit is nearly a mechanism and absorbs any
+    relative displacement of the centroids at almost no cost. At least `min_anchor` atoms per chain
+    are anchored (the farthest ones). K is symmetric positive semi-definite; for a unit vector u
+    from A to B, u.K.u is the stiffness of the bond along u; K is zero if no spring joins the
+    chains.
+
+    Returns (K, n_contacts) with n_contacts the number of inter-chain springs."""
+    from scipy.sparse import identity
+    from scipy.sparse.linalg import splu
+
+    X = np.concatenate([A, B])
+    n, na = len(X), len(A)
+    H, pairs = enm_hessian(X, cutoff)
+    n_contacts = int(np.sum((pairs[:, 0] < na) != (pairs[:, 1] < na)))
+    if n_contacts == 0:
+        return np.zeros((3, 3)), 0
+    dA = cKDTree(B).query(A)[0]
+    dB = cKDTree(A).query(B)[0]
+
+    def anchors(d):
+        idx = np.where(d > anchor)[0]
+        k = min(min_anchor, len(d))
+        return idx if len(idx) >= k else np.argsort(-d)[:k]
+
+    ancA, ancB = anchors(dA), anchors(dB) + na
+    P = np.concatenate([ancA, ancB])
+    isP = np.zeros(n, bool)
+    isP[P] = True
+    F = np.where(~isP)[0]
+    dofP = (3 * P[:, None] + np.arange(3)).ravel()
+    dofF = (3 * F[:, None] + np.arange(3)).ravel()
+    U = np.zeros((3 * n, 3))
+    for k in range(3):
+        U[3 * ancA + k, k] = -0.5
+        U[3 * ancB + k, k] = 0.5
+    if len(F):
+        HFF = H[dofF][:, dofF].tocsc()
+        lu = splu(HFF + ridge * H.diagonal().mean() * identity(len(dofF), format="csc"))
+        rhs = -(H[dofF][:, dofP] @ U[dofP])
+        U[dofF] = np.column_stack([lu.solve(rhs[:, k]) for k in range(3)])
+    K = U.T @ (H @ U)
+    return 0.5 * (K + K.T), n_contacts
+
+
+KB_KCAL_PER_MOL_K = 0.0019872041
+KCAL_PER_MOL_A2_TO_N_PER_M = 4184.0 / 6.02214076e23 / 1e-20
+
+
+def anm_fluctuations(ca: np.ndarray, cutoff: float = 8.0):
+    """x_i = trace of the 3x3 block of the pseudo-inverse of the unit-spring Hessian, in Angstrom^2
+    per (kT / k): the mean-square displacement of CA i in a network of springs k. None if the
+    network is not connected (more than the six rigid-body zero modes)."""
+    H = enm_hessian(ca, cutoff)[0].toarray()
+    w, v = np.linalg.eigh(H)
+    keep = w > 1e-6 * w.max()
+    if (~keep).sum() != 6:
+        return None
+    inv = (v[:, keep] / w[keep]) @ v[:, keep].T
+    n = len(ca)
+    return np.array([np.trace(inv[3 * i:3 * i + 3, 3 * i:3 * i + 3]) for i in range(n)])
+
+
+def spring_from_bfactors(ca: np.ndarray, b: np.ndarray, cutoff: float = 8.0, T: float = 295.0):
+    """Unit-spring constant (kcal/mol/A^2) that scales the network's fluctuations to the deposited
+    B-factors: B_i = (8 pi^2 / 3) (kT / k) x_i, least squares through the origin. Returns
+    (k, correlation of x with b) or None for a disconnected network."""
+    x = anm_fluctuations(ca, cutoff)
+    if x is None:
+        return None
+    c = float(x @ b / (x @ x))
+    return (8 * np.pi**2 / 3) * KB_KCAL_PER_MOL_K * T / c, float(np.corrcoef(x, b)[0, 1])
+

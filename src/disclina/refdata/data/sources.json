@@ -67,5 +67,9 @@
  "disclina": {
   "cite": "Disclina modelling assumption",
   "note": "Assumption, not literature."
+ },
+ "disclina_enm_scale": {
+  "cite": "Computed in this project (notebooks/enm_scale.py, data/enm/): unit spring of a C-alpha elastic network fitted to the deposited B-factors of 40 distinct X-ray structures (resolution <= 1.5 A, one protein chain, data collected at 288 to 300 K, first 40 distinct sequences of the RCSB query sorted by release date).",
+  "note": "No absolute ENM spring constant exists in the literature: it is 'used simply to scale overall the range of B-factors' (Yang, Song and Jernigan, PNAS 106:12347, 2009, read via the PMC full text). The scale is therefore computed."
  }
 }

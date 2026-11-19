@@ -40,6 +40,51 @@ def main(argv=None) -> int:
     d.add_argument("--pressurised", action="store_true", help="genome packed under pressure")
     d.add_argument("--supported", action="store_true", help="enveloped or scaffold-supported shell")
 
+    t = sub.add_parser(
+        "tube", help="mechanics of a rolled lattice: helical tube, filament, nanotube"
+    )
+    t.add_argument(
+        "--lattice",
+        default="kagome",
+        choices=["triangular", "honeycomb", "kagome", "3.12.12", "4.6.12", "snub"],
+    )
+    t.add_argument("--n", type=int, required=True, help="chiral vector component along a1")
+    t.add_argument("--m", type=int, default=0, help="component along a2 (0 or n: achiral)")
+    t.add_argument("--length", type=float, dest="length_nm", default=200.0, help="nm")
+    t.add_argument("--a", type=float, dest="a_nm", default=5.0, help="tile edge length, nm")
+    t.add_argument("--h", type=float, dest="h_nm", default=2.0, help="wall thickness, nm")
+    t.add_argument("--E", type=float, dest="E_GPa", default=1.0, help="wall Young's modulus, GPa")
+    t.add_argument("--rho", type=float, default=1.0, help="minor / major protein stiffness")
+    t.add_argument("--buckling", action="store_true", help="also compress until it buckles")
+    t.add_argument("--json", help="write all numbers to a JSON file")
+
+    h = sub.add_parser(
+        "helix", help="lattice and tube rigidities of a helical assembly from a PDB entry"
+    )
+    h.add_argument("source", help="PDB id of a helical assembly (EMDB-linked for small models)")
+    h.add_argument("--E", type=float, dest="E_GPa", default=1.0, help="wall modulus, GPa (prior)")
+    h.add_argument("--length", type=float, dest="length_nm", help="modelled length, nm")
+    h.add_argument("--buckling", action="store_true", help="also compress until it buckles")
+    h.add_argument(
+        "--contact-stiffness",
+        action="store_true",
+        help="experimental: bond stiffnesses from the structure's contacts instead of equal",
+    )
+    h.add_argument(
+        "--rigid",
+        action="store_true",
+        help="rigid-body contact network instead of the shell model: any width, even rods",
+    )
+    h.add_argument(
+        "--k-unit",
+        type=float,
+        dest="k_unit",
+        help="--rigid: unit-spring constant, N/m (default: calibrated to B-factors for the "
+        "cutoff, with a band)",
+    )
+    h.add_argument("--ratios-only", action="store_true", help="--rigid: no absolute values")
+    h.add_argument("--json", help="write all numbers to a JSON file")
+
     s = sub.add_parser("search", help="find capsid entries by virus, protein, accession or PDB id")
     s.add_argument("query", nargs="+")
 
@@ -53,6 +98,60 @@ def main(argv=None) -> int:
 
         serve(a.port, not a.no_browser)
         return 0
+    if a.cmd == "tube":
+        import dataclasses
+        import json
+
+        from .tubes import tube_response
+
+        r = tube_response(
+            a.lattice, a.n, a.m, a.length_nm, a.a_nm, a.h_nm, a.E_GPa, a.rho,
+            buckling=a.buckling, progress=_progress,
+        )
+        print(r.summary())
+        if a.json:
+            with open(a.json, "w") as fh:
+                json.dump(dataclasses.asdict(r), fh, indent=1)
+            print("wrote", a.json)
+        return 0
+    if a.cmd == "helix":
+        import dataclasses
+        import json
+
+        if a.rigid:
+            import dataclasses
+            import json
+
+            from .helix import predict_rigid
+
+            rr = predict_rigid(a.source, k_unit_N_per_m=a.k_unit, absolute=not a.ratios_only)
+            print(rr.summary())
+            if a.json:
+                with open(a.json, "w") as fh:
+                    json.dump(dataclasses.asdict(rr), fh, indent=1)
+                print("wrote", a.json)
+            return 0
+        from .helix import predict_helical
+
+        an, r = predict_helical(
+            a.source, E_GPa=a.E_GPa, length_nm=a.length_nm, buckling=a.buckling,
+            progress=_progress, structure_stiffness=a.contact_stiffness,
+        )
+        print(an.summary())
+        if r is not None:
+            print(r.summary())
+        if a.json:
+            with open(a.json, "w") as fh:
+                json.dump(
+                    dict(
+                        analysis=dataclasses.asdict(an) if an.lattice is None else {
+                            k: v for k, v in dataclasses.asdict(an).items() if k != "lattice"},
+                        tube=None if r is None else dataclasses.asdict(r),
+                    ),
+                    fh, indent=1, default=lambda o: o.tolist() if hasattr(o, "tolist") else str(o),
+                )
+            print("wrote", a.json)
+        return 0 if an.ok else 1
     if a.cmd == "search":
         from .predict import search
 

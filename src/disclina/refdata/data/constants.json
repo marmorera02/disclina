@@ -59,5 +59,53 @@
   "source": "disclina",
   "verification": "derived",
   "note": "k_B * 300 K, for converting bending rigidities"
+ },
+ "enm_unit_spring_cutoff_7A": {
+  "value": 34.467,
+  "unit": "N/m",
+  "kcal_per_mol_per_A2": 49.61,
+  "iqr_kcal_per_mol_per_A2": [
+   35.38,
+   63.83
+  ],
+  "cutoff_A": 7.0,
+  "n_structures": 15,
+  "n_fitted": 23,
+  "median_all_structures_kcal": 61.88,
+  "source": "disclina_enm_scale",
+  "verification": "computed_here",
+  "note": "Median over the structures whose B-factor correlation with the network is at least 0.3 (the median over all fitted structures is given too). The spring depends steeply on the network cutoff (more springs, each softer), so use it with the cutoff it was fitted for; the interquartile range is the uncertainty band. Calibrating per cutoff makes the absolute rigidity of well-connected filaments nearly independent of the cutoff (about +-25 percent between 7 and 10 A)."
+ },
+ "enm_unit_spring_cutoff_8A": {
+  "value": 7.265,
+  "unit": "N/m",
+  "kcal_per_mol_per_A2": 10.46,
+  "iqr_kcal_per_mol_per_A2": [
+   8.85,
+   20.82
+  ],
+  "cutoff_A": 8.0,
+  "n_structures": 33,
+  "n_fitted": 40,
+  "median_all_structures_kcal": 11.6,
+  "source": "disclina_enm_scale",
+  "verification": "computed_here",
+  "note": "Median over the structures whose B-factor correlation with the network is at least 0.3 (the median over all fitted structures is given too). The spring depends steeply on the network cutoff (more springs, each softer), so use it with the cutoff it was fitted for; the interquartile range is the uncertainty band. Calibrating per cutoff makes the absolute rigidity of well-connected filaments nearly independent of the cutoff (about +-25 percent between 7 and 10 A)."
+ },
+ "enm_unit_spring_cutoff_10A": {
+  "value": 1.419,
+  "unit": "N/m",
+  "kcal_per_mol_per_A2": 2.04,
+  "iqr_kcal_per_mol_per_A2": [
+   1.62,
+   2.48
+  ],
+  "cutoff_A": 10.0,
+  "n_structures": 35,
+  "n_fitted": 40,
+  "median_all_structures_kcal": 2.07,
+  "source": "disclina_enm_scale",
+  "verification": "computed_here",
+  "note": "Median over the structures whose B-factor correlation with the network is at least 0.3 (the median over all fitted structures is given too). The spring depends steeply on the network cutoff (more springs, each softer), so use it with the cutoff it was fitted for; the interquartile range is the uncertainty band. Calibrating per cutoff makes the absolute rigidity of well-connected filaments nearly independent of the cutoff (about +-25 percent between 7 and 10 A)."
  }
 }
