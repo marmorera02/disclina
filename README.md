@@ -118,7 +118,7 @@ evidence for a capsid out of its own prediction.
 
 **Compute cost.** About four minutes per capsid end to end on 8 cores, of which two are lattice
 detection and the rest the indentation runs; a capsid described by its size takes about a minute.
-Relaxing a shell for its shape takes seconds. 186 fast tests run in under a minute.
+Relaxing a shell for its shape takes seconds. 187 fast tests run in under a minute.
 
 ## What it is good for
 
