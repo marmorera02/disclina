@@ -423,6 +423,16 @@ def _shape(inp: Inputs, gamma: float, progress):
     return zeta, dict(X=X, tris=s.tris)
 
 
+def irregular_curve(depth, force, R0, tol=0.05) -> bool:
+    """True if the force drops by more than `tol` of its maximum inside the depth window used for
+    the spring constant (0 to 20 % of the shell radius), as happens on very coarse lattices."""
+    depth, force = np.asarray(depth), np.asarray(force)
+    f = force[depth <= 0.2 * R0]
+    if len(f) < 3 or f.max() <= 0:
+        return True
+    return bool(np.max(np.maximum.accumulate(f) - f) > tol * f.max())
+
+
 def _arr(a, nd=3):
     return np.round(np.asarray(a, dtype=float), nd).tolist()
 
@@ -581,6 +591,11 @@ def _afm(inp, d, gamma, axis, n_steps, quick, n_jobs, progress):
             without_nN=None,
         )
     d["stiffness"] = st
+    if irregular_curve(a["depth"], a["force"], a["R0"]):
+        d["notes"].append(
+            "The simulated force curve is irregular for the first few nanometres at this lattice "
+            "size, so the spring constant is approximate."
+        )
     m = a.get("mesh")
     if m:
         sc = inp.R_nm / m["R0"]

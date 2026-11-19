@@ -307,7 +307,7 @@ function render(d, jobId) {
       ${z.measured != null ? `<div class="meas" style="left:calc(${pct(z.measured)} - 2px)" title="measured on the deposited structure"></div>` : ""}</div>
     <div class="scale"><span>0 · perfectly round</span><span>${fmt(zmax, 2)} · strongly faceted</span></div>
     <p class="sub">${z.measured != null ? `Green mark: ζ = ${fmt(z.measured, 3)} measured on the deposited structure, with the same definition. ` : ""}
-    The range comes from the unknown internal pressure and shell stiffness.</p></div>`;
+    ${z.high - z.low > 0.004 ? "The range comes from the unknown internal pressure and shell stiffness." : (d.pressurised ? "" : "No internal pressure was assumed.")}</p></div>`;
   if (s) { html += `<div class="card"><h2>AFM: how stiff is it?</h2>
     <div class="big">${kfmt(s.k_with_Nm)}<span class="unit"> N/m</span></div>
     <p class="sub">Predicted spring constant for pushing down on a ${s.axis}-fold axis${s.k_range_Nm ? `. With the typical capsid stiffness assumed, the true value could lie between ${kfmt(s.k_range_Nm[0])} and ${kfmt(s.k_range_Nm[1])} N/m` : ""}.</p>`;

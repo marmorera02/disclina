@@ -8,6 +8,7 @@ import urllib.request
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 from disclina import predict as P
@@ -105,6 +106,15 @@ def test_server_pages_search_and_guards(live_server):
     with pytest.raises(urllib.error.HTTPError) as e:
         _get(live_server + "/api/job/deadbeef")
     assert e.value.code == 404
+
+
+def test_irregular_curve_detection():
+    d = np.linspace(0, 1, 21)
+    assert not P.irregular_curve(d, 3.0 * d, R0=5.0)
+    dip = 3.0 * d
+    dip[5:8] *= 0.4
+    assert P.irregular_curve(d, dip, R0=5.0)
+    assert P.irregular_curve(d[:2], d[:2], R0=5.0)
 
 
 def test_friendly_errors():
